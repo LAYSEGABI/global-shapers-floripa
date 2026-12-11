@@ -1,26 +1,19 @@
 import { useState, useEffect, useRef } from "react";
+// LanguageSwitcher antes do Navbar.css: as regras daqui (ex.: .mobile-langs) precisam vir depois.
+import LanguageSwitcher from "../shared/LanguageSwitcher";
 import "./Navbar.css";
 import logo from "../../assets/Logos/GSF-azul.svg";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 
-import FlagPT from "../../assets/Flags/bandeira-do-brasil.jpg";
-import FlagEN from "../../assets/Flags/estados-unidos.jpg";
-import FlagES from "../../assets/Flags/espanha.png";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const navbarRef = useRef(null); // Referência para a navbar inteira
 
-  const { i18n, t } = useTranslation();
+  const { t } = useTranslation();
 
   const closeMenu = () => setMenuOpen(false);
-
-  // Função que troca o idioma
-  const changeLanguage = (lng) => {
-    i18n.changeLanguage(lng);
-    closeMenu(); // Fecha o menu no celular após escolher o idioma
-  };
 
   // Efeito para detectar clique fora da navbar
   useEffect(() => {
@@ -63,56 +56,12 @@ function Navbar() {
           </Link>
 
           {/* Botões de Idioma aparecem dentro do menu no celular */}
-          <div className="language-switcher mobile-langs">
-            <button 
-              onClick={() => changeLanguage('pt')} 
-              title="Português"
-              className={i18n.language?.startsWith('pt') ? 'active-lang' : ''}
-            >
-              <img src={FlagPT} alt="PT" />
-            </button>
-            <button 
-              onClick={() => changeLanguage('en')} 
-              title="English"
-              className={i18n.language?.startsWith('en') ? 'active-lang' : ''}
-            >
-              <img src={FlagEN} alt="EN" />
-            </button>
-            <button 
-              onClick={() => changeLanguage('es')} 
-              title="Español"
-              className={i18n.language?.startsWith('es') ? 'active-lang' : ''}
-            >
-              <img src={FlagES} alt="ES" />
-            </button>
-          </div>
+          <LanguageSwitcher className="mobile-langs" onChange={closeMenu} />
         </nav>
 
         {/* Grupo da direita (Botões de Idioma + Faça Parte no Desktop) */}
         <div className="navbar-right-actions">
-          <div className="language-switcher desktop-langs">
-            <button 
-              onClick={() => changeLanguage('pt')} 
-              title="Português"
-              className={i18n.language?.startsWith('pt') ? 'active-lang' : ''}
-            >
-              <img src={FlagPT} alt="PT" />
-            </button>
-            <button 
-              onClick={() => changeLanguage('en')} 
-              title="English"
-              className={i18n.language?.startsWith('en') ? 'active-lang' : ''}
-            >
-              <img src={FlagEN} alt="EN" />
-            </button>
-            <button 
-              onClick={() => changeLanguage('es')} 
-              title="Español"
-              className={i18n.language?.startsWith('es') ? 'active-lang' : ''}
-            >
-              <img src={FlagES} alt="ES" />
-            </button>
-          </div>
+          <LanguageSwitcher className="desktop-langs" />
 
           <Link to="/#join-us" className="navbar-cta">
             {t('navbar.cta.join')}

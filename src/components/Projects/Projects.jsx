@@ -1,6 +1,7 @@
 import "./Projects.css";
 import { Folder, ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 // 1. Importando as fotos de capa da pasta Images
 import EcotrilhasCover from "../../assets/Images/ecotrilhas.jpg";
@@ -8,7 +9,7 @@ import FocoCover from "../../assets/Images/foco-no-debate.png";
 import ShaperCover from "../../assets/Images/shapers-lab.png";
 
 import EcotrilhasLogo from "../../assets/Logos/logo-ecotrilhas.jpg";
-import FocoLogo from "../../assets/Logos/logo-foco-no-debate.jpg";
+import FocoLogo from "../../assets/Logos/logo-foco-no-debate.png";
 import ShaperLogo from "../../assets/Logos/logo-shapers-lab.jpg";
 
 const projectsList = [
@@ -28,7 +29,7 @@ const projectsList = [
     descriptionKey: "projects.foco.description",
     coverImg: FocoCover,
     logoImg: FocoLogo,
-    link: "https://www.instagram.com/globalshapersfloripa/",
+    route: "/projetos/foco-no-debate", // página interna: usa <Link> em vez de link externo
   },
   {
     id: "shaper",
@@ -84,9 +85,15 @@ export default function Projects() {
 
               {/* Botão Saiba Mais alinhado à esquerda */}
               <div className="project-link-wrapper">
-                <a href={project.link} className="project-link" target="_blank" rel="noopener noreferrer">
-                  {t("projects.learnMore")} <ArrowRight size={18} />
-                </a>
+                {project.route ? (
+                  <Link to={project.route} className="project-link">
+                    {t("projects.learnMore")} <ArrowRight size={18} />
+                  </Link>
+                ) : (
+                  <a href={project.link} className="project-link" target="_blank" rel="noopener noreferrer">
+                    {t("projects.learnMore")} <ArrowRight size={18} />
+                  </a>
+                )}
               </div>
               
             </article>

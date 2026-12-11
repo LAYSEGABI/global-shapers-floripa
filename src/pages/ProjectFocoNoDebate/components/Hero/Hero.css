@@ -1,0 +1,229 @@
+.fnd-hero__palco {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Círculos sobrepostos à direita */
+.fnd-hero__circulos {
+  --fnd-circulo: clamp(420px, 46vw, 660px);
+  position: absolute;
+  width: var(--fnd-circulo);
+  aspect-ratio: 1 / 1;
+  right: calc(-0.5 * var(--fnd-circulo));
+  top: max(50%, 100% - 0.55 * var(--fnd-circulo));
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: var(--fnd-azul);
+}
+
+.fnd-hero__circulo {
+  position: absolute;
+  top: 0;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+}
+
+.fnd-hero__circulo--laranja {
+  left: 10%;
+  width: 80%;
+  background: var(--fnd-laranja);
+}
+
+.fnd-hero__circulo--bege {
+  left: 25%;
+  width: 50%;
+  background: var(--fnd-bege);
+}
+
+.fnd-hero__circulo--petroleo {
+  top: 2%;
+  left: 27%;
+  width: 46%;
+  background: var(--fnd-petroleo);
+}
+
+.fnd-hero__pontos {
+  left: 0;
+  top: 40px;
+  width: 140px;
+  height: 180px;
+  background-image: radial-gradient(var(--fnd-marinho) 2px, transparent 2.5px);
+  background-size: 16px 16px;
+  opacity: 0.3;
+}
+
+.fnd-hero__conteudo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px 56px;
+  padding-block: clamp(32px, 5vw, 72px);
+}
+
+/* Coluna da esquerda */
+.fnd-hero__texto {
+  flex: 1 1 440px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.fnd-hero__logo {
+  width: clamp(170px, 19vw, 240px);
+  height: auto;
+  object-fit: contain;
+}
+
+.fnd-hero__titulo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  transform: rotate(-2deg);
+  /* min(..., 7.6vw) só atua abaixo de ~345px, para "Descomplicando" caber em telas de 320px */
+  font: 900 min(clamp(26px, 4.2vw, 52px), 7.6vw) / 1.05 var(--fnd-fonte-titulo);
+}
+
+.fnd-hero__titulo-linha {
+  display: inline-block;
+  padding: 6px 18px 9px;
+}
+
+.fnd-hero__titulo-linha--1 {
+  background: var(--fnd-marinho);
+  color: var(--fnd-branco);
+  clip-path: polygon(0 6%, 100% 0, 99% 94%, 1% 100%);
+}
+
+.fnd-hero__titulo-linha--2 {
+  margin-left: clamp(10px, 2.4vw, 36px);
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+  clip-path: polygon(1% 0, 99% 7%, 100% 100%, 0 92%);
+}
+
+.fnd-hero__descricao {
+  max-width: 520px;
+  font-size: clamp(16px, 1.5vw, 19px);
+}
+
+.fnd-hero__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fnd-botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 30px;
+  font: 800 16px / 1 var(--fnd-fonte-titulo);
+  color: var(--fnd-marinho);
+}
+
+.fnd-botao--cheio {
+  background: var(--fnd-laranja);
+  padding: 17px 24px;
+}
+
+.fnd-botao--contorno {
+  background: transparent;
+  border: 2px solid var(--fnd-marinho);
+  padding: 15px 22px;
+}
+
+.fnd-botao svg {
+  flex-shrink: 0;
+}
+
+/* Coluna da direita: perguntas flutuantes */
+.fnd-hero__perguntas-area {
+  flex: 1 1 440px;
+  min-width: 0;
+  position: relative;
+  padding-block: clamp(12px, 2vw, 28px);
+}
+
+.fnd-hero__perguntas {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fnd-hero__pergunta {
+  display: flex;
+}
+
+.fnd-hero__pergunta--fim {
+  justify-content: flex-end;
+}
+
+.fnd-hero__pergunta-link {
+  max-width: 92%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  transform: rotate(var(--fnd-rotacao, 0deg));
+}
+
+.fnd-hero__pergunta--fim .fnd-hero__pergunta-link {
+  align-items: flex-end;
+}
+
+.fnd-hero__pergunta-ep {
+  background: var(--fnd-branco);
+  color: var(--fnd-marinho);
+  font: 800 12px / 1 var(--fnd-fonte-titulo);
+  padding: 5px 9px;
+  border-radius: 30px;
+  box-shadow: 0 2px 0 var(--fnd-marinho);
+}
+
+.fnd-hero__pergunta-texto {
+  text-align: left;
+  font: 900 clamp(17px, 2vw, 24px) / 1.6 var(--fnd-fonte-titulo);
+}
+
+.fnd-hero__pergunta--fim .fnd-hero__pergunta-texto {
+  text-align: right;
+}
+
+.fnd-hero__pergunta-faixa {
+  padding: 3px 12px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.fnd-hero__pergunta-link--marinho .fnd-hero__pergunta-faixa {
+  background: var(--fnd-marinho);
+  color: var(--fnd-branco);
+}
+
+.fnd-hero__pergunta-link--branco .fnd-hero__pergunta-faixa {
+  background: var(--fnd-branco);
+  color: var(--fnd-marinho);
+}
+
+.fnd-hero__pergunta-link--petroleo .fnd-hero__pergunta-faixa {
+  background: var(--fnd-petroleo);
+  color: var(--fnd-branco);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fnd-botao,
+  .fnd-hero__pergunta-link {
+    transition: transform 0.2s ease;
+  }
+
+  .fnd-botao:hover {
+    transform: translateY(-2px);
+  }
+
+  .fnd-hero__pergunta-link:hover {
+    transform: rotate(var(--fnd-rotacao, 0deg)) translateY(-2px);
+  }
+}

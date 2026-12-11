@@ -1,0 +1,32 @@
+/* Placeholder "A confirmar" (só em desenvolvimento) */
+.fnd-pendente {
+  display: flex;
+  gap: 10px;
+  border: 2px dashed;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.fnd-pendente__rotulo {
+  white-space: nowrap;
+}
+
+.fnd-pendente--escuro {
+  border-color: var(--fnd-laranja);
+  background: rgba(255, 170, 42, 0.12);
+  color: #ffe2b0;
+}
+
+.fnd-pendente--petroleo {
+  border-color: var(--fnd-laranja);
+  background: rgba(255, 170, 42, 0.14);
+  color: #ffe7c2;
+}
+
+.fnd-pendente--claro {
+  border-color: var(--fnd-pendente-claro-borda);
+  background: var(--fnd-pendente-claro-fundo);
+  color: var(--fnd-pendente-claro-texto);
+}

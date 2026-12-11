@@ -260,5 +260,154 @@
       "description": "A página que você procura não existe ou foi movida.",
       "backHome": "Voltar para a Home"
     }
+  },
+
+  "focoNoDebate": {
+    "logoAlt": "Foco no Debate",
+    "header": {
+      "navAria": "Seções da página",
+      "homeAria": "Global Shapers Florianópolis: ir para a página inicial",
+      "oQueE": "O que é",
+      "episodios": "Série de episódios",
+      "pontoEmComum": "Ponto em Comum",
+      "quemFaz": "Quem faz",
+      "acompanhe": "Acompanhe"
+    },
+    "hero": {
+      "tituloLinha1": "Descomplicando",
+      "tituloLinha2": "política",
+      "descricao": "Um projeto do Global Shapers Florianópolis criado <strong>“para aproximar as pessoas da política de forma simples, acessível e apartidária”</strong>.",
+      "assistir": "Assistir aos episódios",
+      "conhecerPontoEmComum": "Conhecer o Ponto em Comum",
+      "perguntasAria": "Algumas perguntas da série"
+    },
+    "oQueE": {
+      "titulo": "O que é",
+      "destaque": "O Foco no Debate descomplica a política por meio de vídeos, conteúdos didáticos, conversas simplificadas e materiais informativos.",
+      "texto": "Cada episódio responde a uma pergunta que muita gente tem e pouca gente explica, como o que faz um vereador ou para onde vai o dinheiro dos impostos. O projeto não fala de candidatos nem de partidos. Fala de como a política funciona e de como você pode participar. <strong>“Porque informação de qualidade é o primeiro passo para uma participação mais consciente.”</strong>",
+      "paraQuem": "Para quem",
+      "paraQuemTexto": "Eleitores em geral.",
+      "desafioTitulo": "Por que existe: o desafio",
+      "desafioTexto": "A crescente desconexão entre as pessoas e os espaços de participação cidadã, somada ao baixo engajamento cívico e à dificuldade de acessar informações confiáveis e acessíveis.",
+      "objetivoTitulo": "O objetivo",
+      "objetivoTexto": "Fortalecer a participação cidadã por meio de educação política acessível, conteúdos confiáveis e espaços de diálogo apartidários, contribuindo para uma sociedade mais informada, crítica e participativa."
+    },
+    "episodios": {
+      "selo": "A série de episódios",
+      "tituloParte1": "26 episódios,",
+      "tituloParte2": "3 trilhas",
+      "descricao": "Desde julho de 2026, mais ou menos um por semana. Cada episódio é uma pergunta: toque na capa para assistir no Instagram.",
+      "anterior": "Voltar: {{trilha}}",
+      "proximo": "Avançar: {{trilha}}",
+      "rotuloEp": "Ep. {{n}}",
+      "capaAria": "Episódio {{n}}: {{pergunta}}",
+      "trilhas": {
+        "fundamentos": {
+          "nome": "Fundamentos da política",
+          "eps": "Eps. 1 a 5"
+        },
+        "eleicoes": {
+          "nome": "Eleições 2026",
+          "eps": "Eps. 6 a 18"
+        },
+        "depois-das-urnas": {
+          "nome": "Depois das urnas",
+          "eps": "Eps. 19 a 26"
+        }
+      },
+      "perguntas": {
+        "1": "O que é a política e por que ela afeta minha vida?",
+        "2": "O que é democracia?",
+        "3": "Qual a diferença entre Estado, governo e política?",
+        "4": "O que é uma Constituição?",
+        "5": "O que são os três poderes?",
+        "6": "O que faz um governador? E um presidente?",
+        "7": "O que faz um senador? E um deputado estadual e federal?",
+        "8": "Como funciona o sistema eleitoral brasileiro?",
+        "9": "Nessas eleições, em quem eu vou votar?",
+        "10": "Urna eletrônica: como ela funciona?",
+        "12": "O que acontece se eu não votar?",
+        "13": "Votar sempre foi um direito?",
+        "14": "Voto branco e nulo: qual a diferença?",
+        "15": "Como identificar fake news?",
+        "16": "O que são pesquisas eleitorais e como interpretá-las?",
+        "17": "Por que partidos políticos existem?",
+        "18": "Como funcionam as redes sociais na política?",
+        "19": "Votar é suficiente?",
+        "20": "Como acompanhar o trabalho dos políticos eleitos?",
+        "21": "Como entrar em contato com vereadores e deputados?",
+        "22": "O que são audiências públicas?",
+        "23": "Como funciona a Câmara de Vereadores?",
+        "24": "Para que servem os impostos municipais?",
+        "25": "Quem decide sobre transporte público?",
+        "26": "Quem decide sobre saneamento?"
+      }
+    },
+    "pontoEmComum": {
+      "selo": "Nasceu dentro do Foco no Debate",
+      "titulo": "Ponto em Comum",
+      "subtitulo": "Diferentes ideias. Um espaço para dialogar.",
+      "descricao": "Dentro do Foco no Debate nasceu o Ponto em Comum, um concurso de debates sobre política e políticas públicas. É um espaço para ouvir outras perspectivas e aprender a dialogar mesmo quando as opiniões divergem.",
+      "citacao": "“Aqui, discordar não significa atacar. E ouvir não significa concordar.”",
+      "discordar": "discordar",
+      "atacar": "atacar",
+      "ouvir": "ouvir",
+      "concordar": "concordar",
+      "diferenteDe": "não é",
+      "principiosTitulo": "Nossos princípios",
+      "principios": {
+        "argumento": {
+          "titulo": "Foco no argumento",
+          "texto": "Não premiamos correntes políticas. Valorizamos a qualidade do argumento, a lógica e a capacidade comparativa."
+        },
+        "dialogo": {
+          "titulo": "Diálogo respeitoso",
+          "texto": "Um espaço para discordar sem desqualificar, focado em propostas e consequências, não em ataques pessoais."
+        },
+        "neutro": {
+          "titulo": "Neutro e educativo",
+          "texto": "Um ambiente estruturado para desenvolver habilidades práticas, pensamento crítico e escuta ativa."
+        }
+      },
+      "edicaoTitulo": "Como funcionou a 1ª edição",
+      "edicaoItens": {
+        "times": "Times de 3 pessoas (1 capitão e 2 oradores), com vagas para 8 equipes e inscrições abertas a maiores de 16 anos.",
+        "capacitacao": "Capacitação online obrigatória sobre estrutura de argumentos, como antecipar a oposição, a diferença entre fato, interpretação e opinião, controle emocional e comunicação não violenta.",
+        "temas": "10 temas divulgados com antecedência. A posição de cada equipe, a favor ou contra, foi sorteada pouco antes do debate.",
+        "debates": "7 debates eliminatórios de 20 minutos, com 10 minutos para cada equipe."
+      },
+      "finalRotulo": "A final",
+      "finalData": "26 de setembro de 2026",
+      "finalLocal": "Centro Socioeconômico (CSE) da UFSC",
+      "lema": "“Nem sempre concordar. Sempre dialogar.”"
+    },
+    "quemFaz": {
+      "titulo": "Quem faz",
+      "texto": "O Foco no Debate é um projeto do <strong>Global Shapers Florianópolis</strong>. Os episódios são feitos em parceria com a <strong>JCI Florianópolis</strong> e o <strong>Política em Fatos</strong>. O Ponto em Comum foi realizado pelas três organizações junto com a <strong>Sociedade de Debates da UFSC</strong>, e a UFSC cedeu o espaço do evento.",
+      "parceirosAria": "Organizações envolvidas",
+      "equipeTitulo": "Equipe",
+      "foto": "Foto"
+    },
+    "acompanhe": {
+      "selo": "Acompanhe",
+      "lema": "Democracia se faz todo dia.",
+      "texto": "Siga o Foco no Debate e ative as notificações para não perder nenhum episódio.",
+      "instagram": "@globalshapersfloripa",
+      "instagramAria": "Instagram do Global Shapers Florianópolis (@globalshapersfloripa)"
+    },
+    "pendente": {
+      "rotulo": "A confirmar",
+      "modulos": "nomes oficiais dos “módulos” citados no lançamento",
+      "ep11": "o episódio existe? qual o tema?",
+      "resultados": "quantas equipes e pessoas participaram, quais foram os temas e quem venceu",
+      "segundaEdicaoRotulo": "2ª edição em 2027",
+      "segundaEdicao": "A confirmar: datas e forma de inscrição",
+      "parceiros": "o papel de cada parceiro, em uma linha",
+      "equipe": "nomes e funções de quem coordena, roteiriza, edita e apresenta",
+      "tiktokRotulo": "TikTok",
+      "tiktok": "A confirmar: perfil",
+      "contatoRotulo": "Contato",
+      "contato": "A confirmar: e-mail ou canal oficial do projeto"
+    }
   }
 }

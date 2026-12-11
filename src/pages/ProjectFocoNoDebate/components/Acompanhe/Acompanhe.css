@@ -1,0 +1,86 @@
+.fnd-acompanhe {
+  background: var(--fnd-marinho);
+  color: var(--fnd-branco);
+}
+
+.fnd-acompanhe__grade {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px 56px;
+  /* Embaixo: o logo circular do Footer sobe 60px sobre esta seção (70px até 768px,
+     Footer.css). Valores calibrados para ~56px (desktop) / ~40px (celular) entre o
+     último texto daqui e o topo do desenho do logo. */
+  padding-top: clamp(44px, 5vw, 80px);
+  padding-bottom: 105px;
+}
+
+@media (max-width: 768px) {
+  .fnd-acompanhe__grade {
+    padding-bottom: 91px;
+  }
+}
+
+.fnd-acompanhe__texto {
+  flex: 1 1 480px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.fnd-acompanhe__logo {
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+}
+
+.fnd-acompanhe__lema {
+  transform: rotate(-2deg);
+  font: 900 clamp(30px, 4.6vw, 56px) / 1.5 var(--fnd-fonte-titulo);
+}
+
+.fnd-acompanhe__lema-faixa {
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+  padding: 2px 16px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.fnd-acompanhe__chamada {
+  color: var(--fnd-texto-sobre-marinho);
+  font-size: 18px;
+}
+
+.fnd-acompanhe__canais {
+  flex: 1 1 340px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fnd-acompanhe__instagram {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border-radius: 30px;
+  background: var(--fnd-branco);
+  color: var(--fnd-marinho);
+  font: 800 17px / 1.2 var(--fnd-fonte-titulo);
+  overflow-wrap: anywhere;
+}
+
+.fnd-acompanhe__instagram svg {
+  flex-shrink: 0;
+}
+
+.fnd-pendente.fnd-acompanhe__pendente {
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 30px;
+  font-size: 15px;
+}

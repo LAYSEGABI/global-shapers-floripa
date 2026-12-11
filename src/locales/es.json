@@ -261,5 +261,154 @@
       "description": "La página que buscas no existe o fue movida.",
       "backHome": "Volver al inicio"
     }
+  },
+
+  "focoNoDebate": {
+    "logoAlt": "Foco no Debate",
+    "header": {
+      "navAria": "Secciones de la página",
+      "homeAria": "Global Shapers Florianópolis: ir a la página de inicio",
+      "oQueE": "Qué es",
+      "episodios": "Serie de episodios",
+      "pontoEmComum": "Ponto em Comum",
+      "quemFaz": "Quiénes lo hacen",
+      "acompanhe": "Síguenos"
+    },
+    "hero": {
+      "tituloLinha1": "Simplificando",
+      "tituloLinha2": "la política",
+      "descricao": "Un proyecto de Global Shapers Florianópolis creado <strong>“para acercar a las personas a la política de forma simple, accesible y apartidaria”</strong>.",
+      "assistir": "Ver los episodios",
+      "conhecerPontoEmComum": "Conocer Ponto em Comum",
+      "perguntasAria": "Algunas preguntas de la serie"
+    },
+    "oQueE": {
+      "titulo": "Qué es",
+      "destaque": "Foco no Debate hace que la política sea fácil de entender con videos, contenidos didácticos, charlas sencillas y materiales informativos.",
+      "texto": "Cada episodio responde una pregunta que mucha gente se hace y poca gente explica, como qué hace un concejal o adónde va el dinero de los impuestos. El proyecto no habla de candidatos ni de partidos. Habla de cómo funciona la política y de cómo puedes participar. <strong>“Porque la información de calidad es el primer paso hacia una participación más consciente.”</strong>",
+      "paraQuem": "Para quién",
+      "paraQuemTexto": "Votantes en general.",
+      "desafioTitulo": "Por qué existe: el desafío",
+      "desafioTexto": "La creciente desconexión entre las personas y los espacios de participación ciudadana, sumada al bajo compromiso cívico y a lo difícil que es acceder a información confiable y accesible.",
+      "objetivoTitulo": "El objetivo",
+      "objetivoTexto": "Fortalecer la participación ciudadana a través de educación política accesible, contenidos confiables y espacios de diálogo apartidarios, para construir una sociedad más informada, crítica y participativa."
+    },
+    "episodios": {
+      "selo": "La serie de episodios",
+      "tituloParte1": "26 episodios,",
+      "tituloParte2": "3 recorridos",
+      "descricao": "Desde julio de 2026, más o menos uno por semana. Cada episodio es una pregunta: toca la portada para verlo en Instagram.",
+      "anterior": "Anterior: {{trilha}}",
+      "proximo": "Siguiente: {{trilha}}",
+      "rotuloEp": "Ep. {{n}}",
+      "capaAria": "Episodio {{n}}: {{pergunta}}",
+      "trilhas": {
+        "fundamentos": {
+          "nome": "Fundamentos de la política",
+          "eps": "Eps. 1 a 5"
+        },
+        "eleicoes": {
+          "nome": "Elecciones 2026",
+          "eps": "Eps. 6 a 18"
+        },
+        "depois-das-urnas": {
+          "nome": "Después de las urnas",
+          "eps": "Eps. 19 a 26"
+        }
+      },
+      "perguntas": {
+        "1": "¿Qué es la política y por qué afecta mi vida?",
+        "2": "¿Qué es la democracia?",
+        "3": "¿Cuál es la diferencia entre Estado, gobierno y política?",
+        "4": "¿Qué es una Constitución?",
+        "5": "¿Cuáles son los tres poderes?",
+        "6": "¿Qué hace un gobernador? ¿Y un presidente?",
+        "7": "¿Qué hace un senador? ¿Y un diputado estatal o federal?",
+        "8": "¿Cómo funciona el sistema electoral brasileño?",
+        "9": "En estas elecciones, ¿a quién voy a votar?",
+        "10": "Urna electrónica: ¿cómo funciona?",
+        "12": "¿Qué pasa si no voto?",
+        "13": "¿Votar siempre fue un derecho?",
+        "14": "Voto en blanco y voto nulo: ¿cuál es la diferencia?",
+        "15": "¿Cómo reconocer una noticia falsa?",
+        "16": "¿Qué son las encuestas electorales y cómo interpretarlas?",
+        "17": "¿Por qué existen los partidos políticos?",
+        "18": "¿Qué papel juegan las redes sociales en la política?",
+        "19": "¿Basta con votar?",
+        "20": "¿Cómo seguir el trabajo de los políticos electos?",
+        "21": "¿Cómo contactar a concejales y diputados?",
+        "22": "¿Qué son las audiencias públicas?",
+        "23": "¿Cómo funciona el Concejo Municipal?",
+        "24": "¿Para qué sirven los impuestos municipales?",
+        "25": "¿Quién decide sobre el transporte público?",
+        "26": "¿Quién decide sobre el saneamiento?"
+      }
+    },
+    "pontoEmComum": {
+      "selo": "Nació dentro de Foco no Debate",
+      "titulo": "Ponto em Comum",
+      "subtitulo": "Ideas distintas. Un espacio para dialogar.",
+      "descricao": "Dentro de Foco no Debate nació Ponto em Comum, un torneo de debate sobre política y políticas públicas. Es un espacio para escuchar otras miradas y aprender a dialogar, incluso cuando las opiniones no coinciden.",
+      "citacao": "“Aquí, disentir no significa atacar. Y escuchar no significa estar de acuerdo.”",
+      "discordar": "disentir",
+      "atacar": "atacar",
+      "ouvir": "escuchar",
+      "concordar": "coincidir",
+      "diferenteDe": "no es",
+      "principiosTitulo": "Nuestros principios",
+      "principios": {
+        "argumento": {
+          "titulo": "Foco en el argumento",
+          "texto": "No premiamos corrientes políticas. Valoramos la calidad del argumento, la lógica y la capacidad de comparar."
+        },
+        "dialogo": {
+          "titulo": "Diálogo respetuoso",
+          "texto": "Un espacio para disentir sin descalificar, centrado en propuestas y consecuencias, no en ataques personales."
+        },
+        "neutro": {
+          "titulo": "Neutral y educativo",
+          "texto": "Un ambiente estructurado para desarrollar habilidades prácticas, pensamiento crítico y escucha activa."
+        }
+      },
+      "edicaoTitulo": "Cómo fue la 1.ª edición",
+      "edicaoItens": {
+        "times": "Equipos de 3 personas (1 capitán y 2 oradores), con cupo para 8 equipos e inscripción abierta a mayores de 16 años.",
+        "capacitacao": "Capacitación online obligatoria sobre cómo estructurar argumentos, anticipar a la otra parte, distinguir hechos, interpretaciones y opiniones, manejar las emociones y comunicarse sin violencia.",
+        "temas": "10 temas anunciados con anticipación. La postura de cada equipo, a favor o en contra, se sorteó poco antes del debate.",
+        "debates": "7 debates eliminatorios de 20 minutos, con 10 minutos para cada equipo."
+      },
+      "finalRotulo": "La final",
+      "finalData": "26 de septiembre de 2026",
+      "finalLocal": "Centro Socioeconómico (CSE) de la UFSC",
+      "lema": "“No siempre coincidir. Siempre dialogar.”"
+    },
+    "quemFaz": {
+      "titulo": "Quiénes lo hacen",
+      "texto": "Foco no Debate es un proyecto de <strong>Global Shapers Florianópolis</strong>. Los episodios se hacen junto con <strong>JCI Florianópolis</strong> y <strong>Política em Fatos</strong>. Ponto em Comum lo organizaron esas tres organizaciones junto con la <strong>Sociedade de Debates da UFSC</strong>, y la UFSC cedió el espacio del evento.",
+      "parceirosAria": "Organizaciones involucradas",
+      "equipeTitulo": "Equipo",
+      "foto": "Foto"
+    },
+    "acompanhe": {
+      "selo": "Síguenos",
+      "lema": "La democracia se hace todos los días.",
+      "texto": "Sigue a Foco no Debate y activa las notificaciones para no perderte ningún episodio.",
+      "instagram": "@globalshapersfloripa",
+      "instagramAria": "Instagram de Global Shapers Florianópolis (@globalshapersfloripa)"
+    },
+    "pendente": {
+      "rotulo": "A confirmar",
+      "modulos": "nombres oficiales de los “módulos” mencionados en el lanzamiento",
+      "ep11": "¿el episodio existe? ¿cuál es el tema?",
+      "resultados": "cuántos equipos y personas participaron, cuáles fueron los temas y quién ganó",
+      "segundaEdicaoRotulo": "2.ª edición en 2027",
+      "segundaEdicao": "A confirmar: fechas y forma de inscripción",
+      "parceiros": "el rol de cada organización, en una línea",
+      "equipe": "nombres y funciones de quienes coordinan, escriben, editan y presentan",
+      "tiktokRotulo": "TikTok",
+      "tiktok": "A confirmar: perfil",
+      "contatoRotulo": "Contacto",
+      "contato": "A confirmar: e-mail o canal oficial del proyecto"
+    }
   }
 }

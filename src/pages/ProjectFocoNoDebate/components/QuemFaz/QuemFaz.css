@@ -1,0 +1,84 @@
+.fnd-quemfaz__grade {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 56px;
+  padding-block: clamp(40px, 5vw, 80px);
+}
+
+.fnd-quemfaz__texto {
+  flex: 1 1 520px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Sem a coluna "Equipe" (produção), o texto não estica além de uma linha confortável */
+.fnd-quemfaz__descricao {
+  max-width: 72ch;
+}
+
+.fnd-quemfaz__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fnd-quemfaz__chip {
+  font: 700 14px / 1 var(--fnd-fonte-titulo);
+  padding: 11px 16px;
+  border-radius: 30px;
+  border: 1.5px solid;
+  background: var(--fnd-branco);
+}
+
+.fnd-quemfaz__chip--cheio {
+  border-color: var(--fnd-marinho);
+  background: var(--fnd-marinho);
+  color: var(--fnd-branco);
+}
+
+.fnd-quemfaz__chip--marinho {
+  border-color: var(--fnd-marinho);
+  color: var(--fnd-marinho);
+}
+
+.fnd-quemfaz__chip--petroleo {
+  border-color: var(--fnd-petroleo);
+  color: var(--fnd-petroleo);
+}
+
+/* Coluna "Equipe" (só em dev enquanto não houver nomes e fotos) */
+.fnd-quemfaz__equipe {
+  flex: 1 1 320px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fnd-quemfaz__equipe-titulo {
+  font: 800 20px / 1.2 var(--fnd-fonte-titulo);
+  color: var(--fnd-marinho);
+}
+
+.fnd-quemfaz__fotos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 420px;
+}
+
+.fnd-pendente.fnd-quemfaz__foto {
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+.fnd-pendente.fnd-quemfaz__equipe-pendente {
+  display: block;
+}

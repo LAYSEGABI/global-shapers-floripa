@@ -1,0 +1,173 @@
+/*
+ * Base da página Foco no Debate.
+ * Cores e medidas ficam escopadas em .fnd-page (não mexemos em variables.css).
+ */
+.fnd-page {
+  --fnd-laranja: #ffaa2a;
+  --fnd-laranja-claro: #ffd08a;
+  --fnd-marinho: #1e2b4b;
+  --fnd-azul: #163d84;
+  --fnd-petroleo: #016d6b;
+  --fnd-bege: #f3eee4;
+  --fnd-tinta: #131220;
+  --fnd-branco: #ffffff;
+  --fnd-texto-sobre-marinho: #dfe4f1;
+  --fnd-texto-sobre-petroleo: #e6f2f1;
+  --fnd-texto-sobre-petroleo-forte: #f1f7f6;
+
+  /* Placeholders "A confirmar" */
+  --fnd-pendente-claro-borda: #c77a00;
+  --fnd-pendente-claro-fundo: #fff4e0;
+  --fnd-pendente-claro-texto: #6b4100;
+
+  --fnd-fonte-titulo: "Montserrat", sans-serif;
+  --fnd-fonte-texto: "Open Sans", system-ui, sans-serif;
+
+  /* Largura máxima e respiro lateral (no protótipo: clamp(16px, 4cqi, 48px)) */
+  --fnd-largura: 1200px;
+  --fnd-respiro: clamp(16px, 4vw, 48px);
+
+  /* O .footer do site tem margin-top: 100px (Footer.css) para o logo circular vazar
+     para cima; essa margem é transparente e mostrava o fundo branco do body.
+     A margem negativa anula esse espaço só aqui (as margens se somam: 100 - 100 = 0):
+     o Footer encosta no Acompanhe e o logo circular fica por cima do marinho.
+     O respiro até o logo é o padding-bottom do Acompanhe (Acompanhe.css). */
+  --fnd-respiro-footer: 100px;
+  margin-bottom: calc(-1 * var(--fnd-respiro-footer));
+
+  background: var(--fnd-bege);
+  color: var(--fnd-tinta);
+  font-family: var(--fnd-fonte-texto);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/*
+ * Estilos no <html> só enquanto a página está aberta (a classe .fnd-html é
+ * colocada/removida pelo index.jsx). As variáveis --fnd-* não existem no <html>,
+ * por isso as cores aqui são literais (laranja #ffaa2a, marinho #1e2b4b).
+ */
+
+/* Sem navbar fixa nesta página: a rolagem até as seções para no topo delas. */
+html.fnd-html {
+  scroll-padding-top: 0;
+}
+
+/* Barra de rolagem principal: trilho marinho, polegar laranja arredondado.
+   Chrome/Edge/Safari usam ::-webkit-scrollbar. O Chrome pega o estilo da barra
+   principal do <body> (e não do <html>), por isso os seletores cobrem os dois.
+   O Chrome ignora essas regras se scrollbar-color estiver definido, então
+   scrollbar-color fica só para o Firefox (bloco @supports abaixo). */
+html.fnd-html::-webkit-scrollbar,
+html.fnd-html body::-webkit-scrollbar {
+  width: 12px;
+}
+
+html.fnd-html::-webkit-scrollbar-track,
+html.fnd-html body::-webkit-scrollbar-track {
+  background: #1e2b4b;
+}
+
+html.fnd-html::-webkit-scrollbar-thumb,
+html.fnd-html body::-webkit-scrollbar-thumb {
+  background: #ffaa2a;
+  border: 2px solid #1e2b4b;
+  border-radius: 10px;
+}
+
+html.fnd-html::-webkit-scrollbar-thumb:hover,
+html.fnd-html body::-webkit-scrollbar-thumb:hover {
+  background: #ffbb55;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html.fnd-html {
+    scrollbar-color: #ffaa2a #1e2b4b;
+  }
+}
+
+/*
+ * Neutraliza as regras globais de elemento (section, h1-h3, p) só dentro da página.
+ * :where() deixa a especificidade igual à das regras globais (0,0,1): como este
+ * arquivo carrega depois do global.css, ele vence, e qualquer classe fnd- vence ele.
+ */
+:where(.fnd-page) section {
+  padding: 0;
+}
+
+:where(.fnd-page) h1,
+:where(.fnd-page) h2,
+:where(.fnd-page) h3,
+:where(.fnd-page) h4,
+:where(.fnd-page) p {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+/* Container das seções */
+.fnd-container {
+  position: relative;
+  /* No protótipo o max-width (1200px) vale só para o conteúdo (box-sizing: content-box);
+     aqui o reset é border-box, então somamos o respiro dos dois lados. */
+  max-width: calc(var(--fnd-largura) + 2 * var(--fnd-respiro));
+  margin: 0 auto;
+  padding-inline: var(--fnd-respiro);
+}
+
+/* Selo (pílula com ícone) usado como título de seção */
+.fnd-selo {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font: 700 18px / 1.2 var(--fnd-fonte-titulo);
+}
+
+.fnd-selo--petroleo {
+  background: var(--fnd-petroleo);
+  color: var(--fnd-branco);
+}
+
+.fnd-selo--laranja {
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+}
+
+.fnd-selo--pequeno {
+  font-size: 15px;
+}
+
+.fnd-selo svg {
+  flex-shrink: 0;
+}
+
+/* Padrão de pontinhos decorativo (cor e tamanho definidos em cada seção) */
+.fnd-pontos {
+  position: absolute;
+  pointer-events: none;
+}
+
+/* Texto só para leitores de tela */
+.fnd-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Foco visível em todos os links e botões da página */
+.fnd-page a:focus-visible,
+.fnd-page button:focus-visible {
+  outline: 3px solid var(--fnd-laranja);
+  outline-offset: 3px;
+}
