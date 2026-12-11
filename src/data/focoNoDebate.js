@@ -1,3 +1,7 @@
+import { alumnis } from "./alumnis";
+import { curators } from "./curators";
+import { members } from "./members";
+
 // Dados do Foco no Debate (/projetos/foco-no-debate).
 // Os TEXTOS (perguntas, nomes das trilhas etc.) ficam no i18n, no bloco
 // "focoNoDebate" de src/locales/*.json. Aqui só ficam números, ids e links.
@@ -14,7 +18,7 @@ export const FND_LINKS = {
 // focoNoDebate.episodios.trilhas.<id>.nome no i18n.
 export const FND_TRILHAS = ["fundamentos", "eleicoes", "depois-das-urnas"];
 
-// n: número sequencial do episódio (1 a 25). As capas no Instagram pulam o 11:
+// n: número sequencial do episódio (1 a 26). As capas no Instagram pulam o 11:
 // a capa "Ep. 12" é o episódio 11, e daí em diante cada capa está um número à frente.
 export const FND_EPISODIOS = [
   { n: 1, trilha: "fundamentos", url: "https://www.instagram.com/globalshapersfloripa/reel/DaoGQACBa7N/" },
@@ -42,6 +46,7 @@ export const FND_EPISODIOS = [
   { n: 23, trilha: "depois-das-urnas", url: "https://www.instagram.com/globalshapersfloripa/reel/Dfp-LiduUKd/" },
   { n: 24, trilha: "depois-das-urnas", url: "https://www.instagram.com/globalshapersfloripa/reel/DgGS71kubdE/" },
   { n: 25, trilha: "depois-das-urnas", url: "https://www.instagram.com/globalshapersfloripa/reel/DgP8_FvOCRH/" },
+  { n: 26, trilha: "depois-das-urnas", url: "https://www.instagram.com/p/DgvfpjuuyGp/" },
 ];
 
 // Perguntas que flutuam no hero, na ordem do protótipo.
@@ -57,3 +62,68 @@ export const FND_HERO_PERGUNTAS = [
 export function urlDoEpisodio(n) {
   return FND_EPISODIOS.find((ep) => ep.n === n)?.url ?? null;
 }
+
+// ---------------------------------------------------------------------------
+// Equipe (seção "Quem faz")
+// nome: exatamente como aparece em members.js, curators.js ou alumnis.js.
+// noHub: false = pessoa que ainda não está no site (sem foto, só o primeiro nome).
+// funcoes: chaves de focoNoDebate.quemFaz.funcoes no i18n.
+const EQUIPE = [
+  { nome: "Catherine", funcoes: ["roteiro", "gravacao"] },
+  { nome: "Luiza Montanheri", funcoes: ["roteiro", "artes"] },
+  { nome: "Luiza Rosa", funcoes: ["roteiro"] },
+  { nome: "Maria Clara", funcoes: ["roteiro", "gravacao"] },
+  { nome: "Isadora", funcoes: ["identidadeVisual", "gravacao", "edicao"] },
+  { nome: "Gabrielle Schneider", funcoes: ["gravacao", "edicao", "postagem"] },
+  { nome: "Layse Gabrielly", funcoes: ["gravacao", "edicao"] },
+  { nome: "Bruna Rosa", funcoes: ["gravacao", "edicao"] },
+  { nome: "Ana Clara", funcoes: ["gravacao"] },
+  { nome: "Luis F. Martins", funcoes: ["gravacao"] },
+  { nome: "Luis F. Serigheli", funcoes: ["gravacao"] },
+  { nome: "Leonardo", funcoes: ["gravacao"] },
+  // "Dani" não tem registro com esse nome (há uma "Daniela"): sem foto até confirmar.
+  { nome: "Dani", funcoes: ["postagem"], noHub: false },
+  { nome: "Ana Julia", funcoes: ["edicao", "postagem"], noHub: false },
+  { nome: "Ana Leonetti", funcoes: ["gravacao", "edicao"], noHub: false },
+  { nome: "Alícia", funcoes: ["gravacao"], noHub: false },
+  { nome: "Kenia", funcoes: ["gravacao"], noHub: false },
+  // Há registros "Milla" e "Sophia" em members.js, mas não foi confirmado que são as mesmas pessoas.
+  { nome: "Milla", funcoes: ["gravacao"], noHub: false },
+  { nome: "Sophia", funcoes: ["gravacao"], noHub: false },
+];
+
+const CARGO_COORDENACAO = "Co-liderança • Foco no Debate";
+const PESSOAS_DO_HUB = [...members, ...curators, ...alumnis];
+
+// Só aceita registro único com o nome exato; sem registro ou ambíguo = sem foto.
+function registroDoHub(nome) {
+  const achados = PESSOAS_DO_HUB.filter((p) => p.name === nome);
+  return achados.length === 1 ? achados[0] : null;
+}
+
+function linkCompleto(url) {
+  if (!url) return null;
+  return /^https?:\/\//.test(url) ? url : `https://${url}`;
+}
+
+const porNome = (a, b) => a.nome.localeCompare(b.nome, "pt-BR");
+
+// Ordem: coordenação, depois quem tem foto, depois quem não tem; alfabética em cada grupo.
+export const FND_EQUIPE = (() => {
+  const pessoas = EQUIPE.map(({ nome, funcoes, noHub = true }) => {
+    const registro = noHub ? registroDoHub(nome) : null;
+    const coordena = registro?.role === CARGO_COORDENACAO;
+    return {
+      nome: registro?.name ?? nome,
+      foto: registro?.image ?? null,
+      linkedin: linkCompleto(registro?.linkedin),
+      funcoes: coordena ? ["coordenacao", ...funcoes] : funcoes,
+      coordena,
+    };
+  });
+
+  const coordenacao = pessoas.filter((p) => p.coordena).sort(porNome);
+  const comFoto = pessoas.filter((p) => !p.coordena && p.foto).sort(porNome);
+  const semFoto = pessoas.filter((p) => !p.coordena && !p.foto).sort(porNome);
+  return [...coordenacao, ...comFoto, ...semFoto];
+})();

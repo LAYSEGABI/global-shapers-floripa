@@ -338,13 +338,13 @@
         "22": "How does the City Council work?",
         "23": "What are municipal taxes for?",
         "24": "Who decides on public transportation?",
-        "25": "Who decides on sanitation?"
+        "25": "Who decides on sanitation?",
+        "26": "Who decides on education?"
       }
     },
     "pontoEmComum": {
       "selo": "Born inside Foco no Debate",
       "titulo": "Ponto em Comum",
-      "subtitulo": "Different ideas. One space to talk it out.",
       "descricao": "Ponto em Comum was born inside Foco no Debate: a debate competition about politics and public policy. It's a space to hear other perspectives and learn to have a real conversation, even when opinions clash.",
       "citacao": "“Here, disagreeing doesn't mean attacking. And listening doesn't mean agreeing.”",
       "discordar": "disagree",
@@ -385,7 +385,22 @@
       "texto": "Foco no Debate is a <strong>Global Shapers Florianópolis</strong> project. The episodes are made in partnership with <strong>JCI Florianópolis</strong> and <strong>Política em Fatos</strong>. Ponto em Comum was organized by those three organizations together with the <strong>Sociedade de Debates da UFSC</strong>, and UFSC provided the venue.",
       "parceirosAria": "Organizations involved",
       "equipeTitulo": "Team",
-      "foto": "Photo"
+      "linkedinAria": "{{nome}} on LinkedIn",
+      "parceiros": {
+        "jci": "Co-developed the actions, brought its team's know-how to the training sessions and debate day, and brought judges to Ponto em Comum.",
+        "politicaEmFatos": "Co-author of the episodes, partnering on production and outreach.",
+        "sociedadeDeDebates": "Supported the actions and training, brought judges and set up the brackets and debate format.",
+        "ufsc": "Provided the venue for the Ponto em Comum final."
+      },
+      "funcoes": {
+        "coordenacao": "Coordination",
+        "roteiro": "Script",
+        "identidadeVisual": "Visual identity",
+        "artes": "Artwork",
+        "gravacao": "Filming",
+        "edicao": "Editing",
+        "postagem": "Posting"
+      }
     },
     "acompanhe": {
       "selo": "Follow along",
@@ -399,9 +414,7 @@
     },
     "pendente": {
       "rotulo": "To be confirmed",
-      "vencedor": "Winner: to be confirmed",
-      "parceiros": "each partner's role, in one line",
-      "equipe": "names and roles of who coordinates, writes, edits and hosts"
+      "vencedor": "Winner: to be confirmed"
     }
   }
 }

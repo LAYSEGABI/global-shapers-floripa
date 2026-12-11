@@ -1,19 +1,62 @@
 import { Trans, useTranslation } from "react-i18next";
 import { Users } from "lucide-react";
-import { MOSTRAR_PENDENTES } from "../../pendentes";
-import Pendente from "../Pendente/Pendente";
+import { FND_EQUIPE } from "../../../../data/focoNoDebate";
 import "./QuemFaz.css";
 
-// Nomes próprios (não traduzidos). tom define o estilo do chip.
-const ORGANIZACOES = [
-  { nome: "Global Shapers Florianópolis", tom: "cheio" },
-  { nome: "JCI Florianópolis", tom: "marinho" },
-  { nome: "Política em Fatos", tom: "marinho" },
-  { nome: "Sociedade de Debates da UFSC", tom: "petroleo" },
-  { nome: "UFSC", tom: "petroleo" },
+// Nomes próprios (não traduzidos). id: chave do papel em focoNoDebate.quemFaz.parceiros.
+// tom: cor do destaque do nome.
+const PARCEIROS = [
+  { id: "jci", nome: "JCI Florianópolis", tom: "marinho" },
+  { id: "politicaEmFatos", nome: "Política em Fatos", tom: "marinho" },
+  { id: "sociedadeDeDebates", nome: "Sociedade de Debates da UFSC", tom: "petroleo" },
+  { id: "ufsc", nome: "UFSC", tom: "petroleo" },
 ];
 
-const VAGAS_DE_FOTO = 3;
+function iniciais(nome) {
+  const partes = nome.split(" ").filter(Boolean);
+  const letras = partes.length > 1 ? [partes[0], partes.at(-1)] : partes;
+  return letras.map((p) => p[0].toUpperCase()).join("");
+}
+
+function Pessoa({ nome, foto, linkedin, funcoes }) {
+  const { t } = useTranslation();
+
+  const avatar = foto ? (
+    <img className="fnd-quemfaz__avatar" src={foto} alt="" width="96" height="96" loading="lazy" />
+  ) : (
+    <span className="fnd-quemfaz__avatar fnd-quemfaz__avatar--iniciais" aria-hidden="true">
+      {iniciais(nome)}
+    </span>
+  );
+
+  const identidade = (
+    <>
+      {avatar}
+      <span className="fnd-quemfaz__nome">{nome}</span>
+    </>
+  );
+
+  return (
+    <li className="fnd-quemfaz__pessoa">
+      {linkedin ? (
+        <a
+          className="fnd-quemfaz__identidade fnd-quemfaz__identidade--link"
+          href={linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={t("focoNoDebate.quemFaz.linkedinAria", { nome })}
+        >
+          {identidade}
+        </a>
+      ) : (
+        <span className="fnd-quemfaz__identidade">{identidade}</span>
+      )}
+      <span className="fnd-quemfaz__funcoes">
+        {funcoes.map((f) => t(`focoNoDebate.quemFaz.funcoes.${f}`)).join(" · ")}
+      </span>
+    </li>
+  );
+}
 
 export default function QuemFaz() {
   const { t } = useTranslation();
@@ -29,34 +72,24 @@ export default function QuemFaz() {
           <p className="fnd-quemfaz__descricao">
             <Trans i18nKey="focoNoDebate.quemFaz.texto" components={{ strong: <strong /> }} />
           </p>
-          <ul className="fnd-quemfaz__chips" aria-label={t("focoNoDebate.quemFaz.parceirosAria")}>
-            {ORGANIZACOES.map(({ nome, tom }) => (
-              <li key={nome} className={`fnd-quemfaz__chip fnd-quemfaz__chip--${tom}`}>
-                {nome}
+          <ul className="fnd-quemfaz__parceiros" aria-label={t("focoNoDebate.quemFaz.parceirosAria")}>
+            {PARCEIROS.map(({ id, nome, tom }) => (
+              <li key={id} className={`fnd-quemfaz__parceiro fnd-quemfaz__parceiro--${tom}`}>
+                <strong className="fnd-quemfaz__parceiro-nome">{nome}</strong>
+                <span>{t(`focoNoDebate.quemFaz.parceiros.${id}`)}</span>
               </li>
             ))}
           </ul>
-          <Pendente tom="claro" rotulo={t("focoNoDebate.pendente.rotulo")}>
-            {t("focoNoDebate.pendente.parceiros")}
-          </Pendente>
         </div>
 
-        {/* Equipe ainda não confirmada: a coluna inteira (título e fotos) segue MOSTRAR_PENDENTES */}
-        {MOSTRAR_PENDENTES && (
-          <div className="fnd-quemfaz__equipe">
-            <h3 className="fnd-quemfaz__equipe-titulo">{t("focoNoDebate.quemFaz.equipeTitulo")}</h3>
-            <ul className="fnd-quemfaz__fotos">
-              {Array.from({ length: VAGAS_DE_FOTO }, (_, i) => (
-                <Pendente key={i} as="li" tom="claro" className="fnd-quemfaz__foto">
-                  {t("focoNoDebate.quemFaz.foto")}
-                </Pendente>
-              ))}
-            </ul>
-            <Pendente tom="claro" rotulo={`${t("focoNoDebate.pendente.rotulo")}:`} className="fnd-quemfaz__equipe-pendente">
-              {t("focoNoDebate.pendente.equipe")}
-            </Pendente>
-          </div>
-        )}
+        <div className="fnd-quemfaz__equipe">
+          <h3 className="fnd-quemfaz__equipe-titulo">{t("focoNoDebate.quemFaz.equipeTitulo")}</h3>
+          <ul className="fnd-quemfaz__pessoas">
+            {FND_EQUIPE.map((pessoa) => (
+              <Pessoa key={pessoa.nome} {...pessoa} />
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

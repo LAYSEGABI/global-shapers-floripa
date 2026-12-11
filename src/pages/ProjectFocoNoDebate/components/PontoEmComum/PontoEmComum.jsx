@@ -45,7 +45,6 @@ export default function PontoEmComum() {
                 ))}
               </span>
             </h2>
-            <p className="fnd-pec__subtitulo">{k("subtitulo")}</p>
             <p className="fnd-pec__descricao">{k("descricao")}</p>
           </div>
 

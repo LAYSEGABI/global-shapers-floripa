@@ -339,13 +339,13 @@
         "22": "¿Cómo funciona el Concejo Municipal?",
         "23": "¿Para qué sirven los impuestos municipales?",
         "24": "¿Quién decide sobre el transporte público?",
-        "25": "¿Quién decide sobre el saneamiento?"
+        "25": "¿Quién decide sobre el saneamiento?",
+        "26": "¿Quién decide sobre la educación?"
       }
     },
     "pontoEmComum": {
       "selo": "Nació dentro de Foco no Debate",
       "titulo": "Ponto em Comum",
-      "subtitulo": "Ideas distintas. Un espacio para dialogar.",
       "descricao": "Dentro de Foco no Debate nació Ponto em Comum, un torneo de debate sobre política y políticas públicas. Es un espacio para escuchar otras miradas y aprender a dialogar, incluso cuando las opiniones no coinciden.",
       "citacao": "“Aquí, disentir no significa atacar. Y escuchar no significa estar de acuerdo.”",
       "discordar": "disentir",
@@ -386,7 +386,22 @@
       "texto": "Foco no Debate es un proyecto de <strong>Global Shapers Florianópolis</strong>. Los episodios se hacen junto con <strong>JCI Florianópolis</strong> y <strong>Política em Fatos</strong>. Ponto em Comum lo organizaron esas tres organizaciones junto con la <strong>Sociedade de Debates da UFSC</strong>, y la UFSC cedió el espacio del evento.",
       "parceirosAria": "Organizaciones involucradas",
       "equipeTitulo": "Equipo",
-      "foto": "Foto"
+      "linkedinAria": "LinkedIn de {{nome}}",
+      "parceiros": {
+        "jci": "Desarrolló las acciones en conjunto, aportó la experiencia de su equipo en las capacitaciones y el día del debate, y trajo jueces para Ponto em Comum.",
+        "politicaEmFatos": "Coautor de los episodios, aliado en la producción y la difusión.",
+        "sociedadeDeDebates": "Apoyó las acciones y las capacitaciones, trajo jueces y organizó las llaves y el formato del debate.",
+        "ufsc": "Cedió el espacio para la final de Ponto em Comum."
+      },
+      "funcoes": {
+        "coordenacao": "Coordinación",
+        "roteiro": "Guion",
+        "identidadeVisual": "Identidad visual",
+        "artes": "Artes",
+        "gravacao": "Grabación",
+        "edicao": "Edición",
+        "postagem": "Publicación"
+      }
     },
     "acompanhe": {
       "selo": "Síguenos",
@@ -400,9 +415,7 @@
     },
     "pendente": {
       "rotulo": "A confirmar",
-      "vencedor": "Ganador(a): a confirmar",
-      "parceiros": "el rol de cada organización, en una línea",
-      "equipe": "nombres y funciones de quienes coordinan, escriben, editan y presentan"
+      "vencedor": "Ganador(a): a confirmar"
     }
   }
 }

@@ -338,13 +338,13 @@
         "22": "Como funciona a Câmara de Vereadores?",
         "23": "Para que servem os impostos municipais?",
         "24": "Quem decide sobre transporte público?",
-        "25": "Quem decide sobre saneamento?"
+        "25": "Quem decide sobre saneamento?",
+        "26": "Quem decide sobre educação?"
       }
     },
     "pontoEmComum": {
       "selo": "Nasceu dentro do Foco no Debate",
       "titulo": "Ponto em Comum",
-      "subtitulo": "Diferentes ideias. Um espaço para dialogar.",
       "descricao": "Dentro do Foco no Debate nasceu o Ponto em Comum, um concurso de debates sobre política e políticas públicas. É um espaço para ouvir outras perspectivas e aprender a dialogar mesmo quando as opiniões divergem.",
       "citacao": "“Aqui, discordar não significa atacar. E ouvir não significa concordar.”",
       "discordar": "discordar",
@@ -385,7 +385,22 @@
       "texto": "O Foco no Debate é um projeto do <strong>Global Shapers Florianópolis</strong>. Os episódios são feitos em parceria com a <strong>JCI Florianópolis</strong> e o <strong>Política em Fatos</strong>. O Ponto em Comum foi realizado pelas três organizações junto com a <strong>Sociedade de Debates da UFSC</strong>, e a UFSC cedeu o espaço do evento.",
       "parceirosAria": "Organizações envolvidas",
       "equipeTitulo": "Equipe",
-      "foto": "Foto"
+      "linkedinAria": "LinkedIn de {{nome}}",
+      "parceiros": {
+        "jci": "Desenvolveu as ações em conjunto, levou a experiência da equipe às capacitações e ao dia do debate e trouxe juízes para o Ponto em Comum.",
+        "politicaEmFatos": "Coautor dos episódios, parceiro na produção e na divulgação.",
+        "sociedadeDeDebates": "Apoiou as ações e as capacitações, trouxe juízes e organizou as chaves e o formato do debate.",
+        "ufsc": "Cedeu o espaço da final do Ponto em Comum."
+      },
+      "funcoes": {
+        "coordenacao": "Coordenação",
+        "roteiro": "Roteiro",
+        "identidadeVisual": "Identidade visual",
+        "artes": "Artes",
+        "gravacao": "Gravação",
+        "edicao": "Edição",
+        "postagem": "Postagem"
+      }
     },
     "acompanhe": {
       "selo": "Acompanhe",
@@ -399,9 +414,7 @@
     },
     "pendente": {
       "rotulo": "A confirmar",
-      "vencedor": "Vencedor(a): a confirmar",
-      "parceiros": "o papel de cada parceiro, em uma linha",
-      "equipe": "nomes e funções de quem coordena, roteiriza, edita e apresenta"
+      "vencedor": "Vencedor(a): a confirmar"
     }
   }
 }
