@@ -1,5 +1,6 @@
 import "./Footer.css";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 // Importe sua logo branca
 import LogoBranca from "../../assets/Logos/GSF-branca-fundo-azul.png";
@@ -23,17 +24,17 @@ export default function Footer() {
             <div className="footer-col">
               <h4>{t("footer.hub.title")}</h4>
               <ul>
-                <li><a href="#about">{t("footer.hub.links.about")}</a></li>
-                <li><a href="#community">{t("footer.hub.links.community")}</a></li>
-                <li><a href="#events">{t("footer.hub.links.events")}</a></li>
+                <li><Link to="/#about">{t("footer.hub.links.about")}</Link></li>
+                <li><Link to="/#community">{t("footer.hub.links.community")}</Link></li>
+                <li><Link to="/#events">{t("footer.hub.links.events")}</Link></li>
               </ul>
             </div>
             <div className="footer-col">
               <h4>{t("footer.initiatives.title")}</h4>
               <ul>
                 <li><a href="https://ecotrilhas.globalshapersflorianopolis.com.br/">{t("footer.initiatives.ecotrails")}</a></li>
-                <li><a href="#projects">{t("footer.initiatives.debateFocus")}</a></li>
-                <li><a href="#projects">{t("footer.initiatives.shaperLab")}</a></li>
+                <li><Link to="/#projects">{t("footer.initiatives.debateFocus")}</Link></li>
+                <li><Link to="/#projects">{t("footer.initiatives.shaperLab")}</Link></li>
                 <li><a href="https://languageexchange.globalshapersflorianopolis.com.br/" target="_blank" 
                   rel="noreferrer">{t("footer.initiatives.languageExchange")}</a></li>
               </ul>
@@ -69,16 +70,16 @@ export default function Footer() {
             <div className="footer-col">
               <h4>{t("footer.events.title")}</h4>
               <ul>
-                <li><a href="#events">{t("footer.events.regionalSouth")}</a></li>
-                <li><a href="#events">{t("footer.events.national")}</a></li>
-                <li><a href="#events">{t("footer.events.summit")}</a></li>
+                <li><Link to="/#events">{t("footer.events.regionalSouth")}</Link></li>
+                <li><Link to="/#events">{t("footer.events.national")}</Link></li>
+                <li><Link to="/#events">{t("footer.events.summit")}</Link></li>
               </ul>
             </div>
             <div className="footer-col">
               <h4>{t("footer.engage.title")}</h4>
               <ul>
-                <li><a href="#join-us">{t("footer.engage.join")}</a></li>
-                <li><a href="#support">{t("footer.engage.support")}</a></li>
+                <li><Link to="/#join-us">{t("footer.engage.join")}</Link></li>
+                <li><Link to="/#support">{t("footer.engage.support")}</Link></li>
                 <li><a href="https://www.instagram.com/breshapersfloripa">{t("footer.engage.breshapers")}</a></li>
               </ul>
             </div>

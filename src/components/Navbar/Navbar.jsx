@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import "./Navbar.css";
 import logo from "../../assets/Logos/GSF-azul.svg";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 import FlagPT from "../../assets/Flags/bandeira-do-brasil.jpg";
 import FlagEN from "../../assets/Flags/estados-unidos.jpg";
@@ -44,22 +45,22 @@ function Navbar() {
   return (
     <header className="navbar" ref={navbarRef}>
       <div className="container navbar-container">
-        <a href="#hero" className="navbar-logo" onClick={closeMenu}>
+        <Link to="/" className="navbar-logo" onClick={closeMenu}>
           <img src={logo} alt="Global Shapers Florianópolis" />
-        </a>
+        </Link>
 
         <nav className={`navbar-links ${menuOpen ? "active" : ""}`}>
-          <a href="#about" onClick={closeMenu}>{t('navbar.links.about')}</a>
-          <a href="#community" onClick={closeMenu}>{t('navbar.links.community')}</a>
-          <a href="#projects" onClick={closeMenu}>{t('navbar.links.projects')}</a>
-          <a href="#events" onClick={closeMenu}>{t('navbar.links.events')}</a>
-          <a href="#support" onClick={closeMenu}>{t('navbar.links.support')}</a>
-          <a href="#actions" onClick={closeMenu}>{t('navbar.links.actions')}</a>
+          <Link to="/#about" onClick={closeMenu}>{t('navbar.links.about')}</Link>
+          <Link to="/#community" onClick={closeMenu}>{t('navbar.links.community')}</Link>
+          <Link to="/#projects" onClick={closeMenu}>{t('navbar.links.projects')}</Link>
+          <Link to="/#events" onClick={closeMenu}>{t('navbar.links.events')}</Link>
+          <Link to="/#support" onClick={closeMenu}>{t('navbar.links.support')}</Link>
+          <Link to="/#actions" onClick={closeMenu}>{t('navbar.links.actions')}</Link>
 
           {/* Botão Faça Parte no mobile */}
-          <a href="#join-us" className="mobile-cta" onClick={closeMenu}>
+          <Link to="/#join-us" className="mobile-cta" onClick={closeMenu}>
             {t('navbar.cta.join')}
-          </a>
+          </Link>
 
           {/* Botões de Idioma aparecem dentro do menu no celular */}
           <div className="language-switcher mobile-langs">
@@ -113,9 +114,9 @@ function Navbar() {
             </button>
           </div>
 
-          <a href="#join-us" className="navbar-cta">
+          <Link to="/#join-us" className="navbar-cta">
             {t('navbar.cta.join')}
-          </a>
+          </Link>
         </div>
 
         <button

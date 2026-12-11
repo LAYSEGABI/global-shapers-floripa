@@ -152,6 +152,12 @@ img {
   object-fit: cover;
 }
 
+/* Páginas internas: compensa a navbar fixa (a Home não usa) */
+.page-offset {
+  padding-top: 120px;
+  min-height: 70vh;
+}
+
 .text-center {
   text-align: center;
 }

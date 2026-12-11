@@ -239,5 +239,26 @@
       "breshapers": "Breshapers"
     },
     "copyright": "All rights reserved to Global Shapers Florianópolis @2026"
+  },
+
+  "pages": {
+    "siteName": "Global Shapers Florianópolis",
+    "projects": {
+      "title": "Projects"
+    },
+    "ecotrilhas": {
+      "title": "EcoTrilhas"
+    },
+    "focoNoDebate": {
+      "title": "Foco no Debate"
+    },
+    "shapersLab": {
+      "title": "Shapers Lab"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for doesn't exist or has been moved.",
+      "backHome": "Back to Home"
+    }
   }
 }
