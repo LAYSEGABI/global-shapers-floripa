@@ -38,7 +38,7 @@ const projectsList = [
     descriptionKey: "projects.shaper.description",
     coverImg: ShaperCover,
     logoImg: ShaperLogo,
-    link: "https://www.instagram.com/globalshapersfloripa/",
+    route: "/projetos/shapers-lab", // página interna: usa <Link> em vez de link externo
   }
 ];
 

@@ -34,7 +34,7 @@ export default function Footer() {
               <ul>
                 <li><a href="https://ecotrilhas.globalshapersflorianopolis.com.br/">{t("footer.initiatives.ecotrails")}</a></li>
                 <li><Link to="/projetos/foco-no-debate">{t("footer.initiatives.debateFocus")}</Link></li>
-                <li><Link to="/#projects">{t("footer.initiatives.shaperLab")}</Link></li>
+                <li><Link to="/projetos/shapers-lab">{t("footer.initiatives.shaperLab")}</Link></li>
                 <li><a href="https://languageexchange.globalshapersflorianopolis.com.br/" target="_blank" 
                   rel="noreferrer">{t("footer.initiatives.languageExchange")}</a></li>
               </ul>

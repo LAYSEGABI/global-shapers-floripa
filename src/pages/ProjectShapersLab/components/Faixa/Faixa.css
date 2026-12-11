@@ -1,0 +1,96 @@
+/*
+ * Faixa azul com as 5 palavras numa linha só.
+ * - A partir de 768px: estática e centralizada.
+ * - Abaixo de 768px: letreiro infinito (o grupo repetido 4 vezes, correndo para a esquerda).
+ * - Abaixo de 768px com prefers-reduced-motion: reduce: rolagem horizontal manual, sem barra.
+ * Nunca quebra linha.
+ */
+.sl-faixa {
+  --sl-faixa-gap: clamp(8px, 1.4vw, 20px);
+
+  display: flex;
+  justify-content: center; /* fallback para navegadores sem "safe" */
+  justify-content: safe center;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+
+  background: var(--sl-azul);
+  color: #fff;
+}
+
+/* Chrome/Edge/Safari: esconde a barra só aqui (o global.css estiliza ::-webkit-scrollbar). */
+.sl-faixa::-webkit-scrollbar {
+  display: none;
+}
+
+.sl-faixa__trilho {
+  display: flex;
+  flex-shrink: 0;
+  /* margin auto: centraliza quando cabe e vira 0 quando transborda (o início nunca fica cortado) */
+  margin: 0 auto;
+}
+
+.sl-faixa__grupo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: var(--sl-faixa-gap);
+  padding: 14px;
+
+  white-space: nowrap;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: clamp(13px, 1.5vw, 20px);
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Fora do letreiro: só uma cópia e sem a seta de emenda. */
+.sl-faixa__grupo--copia,
+.sl-faixa__seta--emenda {
+  display: none;
+}
+
+@keyframes sl-faixa-correr {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/*
+ * Letreiro. Cada grupo termina com a seta de emenda e um padding-right igual ao gap,
+ * então os 4 grupos têm exatamente a mesma largura e -50% cai no começo do terceiro,
+ * idêntico ao primeiro: o loop não tem salto.
+ */
+@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
+  .sl-faixa {
+    justify-content: flex-start;
+    overflow: hidden;
+  }
+
+  .sl-faixa__trilho {
+    margin: 0;
+    animation: sl-faixa-correr 22s linear infinite;
+  }
+
+  .sl-faixa__trilho:hover {
+    animation-play-state: paused;
+  }
+
+  .sl-faixa__grupo {
+    padding: 14px var(--sl-faixa-gap) 14px 0;
+  }
+
+  .sl-faixa__grupo--copia {
+    display: flex;
+  }
+
+  .sl-faixa__seta--emenda {
+    display: inline;
+  }
+}

@@ -1,0 +1,176 @@
+/* Seção "Jornada 2026": fundo azul com mancha lilás. */
+.sl-jornada {
+  position: relative;
+  overflow: hidden;
+  background: var(--sl-azul);
+
+  /* Destino de "Ver a jornada 2026" e do link "Jornada" do header. O header não é fixo: só um respiro (ver .sl-html em ShapersLab.css). */
+  scroll-margin-top: 16px;
+}
+
+.sl-jornada__mancha {
+  --sl-mancha-cor: var(--sl-lilas);
+  --sl-grade: 12px;
+  right: -8%;
+  top: -18%;
+  width: 52%;
+  height: 70%;
+}
+
+/* Celular: a mancha fica menor e no canto de cima, perto do título, longe do parágrafo. */
+@media (max-width: 768px) {
+  .sl-jornada__mancha {
+    top: -6%;
+    right: -20%;
+    width: 75%;
+    height: 28%;
+  }
+}
+
+.sl-jornada__conteudo {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 48px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ---------- Cabeçalho ---------- */
+
+.sl-jornada__cabecalho {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.sl-jornada__selo {
+  padding: 9px 12px;
+  background: var(--sl-preto);
+  color: #fff;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 800;
+  font-size: 13px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.sl-jornada__titulo {
+  font-weight: 900;
+  font-size: clamp(32px, 4.4vw, 58px);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.sl-jornada__titulo-linha {
+  display: block;
+}
+
+.sl-jornada__titulo-linha--1 {
+  color: #fff;
+}
+
+.sl-jornada__titulo-linha--2 {
+  color: var(--sl-preto);
+}
+
+.sl-jornada__descricao {
+  max-width: 620px;
+  color: #eef1fa;
+}
+
+/* ---------- Lista dos encontros ---------- */
+
+/*
+ * Grade sem linhas incompletas:
+ * - abaixo de 600px: 1 coluna;
+ * - de 600px a 1129px: 2 colunas, e o 5º card ocupa a linha inteira;
+ * - a partir de 1130px: 5 colunas iguais (abaixo disso, "Potencializar" e
+ *   "Protagonizar" em 18px não cabem inteiras no card).
+ */
+.sl-jornada__lista {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 600px) {
+  .sl-jornada__lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sl-jornada__item:nth-child(5) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1130px) {
+  .sl-jornada__lista {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .sl-jornada__item:nth-child(5) {
+    grid-column: auto;
+  }
+}
+
+/* Card sempre em coluna: número em cima, textos embaixo. */
+.sl-jornada__item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background: var(--sl-preto);
+}
+
+.sl-jornada__numero {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: clamp(44px, 4.6vw, 68px);
+  line-height: 0.85;
+  color: var(--sl-lilas);
+}
+
+.sl-jornada__texto {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Nenhuma palavra quebra no meio (o reset.css usa overflow-wrap: break-word). */
+.sl-jornada__verbo,
+.sl-jornada__tema {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.sl-jornada__verbo {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.sl-jornada__tema {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.3;
+  color: var(--sl-lilas);
+}
+
+.sl-jornada__data {
+  padding-top: 8px;
+  border-top: 1px solid #2c3550;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c9d2e8;
+}

@@ -1,0 +1,203 @@
+/* Seção "O que a gente aprendeu": fundo preto com mancha azul. */
+.sl-aprendizados {
+  position: relative;
+  overflow: hidden;
+  background: var(--sl-preto);
+  /* Destino de "Aprendemos" no header. O header não é fixo: só um respiro (ver .sl-html em ShapersLab.css). */
+  scroll-margin-top: 16px;
+}
+
+.sl-aprendizados__mancha {
+  left: -15%;
+  bottom: -10%;
+  width: 55%;
+  height: 60%;
+}
+
+.sl-aprendizados__conteudo {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 48px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ---------- Cabeçalho ---------- */
+
+.sl-aprendizados__cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px 32px;
+}
+
+/*
+ * flex-wrap: em telas estreitas a palavra mais longa do título não cabe ao lado da boca
+ * ("APRENDEU" tem ~182px a 30px; "APRENDIMOS", ~222px). Aí a boca desce para a linha
+ * de baixo em vez de a palavra quebrar no meio ou vazar.
+ */
+.sl-aprendizados__titulo-grupo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: clamp(12px, 2vw, 28px);
+}
+
+.sl-aprendizados__titulo {
+  overflow-wrap: normal; /* o reset.css usa break-word */
+  font-weight: 900;
+  font-size: clamp(30px, 4vw, 52px);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.sl-aprendizados__titulo-linha {
+  display: block;
+}
+
+.sl-aprendizados__titulo-linha--1 {
+  color: #fff;
+}
+
+.sl-aprendizados__titulo-linha--2 {
+  color: var(--sl-lilas);
+}
+
+/* Recorte decorativo; o object-fit: cover do global.css não corta nada com height: auto. */
+.sl-aprendizados__boca {
+  flex: 0 0 auto;
+  width: clamp(64px, 7vw, 110px);
+  height: auto;
+  transform: rotate(-8deg);
+}
+
+.sl-aprendizados__link {
+  padding: 14px 0;
+  border-bottom: 2px solid var(--sl-lilas);
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  transition: color var(--transition);
+}
+
+.sl-aprendizados__link:hover {
+  color: var(--sl-lilas);
+}
+
+.sl-aprendizados__link:focus-visible {
+  outline: 3px solid var(--sl-lilas);
+  outline-offset: 3px;
+}
+
+/* ---------- Grade de balões ---------- */
+
+.sl-aprendizados__grade {
+  display: grid;
+  /* min(300px, 100%): em telas de 320px a coluna útil tem 288px e não pode exigir 300. */
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 40px 20px;
+  align-items: start;
+}
+
+.sl-aprendizados__balao {
+  position: relative;
+  padding: 18px 18px 20px;
+}
+
+/* Temas de cor */
+.sl-aprendizados__balao--azul {
+  background: var(--sl-azul);
+  color: #fff;
+}
+
+.sl-aprendizados__balao--lilas {
+  background: var(--sl-lilas);
+  color: var(--sl-preto);
+}
+
+.sl-aprendizados__balao--branco {
+  background: #fff;
+  color: var(--sl-preto);
+}
+
+.sl-aprendizados__frase {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+/* Rabinho do balão: herda o fundo do tema. */
+.sl-aprendizados__rabinho {
+  position: absolute;
+  left: 28px;
+  bottom: -22px;
+  width: 40px;
+  height: 24px;
+  background: inherit;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+/*
+ * Legenda à direita, embaixo do balão. O rabinho ocupa de 28px a 68px na esquerda
+ * (e desce 22px): com padding-left de 72px o texto nunca chega nele.
+ */
+.sl-aprendizados__legenda {
+  margin-top: 8px;
+  padding-left: 72px;
+  text-align: right;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c9d2e8;
+}
+
+.sl-aprendizados__encontro {
+  color: #fff;
+}
+
+/* ---------- Frase de fechamento ---------- */
+
+.sl-aprendizados__fechamento {
+  max-width: 1100px;
+  margin: clamp(8px, 2vw, 24px) auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.sl-aprendizados__fechamento-frase {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: clamp(16px, 1.7vw, 22px);
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.sl-aprendizados__fechamento-parte1 {
+  color: #fff;
+}
+
+.sl-aprendizados__fechamento-parte2 {
+  color: var(--sl-lilas);
+}
+
+.sl-aprendizados__fechamento-legenda {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #c9d2e8;
+}
