@@ -3,6 +3,19 @@ import { useTranslation } from "react-i18next";
 import { ChevronLeft, ChevronRight, Play } from "lucide-react";
 import useArrastarComMouse from "./useArrastarComMouse";
 
+// Capas reais dos episódios, por número: capas/ep-NN.webp. Um episódio novo com
+// capa aparece sozinho; capa sem episódio nos dados não é usada.
+const ARQUIVOS_DAS_CAPAS = import.meta.glob("../../../../assets/Images/FocoNoDebate/capas/ep-*.webp", {
+  eager: true,
+  import: "default",
+});
+
+function capaDoEpisodio(n) {
+  const nome = `ep-${String(n).padStart(2, "0")}.webp`;
+  const caminho = Object.keys(ARQUIVOS_DAS_CAPAS).find((c) => c.endsWith(`/${nome}`));
+  return caminho ? ARQUIVOS_DAS_CAPAS[caminho] : null;
+}
+
 // Distância de uma "página" do carrossel: quantos cards inteiros cabem na área visível.
 function larguraDaPagina(faixa) {
   const primeiro = faixa.firstElementChild;
@@ -104,26 +117,30 @@ export default function Trilha({ id, episodios }) {
         {...arrastoHandlers}
       >
         {episodios.map(({ n, url }) => {
-          const rotuloEp = t("focoNoDebate.episodios.rotuloEp", { n });
           const pergunta = t(`focoNoDebate.episodios.perguntas.${n}`);
+          const capa = capaDoEpisodio(n);
 
           return (
             <li key={n} className="fnd-trilha__item">
               <a
-                className={`fnd-capa fnd-capa--${id}`}
+                className="fnd-capa"
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={t("focoNoDebate.episodios.capaAria", { n, pergunta })}
               >
-                <span className="fnd-capa__topo">
-                  <span className="fnd-capa__ep">{rotuloEp}</span>
-                  <span className="fnd-capa__play" aria-hidden="true">
-                    <Play size={11} fill="currentColor" strokeWidth={0} />
-                  </span>
-                </span>
-                <span className="fnd-capa__pergunta">
-                  <span className="fnd-capa__faixa">{pergunta}</span>
+                {capa && (
+                  <img
+                    className="fnd-capa__imagem"
+                    src={capa}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    draggable="false"
+                  />
+                )}
+                <span className="fnd-capa__play" aria-hidden="true">
+                  <Play size={11} fill="currentColor" strokeWidth={0} />
                 </span>
               </a>
             </li>

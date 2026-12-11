@@ -324,22 +324,22 @@
         "8": "How does Brazil's electoral system work?",
         "9": "So who am I voting for this election?",
         "10": "Electronic voting machines: how do they work?",
-        "11": "What happens if I don't vote?",
-        "12": "Has voting always been a right?",
-        "13": "Blank vs. spoiled ballots: what's the difference?",
-        "14": "How can you spot fake news?",
-        "15": "What are election polls, and how do you read them?",
-        "16": "Why do political parties exist?",
-        "17": "What role does social media play in politics?",
-        "18": "Is voting enough?",
-        "19": "How do you keep track of what elected officials are doing?",
-        "20": "How do you get in touch with city councilors and deputies?",
-        "21": "What are public hearings?",
-        "22": "How does the City Council work?",
-        "23": "What are municipal taxes for?",
-        "24": "Who decides on public transportation?",
-        "25": "Who decides on sanitation?",
-        "26": "Who decides on education?"
+        "12": "What happens if I don't vote?",
+        "13": "Has voting always been a right?",
+        "14": "Blank vs. spoiled ballots: what's the difference?",
+        "15": "How can you spot fake news?",
+        "16": "What are election polls, and how do you read them?",
+        "17": "Why do political parties exist?",
+        "18": "What role does social media play in politics?",
+        "19": "Is voting enough?",
+        "20": "How do you keep track of what elected officials are doing?",
+        "21": "How do you get in touch with city councilors and deputies?",
+        "22": "What are public hearings?",
+        "23": "How does the City Council work?",
+        "24": "What are municipal taxes for?",
+        "25": "Who decides on public transportation?",
+        "26": "Who decides on sanitation?",
+        "27": "Who decides on education?"
       }
     },
     "pontoEmComum": {
@@ -377,6 +377,7 @@
       "finalRotulo": "The final",
       "finalData": "September 26, 2026",
       "finalLocal": "UFSC's Socioeconomic Center (CSE)",
+      "vencedor": "Winner: Heitor",
       "segundaEdicao": "<strong>2nd edition:</strong> planned for the second half of 2027. More details soon.",
       "lema": "“We won't always agree. We'll always talk.”"
     },
@@ -413,8 +414,7 @@
       "emailAria": "Email Global Shapers Florianópolis"
     },
     "pendente": {
-      "rotulo": "To be confirmed",
-      "vencedor": "Winner: to be confirmed"
+      "rotulo": "To be confirmed"
     }
   },
 

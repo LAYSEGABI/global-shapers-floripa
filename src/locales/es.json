@@ -325,22 +325,22 @@
         "8": "¿Cómo funciona el sistema electoral brasileño?",
         "9": "En estas elecciones, ¿a quién voy a votar?",
         "10": "Urna electrónica: ¿cómo funciona?",
-        "11": "¿Qué pasa si no voto?",
-        "12": "¿Votar siempre fue un derecho?",
-        "13": "Voto en blanco y voto nulo: ¿cuál es la diferencia?",
-        "14": "¿Cómo reconocer una noticia falsa?",
-        "15": "¿Qué son las encuestas electorales y cómo interpretarlas?",
-        "16": "¿Por qué existen los partidos políticos?",
-        "17": "¿Qué papel juegan las redes sociales en la política?",
-        "18": "¿Basta con votar?",
-        "19": "¿Cómo seguir el trabajo de los políticos electos?",
-        "20": "¿Cómo contactar a concejales y diputados?",
-        "21": "¿Qué son las audiencias públicas?",
-        "22": "¿Cómo funciona el Concejo Municipal?",
-        "23": "¿Para qué sirven los impuestos municipales?",
-        "24": "¿Quién decide sobre el transporte público?",
-        "25": "¿Quién decide sobre el saneamiento?",
-        "26": "¿Quién decide sobre la educación?"
+        "12": "¿Qué pasa si no voto?",
+        "13": "¿Votar siempre fue un derecho?",
+        "14": "Voto en blanco y voto nulo: ¿cuál es la diferencia?",
+        "15": "¿Cómo reconocer una noticia falsa?",
+        "16": "¿Qué son las encuestas electorales y cómo interpretarlas?",
+        "17": "¿Por qué existen los partidos políticos?",
+        "18": "¿Qué papel juegan las redes sociales en la política?",
+        "19": "¿Basta con votar?",
+        "20": "¿Cómo seguir el trabajo de los políticos electos?",
+        "21": "¿Cómo contactar a concejales y diputados?",
+        "22": "¿Qué son las audiencias públicas?",
+        "23": "¿Cómo funciona el Concejo Municipal?",
+        "24": "¿Para qué sirven los impuestos municipales?",
+        "25": "¿Quién decide sobre el transporte público?",
+        "26": "¿Quién decide sobre el saneamiento?",
+        "27": "¿Quién decide sobre la educación?"
       }
     },
     "pontoEmComum": {
@@ -378,6 +378,7 @@
       "finalRotulo": "La final",
       "finalData": "26 de septiembre de 2026",
       "finalLocal": "Centro Socioeconómico (CSE) de la UFSC",
+      "vencedor": "Ganador: Heitor",
       "segundaEdicao": "<strong>2.ª edición:</strong> prevista para el segundo semestre de 2027. Pronto, más información.",
       "lema": "“No siempre coincidir. Siempre dialogar.”"
     },
@@ -414,8 +415,7 @@
       "emailAria": "Enviar un e-mail a Global Shapers Florianópolis"
     },
     "pendente": {
-      "rotulo": "A confirmar",
-      "vencedor": "Ganador(a): a confirmar"
+      "rotulo": "A confirmar"
     }
   },
 

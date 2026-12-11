@@ -324,22 +324,22 @@
         "8": "Como funciona o sistema eleitoral brasileiro?",
         "9": "Nessas eleições, em quem eu vou votar?",
         "10": "Urna eletrônica: como ela funciona?",
-        "11": "O que acontece se eu não votar?",
-        "12": "Votar sempre foi um direito?",
-        "13": "Voto branco e nulo: qual a diferença?",
-        "14": "Como identificar fake news?",
-        "15": "O que são pesquisas eleitorais e como interpretá-las?",
-        "16": "Por que partidos políticos existem?",
-        "17": "Como funcionam as redes sociais na política?",
-        "18": "Votar é suficiente?",
-        "19": "Como acompanhar o trabalho dos políticos eleitos?",
-        "20": "Como entrar em contato com vereadores e deputados?",
-        "21": "O que são audiências públicas?",
-        "22": "Como funciona a Câmara de Vereadores?",
-        "23": "Para que servem os impostos municipais?",
-        "24": "Quem decide sobre transporte público?",
-        "25": "Quem decide sobre saneamento?",
-        "26": "Quem decide sobre educação?"
+        "12": "O que acontece se eu não votar?",
+        "13": "Votar sempre foi um direito?",
+        "14": "Voto branco e nulo: qual a diferença?",
+        "15": "Como identificar fake news?",
+        "16": "O que são pesquisas eleitorais e como interpretá-las?",
+        "17": "Por que partidos políticos existem?",
+        "18": "Como funcionam as redes sociais na política?",
+        "19": "Votar é suficiente?",
+        "20": "Como acompanhar o trabalho dos políticos eleitos?",
+        "21": "Como entrar em contato com vereadores e deputados?",
+        "22": "O que são audiências públicas?",
+        "23": "Como funciona a Câmara de Vereadores?",
+        "24": "Para que servem os impostos municipais?",
+        "25": "Quem decide sobre transporte público?",
+        "26": "Quem decide sobre saneamento?",
+        "27": "Quem decide sobre educação?"
       }
     },
     "pontoEmComum": {
@@ -377,6 +377,7 @@
       "finalRotulo": "A final",
       "finalData": "26 de setembro de 2026",
       "finalLocal": "Centro Socioeconômico (CSE) da UFSC",
+      "vencedor": "Vencedor: Heitor",
       "segundaEdicao": "<strong>2ª edição:</strong> prevista para o segundo semestre de 2027. Em breve, mais informações.",
       "lema": "“Nem sempre concordar. Sempre dialogar.”"
     },
@@ -413,8 +414,7 @@
       "emailAria": "Enviar e-mail para o Global Shapers Florianópolis"
     },
     "pendente": {
-      "rotulo": "A confirmar",
-      "vencedor": "Vencedor(a): a confirmar"
+      "rotulo": "A confirmar"
     }
   },
 

@@ -1,6 +1,5 @@
 import { Trans, useTranslation } from "react-i18next";
 import { Check, MessageCircle } from "lucide-react";
-import Pendente from "../Pendente/Pendente";
 import "./PontoEmComum.css";
 
 const PRINCIPIOS = ["argumento", "dialogo", "neutro"];
@@ -95,8 +94,8 @@ export default function PontoEmComum() {
               <span className="fnd-pec__final-rotulo">{k("finalRotulo")}</span>
               <span className="fnd-pec__final-data">{k("finalData")}</span>
               <span>{k("finalLocal")}</span>
+              <span className="fnd-pec__final-vencedor">{k("vencedor")}</span>
             </div>
-            <Pendente tom="petroleo">{t("focoNoDebate.pendente.vencedor")}</Pendente>
             <p className="fnd-pec__segunda-edicao">
               <Trans i18nKey="focoNoDebate.pontoEmComum.segundaEdicao" components={{ strong: <strong /> }} />
             </p>
