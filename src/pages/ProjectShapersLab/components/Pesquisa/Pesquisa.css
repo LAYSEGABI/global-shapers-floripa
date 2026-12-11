@@ -1,0 +1,342 @@
+/* Seção "Temas, horários e o que ficou": fundo preto com 3 estrelas brancas. */
+.sl-pesquisa {
+  position: relative;
+  background: var(--sl-preto);
+  /* Destino de "Temas" no header. O header não é fixo: só um respiro (ver .sl-html em ShapersLab.css). */
+  scroll-margin-top: 16px;
+}
+
+/* ---------- Estrelas ---------- */
+/*
+ * Giradas, as pontas ficam dentro do raio de meia largura: não passam da borda da seção.
+ * topo + largura ≤ padding de cima do conteúdo (5vw, de 40 a 72px): ficam acima dos títulos.
+ */
+
+.sl-pesquisa__estrela--esquerda {
+  left: 0;
+  top: clamp(6px, 1vw, 12px);
+  width: clamp(32px, 4vw, 56px);
+  transform: rotate(-16deg);
+  --sl-giro: 12s;
+}
+
+.sl-pesquisa__estrela--direita {
+  right: 0;
+  top: clamp(6px, 1vw, 12px);
+  width: clamp(36px, 4vw, 64px);
+  transform: rotate(22deg);
+}
+
+.sl-pesquisa__estrela--centro {
+  left: calc(50% - 24px);
+  top: clamp(6px, 1vw, 12px);
+  width: clamp(24px, 2.4vw, 36px);
+  transform: rotate(6deg);
+}
+
+/*
+ * Celular: as estrelas ficam inteiras acima do conteúdo. O padding de cima do conteúdo
+ * é de 40px nessa faixa (clamp(40px, 5vw, …)); 4px + 32px = 36px.
+ */
+@media (max-width: 767px) {
+  .sl-pesquisa__estrela--centro {
+    display: none;
+  }
+
+  .sl-pesquisa__estrela--esquerda {
+    top: 4px;
+    width: 28px;
+  }
+
+  .sl-pesquisa__estrela--direita {
+    top: 4px;
+    width: 32px;
+  }
+}
+
+/* ---------- Conteúdo ---------- */
+
+.sl-pesquisa__conteudo {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 48px);
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.sl-pesquisa__coluna {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sl-pesquisa__coluna--temas {
+  flex: 1 1 480px;
+}
+
+.sl-pesquisa__coluna--horarios {
+  flex: 1 1 360px;
+}
+
+.sl-pesquisa__coluna--ficou {
+  flex: 1 1 100%;
+}
+
+.sl-pesquisa__titulo {
+  overflow-wrap: normal; /* o reset.css usa break-word */
+  font-weight: 900;
+  font-size: clamp(24px, 2.8vw, 36px);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.sl-pesquisa__titulo-linha {
+  display: block;
+}
+
+.sl-pesquisa__titulo-linha--1 {
+  color: #fff;
+}
+
+.sl-pesquisa__titulo-linha--2 {
+  color: var(--sl-lilas);
+}
+
+.sl-pesquisa__descricao {
+  color: var(--sl-texto-suave);
+}
+
+.sl-pesquisa__nota {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c9d2e8;
+}
+
+/* Texto só para leitor de tela. */
+.sl-pesquisa__oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- A: Temas (barras) ---------- */
+
+.sl-pesquisa__temas {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sl-pesquisa__tema {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 40px;
+  grid-template-rows: auto auto;
+  gap: 4px 12px;
+  align-items: center;
+}
+
+.sl-pesquisa__tema-nome {
+  grid-column: 1;
+  grid-row: 1;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.sl-pesquisa__barra {
+  grid-column: 1;
+  grid-row: 2;
+  display: block;
+  height: 18px;
+  background: #1a1d2a;
+}
+
+.sl-pesquisa__barra-preenchimento {
+  display: block;
+  height: 100%;
+  background-color: var(--sl-azul);
+  background-image: radial-gradient(circle, var(--sl-lilas) 0 1.8px, transparent 2.2px);
+  background-size: 6px 6px;
+}
+
+.sl-pesquisa__votos {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  text-align: right;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: 22px;
+  line-height: 1;
+  color: #fff;
+}
+
+/* ---------- B: Horários (tabela) ---------- */
+
+.sl-pesquisa__tabela {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 4px;
+}
+
+.sl-pesquisa__tabela-col-dia {
+  width: 44px;
+}
+
+.sl-pesquisa__tabela-hora {
+  padding-bottom: 2px;
+  text-align: center;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1.2;
+  color: #c9d2e8;
+}
+
+.sl-pesquisa__tabela-dia {
+  text-align: left;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.sl-pesquisa__celula {
+  height: clamp(30px, 3vw, 38px);
+  text-align: center;
+  vertical-align: middle;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Faixas de cor pelo número de pessoas (ver faixaDaCelula no Pesquisa.jsx). */
+.sl-pesquisa__celula--n0 {
+  background: #14161f;
+  color: #6b7390;
+}
+
+.sl-pesquisa__celula--n1 {
+  background: #1a2440;
+  color: #c9d2e8;
+}
+
+.sl-pesquisa__celula--n2 {
+  background: #1e2f63;
+  color: #fff;
+}
+
+.sl-pesquisa__celula--n3 {
+  background: var(--sl-azul);
+  color: #fff;
+}
+
+.sl-pesquisa__celula--n4 {
+  background: #5a76bd;
+  color: #fff;
+}
+
+.sl-pesquisa__celula--n5 {
+  background: var(--sl-lilas);
+  color: var(--sl-preto);
+}
+
+/* ---------- C: O que ficou no hub ---------- */
+
+/*
+ * Sem linhas incompletas:
+ * - abaixo de 600px: 1 coluna;
+ * - de 600px a 1099px: 2 colunas, e o 5º item ocupa a linha inteira;
+ * - a partir de 1100px: 5 colunas.
+ */
+.sl-pesquisa__ficou {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+}
+
+@media (min-width: 600px) {
+  .sl-pesquisa__ficou {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sl-pesquisa__ficou-item:nth-child(5) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1100px) {
+  .sl-pesquisa__ficou {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .sl-pesquisa__ficou-item:nth-child(5) {
+    grid-column: auto;
+  }
+}
+
+.sl-pesquisa__ficou-item {
+  padding: 14px 16px;
+  background: #14161f;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ---------- Entradas (useRevelar) ---------- */
+/*
+ * O estado escondido só vale com .sl-revelar (posta pelo JS) e sem reduced motion.
+ * Sem JS, sem IntersectionObserver ou com "reduce": barras e células já no estado final.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  /*
+   * Barras: crescem da esquerda até a largura final, uma depois da outra (0,1s de atraso).
+   * clip-path em vez de scaleX: as bolinhas do preenchimento não se esticam.
+   */
+  .sl-pesquisa__temas.sl-revelar .sl-pesquisa__barra-preenchimento {
+    transition: clip-path 0.9s ease-out;
+    transition-delay: calc(var(--sl-i, 0) * 0.1s);
+  }
+
+  .sl-pesquisa__temas.sl-revelar .sl-pesquisa__votos {
+    transition: opacity 0.9s ease-out;
+    transition-delay: calc(var(--sl-i, 0) * 0.1s);
+  }
+
+  .sl-pesquisa__temas.sl-revelar:not(.sl-revelado) .sl-pesquisa__barra-preenchimento {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  .sl-pesquisa__temas.sl-revelar:not(.sl-revelado) .sl-pesquisa__votos {
+    opacity: 0;
+  }
+
+  /*
+   * Células: fade rápido, linha por linha. 20 células × 0,04s: a última começa em 0,76s
+   * e termina em 0,96s (abaixo de 1s).
+   */
+  .sl-pesquisa__tabela.sl-revelar .sl-pesquisa__celula {
+    transition: opacity 0.2s ease-out;
+    transition-delay: calc(var(--sl-i, 0) * 0.04s);
+  }
+
+  .sl-pesquisa__tabela.sl-revelar:not(.sl-revelado) .sl-pesquisa__celula {
+    opacity: 0;
+  }
+}

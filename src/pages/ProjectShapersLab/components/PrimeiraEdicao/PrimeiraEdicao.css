@@ -1,0 +1,177 @@
+/* Seção "Onde tudo começou" (1ª edição): fundo lilás, texto preto. */
+.sl-primeira {
+  position: relative;
+  overflow: hidden;
+  background: var(--sl-lilas);
+  color: var(--sl-preto);
+  /* Destino de "1ª edição" no header. O header não é fixo: só um respiro (ver .sl-html em ShapersLab.css). */
+  scroll-margin-top: 16px;
+}
+
+/* Estrela de bolinhas pretas: variação local da .sl-estrela (ShapersLab.css, importado antes). */
+.sl-primeira__estrela {
+  right: 5%;
+  top: clamp(28px, 4vw, 64px);
+  width: clamp(56px, 8vw, 120px);
+  transform: rotate(14deg);
+  --sl-giro: 14s;
+  background-image: radial-gradient(circle, var(--sl-preto) 0 2.2px, transparent 2.6px);
+}
+
+.sl-primeira__conteudo {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 48px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ---------- Cabeçalho ---------- */
+
+.sl-primeira__cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+
+.sl-primeira__titulo-grupo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.sl-primeira__selo {
+  padding: 9px 12px;
+  background: var(--sl-preto);
+  color: #fff;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 800;
+  font-size: 13px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.sl-primeira__titulo {
+  overflow-wrap: normal; /* o reset.css usa break-word */
+  font-weight: 900;
+  font-size: clamp(30px, 4vw, 52px);
+  line-height: 0.95;
+  text-transform: uppercase;
+  color: var(--sl-preto);
+}
+
+.sl-primeira__titulo-linha {
+  display: block;
+}
+
+.sl-primeira__descricao {
+  flex: 0 1 440px;
+}
+
+/* ---------- Cards ---------- */
+
+.sl-primeira__linhas {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sl-primeira__linha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 20px;
+}
+
+/*
+ * flex-grow = proporção (largura/altura) da foto e flex-basis 0: as larguras ficam
+ * proporcionais às proporções, então as fotos da mesma linha ficam com a mesma altura,
+ * inteiras. Abaixo de 2 × 300px + gap, os cards empilham com largura total.
+ */
+.sl-primeira__card {
+  flex: var(--sl-proporcao) 1 0;
+  min-width: min(100%, 300px);
+  display: flex;
+  flex-direction: column;
+  /* Cantos arredondados: a foto acompanha o recorte em cima. */
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--sl-preto);
+  color: #fff;
+}
+
+/*
+ * Abaixo de 800px, cada card ocupa a linha inteira. Sem isto, entre ~620 e 790px o
+ * min-width de 300px segurava o card do mutirão e as fotos da linha ficavam com alturas diferentes.
+ */
+@media (max-width: 799px) {
+  .sl-primeira__card {
+    flex-basis: 100%;
+  }
+}
+
+/* Foto inteira, no formato original (sem corte e sem proporção forçada). */
+.sl-primeira__foto {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sl-primeira__texto {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: clamp(14px, 1.6vw, 22px);
+}
+
+.sl-primeira__topo {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.sl-primeira__numero {
+  flex-shrink: 0;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: 36px;
+  line-height: 1;
+  color: var(--sl-lilas);
+}
+
+.sl-primeira__identificacao {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* h3 não entra na neutralização do ShapersLab.css (só h1 e h2): fonte e cor ficam aqui. */
+.sl-primeira__card-titulo {
+  overflow-wrap: normal;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: clamp(15px, 1.4vw, 19px);
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.sl-primeira__quem {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--sl-lilas);
+}
+
+.sl-primeira__card-descricao {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--sl-texto-suave);
+}

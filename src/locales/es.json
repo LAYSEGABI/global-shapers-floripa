@@ -90,8 +90,8 @@
       "description": "El proyecto Foco no Debate está orientado a acercar a la población a la política real, fomentando la comprensión sobre el funcionamiento de las instituciones, los caminos para la participación ciudadana y los mecanismos de rendición de cuentas social."
     },
     "shaper": {
-      "title": "Shaper Lab",
-      "description": "ShaperLab es una iniciativa enfocada en el desarrollo continuo de sus miembros, promoviendo experiencias de aprendizaje alineadas con las competencias más relevantes para el futuro del trabajo y para la generación de impacto social."
+      "title": "Shapers Lab",
+      "description": "Shapers Lab es una iniciativa enfocada en el desarrollo continuo de sus miembros, promoviendo experiencias de aprendizaje alineadas con las competencias más relevantes para el futuro del trabajo y para la generación de impacto social."
     }
   },
 
@@ -212,7 +212,7 @@
       "title": "Iniciativas",
       "ecotrails": "Ecotrilhas",
       "debateFocus": "Foco en el Debate",
-      "shaperLab": "Shaper Lab",
+      "shaperLab": "Shapers Lab",
       "languageExchange": "Language Exchange"
     },
     "logo": {
@@ -409,6 +409,226 @@
       "tiktok": "A confirmar: perfil",
       "contatoRotulo": "Contacto",
       "contato": "A confirmar: e-mail o canal oficial del proyecto"
+    }
+  },
+
+  "shapersLab": {
+    "hero": {
+      "selo": "Un proyecto de Global Shapers Florianópolis",
+      "tituloLinha1": "Shapers",
+      "tituloLinha2": "Lab",
+      "fraseDestaque": "El futuro que quieres",
+      "fraseResto": "exige movimiento.",
+      "descricao": "Encuentros de una hora en los que Shapers e invitados enseñan lo que saben sobre las competencias que pide el futuro del trabajo. Hecho por el hub, para el hub.",
+      "botaoJornada": "Ver el recorrido 2026",
+      "botaoParticipar": "Quiero participar"
+    },
+    "faixa": {
+      "p1": "Organizar",
+      "p2": "Planificar",
+      "p3": "Comunicar",
+      "p4": "Potenciar",
+      "p5": "Protagonizar"
+    },
+    "sobre": {
+      "tituloDestaque": "Aprender hoy",
+      "tituloMeio": "las competencias que",
+      "tituloFundo": "construyen el mañana.",
+      "p1": "Shapers Lab nació en el área de Gestión de Personas de Global Shapers Florianópolis para impulsar el desarrollo continuo de los miembros del hub, con experiencias de aprendizaje ligadas a los desafíos del futuro.",
+      "p2": "Más que una ruta de aprendizaje, se convirtió en un espacio de intercambio entre pares: fortalece la comunidad y prepara liderazgos jóvenes para actuar de forma más consciente, colaborativa y transformadora.",
+      "dado": {
+        "numero": "39%",
+        "texto": "de las habilidades actuales podrían quedar obsoletas en 5 años.",
+        "fonte": "Future of Jobs Report, Foro Económico Mundial. Es la referencia de los temas de Shapers Lab."
+      },
+      "numeros": {
+        "n1": {
+          "valor": "5",
+          "rotulo": "encuentros",
+          "descricao": "Uno por mes, todos online."
+        },
+        "n2": {
+          "valor": "100%",
+          "rotulo": "temas del hub",
+          "descricao": "Definidos por los propios miembros."
+        },
+        "n3": {
+          "valor": "1h",
+          "rotulo": "por encuentro",
+          "descricao": "Con al menos 5 minutos para preguntas y respuestas."
+        },
+        "n4": {
+          "valor": "19h",
+          "rotulo": "online",
+          "descricao": "Puedes participar desde donde estés."
+        },
+        "n5": {
+          "valor": "1+",
+          "rotulo": "actividad práctica",
+          "descricao": "Cada encuentro tiene un momento práctico."
+        },
+        "n6": {
+          "valor": "PDF",
+          "rotulo": "e-book",
+          "descricao": "Material de apoyo creado por quien facilitó."
+        }
+      }
+    },
+    "jornada": {
+      "selo": "Edición 2026 · concluida",
+      "tituloLinha1": "5 encuentros,",
+      "tituloLinha2": "1 recorrido",
+      "descricao": "Empezamos organizando la propia rutina, pasamos por sacar proyectos del papel, comunicar ideas con impacto, usar la IA a nuestro favor y terminamos con protagonismo sobre el propio futuro.",
+      "horario": "19h a 20h",
+      "online": "online",
+      "itens": {
+        "organizar": {
+          "verbo": "Organizar",
+          "tema": "Productividad y Gestión del Tiempo"
+        },
+        "planejar": {
+          "verbo": "Planificar",
+          "tema": "Gestión de Proyectos"
+        },
+        "comunicar": {
+          "verbo": "Comunicar",
+          "tema": "Storytelling en Presentaciones"
+        },
+        "potencializar": {
+          "verbo": "Potenciar",
+          "tema": "IA y Herramientas Digitales"
+        },
+        "protagonizar": {
+          "verbo": "Protagonizar",
+          "tema": "Protagonismo Juvenil"
+        }
+      }
+    },
+    "aprendizados": {
+      "tituloLinha1": "Lo que",
+      "tituloLinha2": "aprendimos",
+      "linkInstagram": "Ver los carruseles en Instagram",
+      "itens": {
+        "networking": {
+          "frase": "Hacer networking no es coleccionar contactos. Es construir relaciones.",
+          "encontro": "Protagonismo Juvenil",
+          "edicao": "2026"
+        },
+        "humano": {
+          "frase": "La diferencia sigue siendo humana.",
+          "encontro": "IA y Herramientas Digitales",
+          "edicao": "2026"
+        },
+        "dados": {
+          "frase": "“Solo hay un lugar donde están las tendencias del mundo: los datos.”",
+          "encontro": "Miguel da Hora",
+          "edicao": "Futuro del Trabajo, 1ª edición"
+        },
+        "ia": {
+          "frase": "La IA puede ser tu aliada de productividad.",
+          "encontro": "IA y Herramientas Digitales",
+          "edicao": "2026"
+        },
+        "comunicar": {
+          "frase": "Comunicar bien es un ejercicio continuo de presencia e intención.",
+          "encontro": "Comunicación Asertiva",
+          "edicao": "1ª edición"
+        },
+        "liderar": {
+          "frase": "Liderar es un acto de coraje compartido.",
+          "encontro": "Liderazgo Regenerativo",
+          "edicao": "1ª edición"
+        }
+      },
+      "fechamento": {
+        "parte1": "Quien asume la responsabilidad de su propia trayectoria",
+        "parte2": "crea las condiciones para ocupar los espacios que desea.",
+        "legenda": "Encuentro Protagonismo Juvenil · 2026"
+      }
+    },
+    "primeiraEdicao": {
+      "selo": "1ª edición · 2025",
+      "tituloLinha1": "Donde todo",
+      "tituloLinha2": "empezó",
+      "descricao": "Cuatro encuentros mensuales con especialistas de fuera del hub, del futuro del trabajo a una minga ecológica en la Lagoa do Peri.",
+      "itens": {
+        "futuroTrabalho": {
+          "titulo": "Futuro del Trabajo y Tendencias",
+          "quem": "con Miguel da Hora",
+          "descricao": "“Solo hay un lugar donde están las tendencias del mundo: los datos.” Una conversación sobre la carrera de la IA como desafío ético y social.",
+          "alt": "Captura del encuentro online Futuro del Trabajo y Tendencias, con Miguel da Hora presentando y participantes en video"
+        },
+        "comunicacao": {
+          "titulo": "Comunicación Asertiva",
+          "quem": "con Talita Ferreira",
+          "descricao": "Una inmersión en comunicarse con claridad, empatía y propósito: escucha activa, adaptación al contexto y la idea de que ser asertivo es ser honesto con cuidado.",
+          "alt": "Captura del encuentro online Comunicación Asertiva, con Talita Ferreira y participantes en video"
+        },
+        "lideranca": {
+          "titulo": "Liderazgo Regenerativo",
+          "quem": "con Fernanda Martins",
+          "descricao": "Un liderazgo que acoge, escucha y construye en conjunto: el valor de actuar sin tener todas las respuestas, la vulnerabilidad como fuerza y el conocimiento colectivo como camino.",
+          "alt": "Captura del encuentro online Liderazgo Regenerativo, con Fernanda Martins y participantes en video"
+        },
+        "criatividade": {
+          "titulo": "Creatividad para Soluciones Locales",
+          "quem": "con Lab Terra Orgânica, presencial",
+          "descricao": "Minga ecológica en la Escuela Comunitaria de la Lagoa do Peri: escucha, trabajo y cocreación con la comunidad para fortalecer la pertenencia y el cuidado del territorio.",
+          "alt": "Shapers y comunidad reunidos en la minga de la Lagoa do Peri"
+        }
+      }
+    },
+    "pesquisa": {
+      "temas": {
+        "tituloLinha1": "Los temas de 2026",
+        "tituloLinha2": "los eligió el hub",
+        "descricao": "En lugar de definir todo de arriba hacia abajo, hicimos una encuesta interna. 14 Shapers respondieron qué temas querían estudiar y cuáles sabían enseñar.",
+        "votos_one": "{{count}} voto",
+        "votos_other": "{{count}} votos",
+        "nota": "Votos por tema, 14 respuestas. Cada persona eligió hasta 3 temas."
+      },
+      "horarios": {
+        "tituloLinha1": "Cuándo el hub",
+        "tituloLinha2": "puede estar",
+        "descricao": "La misma encuesta preguntó por los horarios libres. Cada número es cuántas personas pueden ese día y a esa hora.",
+        "legenda": "Disponibilidad de los miembros por día y horario",
+        "formatoHora": "{{h}}h",
+        "dias": {
+          "seg": "Lun",
+          "ter": "Mar",
+          "qua": "Mié",
+          "qui": "Jue",
+          "sex": "Vie"
+        },
+        "nota": "Mayor disponibilidad: lunes y jueves, desde las 19h. Por eso los encuentros son a las 19h."
+      },
+      "ficou": {
+        "tituloLinha1": "Lo que quedó",
+        "tituloLinha2": "en el hub",
+        "i1": "Competencias alineadas con las tendencias del futuro del trabajo.",
+        "i2": "Más conexión y sentido de pertenencia entre los miembros.",
+        "i3": "Especialistas y referentes externos cerca de la comunidad.",
+        "i4": "Aprendizaje continuo, liderazgo colaborativo e impacto local.",
+        "i5": "Una cultura de desarrollo estructurada dentro del hub."
+      }
+    },
+    "participar": {
+      "tituloLinha1": "¿Construimos",
+      "tituloDestaque": "este futuro",
+      "tituloResto": "juntos?",
+      "descricao": "Lo que nos llevará al futuro no es saber todas las respuestas. Es desarrollar la capacidad de seguir aprendiendo.",
+      "botaoShaper": "Quiero ser Shaper",
+      "botaoFacilitar": "Quiero facilitar un encuentro"
+    },
+    "header": {
+      "links": {
+        "jornada": "Recorrido",
+        "aprendemos": "Aprendimos",
+        "primeira": "1ª edición",
+        "temas": "Temas"
+      },
+      "botao": "Quiero participar",
+      "navLabel": "Secciones de la página"
     }
   }
 }

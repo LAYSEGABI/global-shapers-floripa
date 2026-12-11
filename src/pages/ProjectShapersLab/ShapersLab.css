@@ -1,0 +1,183 @@
+/*
+ * Base da página Shapers Lab.
+ * Cores e medidas ficam escopadas em .sl-page (não mexemos em variables.css).
+ */
+.sl-page {
+  --sl-preto: #0a0a0d;
+  --sl-azul: #2b50a5;
+  --sl-lilas: #8ea3d6;
+  --sl-texto-suave: #dfe4f1;
+
+  --sl-fonte-titulo: "Montserrat", sans-serif;
+  --sl-fonte-texto: "Open Sans", system-ui, sans-serif;
+
+  /*
+   * Altura do header próprio (Header.css), usada pelo Hero para caber na primeira tela.
+   * Desktop: 14px + plaquinha de 40px + 14px + borda de 2px = 70px.
+   * Até 960px o header tem duas linhas (links embaixo): 14 + 40 + 6 + ~43 + 2 ≈ 105px.
+   */
+  --sl-header-altura: 70px;
+
+  /* O .footer do site tem margin-top: 100px (Footer.css) para o logo circular vazar
+     para cima; essa margem é transparente e mostrava o fundo branco do body.
+     A margem negativa anula esse espaço só aqui (as margens se somam: 100 - 100 = 0):
+     o Footer encosta no CTA (Participar) e o logo circular fica por cima do preto.
+     O respiro até o logo é o padding de baixo do Participar (Participar.css).
+     Mesma técnica do Foco no Debate (FocoNoDebate.css). */
+  --sl-respiro-footer: 100px;
+  margin-bottom: calc(-1 * var(--sl-respiro-footer));
+
+  background: var(--sl-preto);
+  color: #fff;
+  font-family: var(--sl-fonte-texto);
+}
+
+@media (max-width: 960px) {
+  .sl-page {
+    --sl-header-altura: 105px;
+  }
+}
+
+/*
+ * O global.css define scroll-padding-top: 60px no <html> por causa da Navbar fixa do site.
+ * Esta página usa um header próprio que não é fixo: enquanto ela está aberta, o index.jsx
+ * coloca a classe .sl-html no <html> e o scroll-padding volta a 0 (igual ao .fnd-html do
+ * Foco no Debate). O respiro de cada seção é o scroll-margin-top dela (16px).
+ */
+html.sl-html {
+  scroll-padding-top: 0;
+}
+
+/*
+ * Barra de rolagem escura só nesta página: trilho preto (#0a0a0d, o --sl-preto, que
+ * aqui fora de .sl-page não existe) e polegar no azul do global.css (--primary).
+ * Chrome/Edge/Safari: pseudo-elementos ::-webkit-scrollbar (mantêm os 8px e o
+ * arredondado do global.css). Firefox: scrollbar-color, só onde não há ::-webkit-scrollbar,
+ * porque no Chrome 121+ scrollbar-color desliga os pseudo-elementos e a barra perderia o formato.
+ */
+html.sl-html::-webkit-scrollbar-track {
+  background: #0a0a0d;
+}
+
+html.sl-html::-webkit-scrollbar-thumb {
+  background: var(--primary);
+}
+
+/* O hover do global.css (--primary-dark, #1e2b4b) quase some no trilho preto: usa o lilás da página. */
+html.sl-html::-webkit-scrollbar-thumb:hover {
+  background: #8ea3d6;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  html.sl-html {
+    scrollbar-color: var(--primary) #0a0a0d;
+  }
+}
+
+/*
+ * Neutraliza os estilos globais (global.css) só dentro da página.
+ * O :where() zera a especificidade do elemento: ".sl-page :where(p)" vale (0,1,0),
+ * o que vence "p" do global.css, mas deixa as classes dos componentes
+ * (ex.: .sl-hero__descricao, importadas depois) sobrescreverem estas regras.
+ */
+.sl-page :where(section) {
+  padding: 0;
+}
+
+.sl-page :where(p) {
+  color: inherit;
+  line-height: 1.6;
+}
+
+.sl-page :where(h1, h2) {
+  font-family: var(--sl-fonte-titulo);
+  color: inherit;
+}
+
+/*
+ * Mancha pontilhada (decorativa e reaproveitável).
+ * <div class="sl-mancha" aria-hidden="true"><div class="sl-mancha__pontos"></div></div>
+ * Posição e tamanho (left/top/width/height) vêm de cada seção.
+ * Variáveis opcionais: --sl-mancha-cor (padrão: azul) e --sl-grade (padrão: 11px).
+ */
+.sl-mancha {
+  position: absolute;
+  pointer-events: none;
+  overflow: hidden;
+  mix-blend-mode: screen;
+  background: var(--sl-mancha-cor, var(--sl-azul));
+}
+
+.sl-mancha__pontos {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: multiply;
+  filter: contrast(40);
+  background-color: #000;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.45) 0, rgba(255, 255, 255, 0) 6px),
+    radial-gradient(closest-side, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+  background-size:
+    var(--sl-grade, 11px) var(--sl-grade, 11px),
+    100% 100%;
+}
+
+/*
+ * Estrela de 4 pontas feita de bolinhas brancas (decorativa e reaproveitável).
+ * Largura e rotação vêm de cada uso (ex.: width + transform: rotate(-14deg)).
+ */
+.sl-estrela {
+  position: absolute;
+  pointer-events: none;
+  aspect-ratio: 1;
+  background-image: radial-gradient(circle, #fff 0 2.2px, transparent 2.6px);
+  background-size: 7px 7px;
+  clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+}
+
+.sl-estrela--pequena {
+  background-image: radial-gradient(circle, #fff 0 1.8px, transparent 2.2px);
+  background-size: 6px 6px;
+}
+
+/* ---------- Animações ---------- */
+/*
+ * Tudo dentro de prefers-reduced-motion: no-preference. Com "reduce", nenhuma regra
+ * daqui vale e tudo fica no estado final.
+ */
+
+@keyframes sl-girar {
+  from {
+    rotate: 0deg;
+  }
+
+  to {
+    rotate: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /*
+   * Gira pela propriedade "rotate", que se soma ao transform: rotate(...) que cada estrela
+   * já tem. Duração e sentido por estrela: --sl-giro e --sl-giro-sentido (CSS de cada seção).
+   */
+  .sl-estrela--girando {
+    animation: sl-girar var(--sl-giro, 28s) linear infinite;
+    animation-direction: var(--sl-giro-sentido, normal);
+  }
+
+  /*
+   * Cabeçalhos de seção: sobem 16px com fade, uma vez só. O estado escondido só vale
+   * depois que o useRevelar marcou o elemento com .sl-revelar (sem JS, tudo visível).
+   */
+  .sl-subir.sl-revelar {
+    transition:
+      opacity 0.6s ease-out,
+      translate 0.6s ease-out;
+  }
+
+  .sl-subir.sl-revelar:not(.sl-revelado) {
+    opacity: 0;
+    translate: 0 16px;
+  }
+}

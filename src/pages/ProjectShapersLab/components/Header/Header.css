@@ -1,0 +1,169 @@
+/* Header próprio da página: não é fixo nem sticky (rola junto com a página). */
+.sl-header {
+  background: var(--sl-preto);
+  border-bottom: 2px solid var(--sl-azul);
+}
+
+/*
+ * Desktop: 14px + linha de 40px (a plaquinha do logo é o item mais alto) + 14px + borda = 70px.
+ * Se mudar alguma dessas medidas, atualize --sl-header-altura em ShapersLab.css.
+ */
+.sl-header__grade {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px clamp(16px, 4vw, 48px);
+
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "logo nav acoes";
+  align-items: center;
+  gap: 6px 32px;
+}
+
+/* Plaquinha branca: 6px + logo de 28px + 6px = 40px de altura. */
+.sl-header__logo {
+  grid-area: logo;
+  display: block;
+  padding: 6px 10px;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.sl-header__logo img {
+  display: block;
+  width: auto;
+  height: 28px;
+  object-fit: contain;
+}
+
+.sl-header__logo:focus-visible,
+.sl-header__link:focus-visible,
+.sl-header__botao:focus-visible {
+  outline: 3px solid var(--sl-lilas);
+  outline-offset: 3px;
+}
+
+.sl-header__nav {
+  grid-area: nav;
+  min-width: 0;
+}
+
+.sl-header__links {
+  display: flex;
+  justify-content: center;
+  gap: 4px 28px;
+}
+
+.sl-header__link {
+  display: block;
+  padding: 10px 0;
+  white-space: nowrap;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #fff;
+  transition: color var(--transition);
+}
+
+.sl-header__link:hover {
+  color: var(--sl-lilas);
+}
+
+.sl-header__acoes {
+  grid-area: acoes;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.sl-header__botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 0;
+  background: var(--sl-azul);
+  color: #fff;
+  white-space: nowrap;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  transition:
+    background-color var(--transition),
+    color var(--transition);
+}
+
+.sl-header__botao:hover {
+  background: var(--sl-lilas);
+  color: var(--sl-preto);
+}
+
+/*
+ * Até 960px: logo, idiomas e botão em cima; links numa linha com rolagem horizontal embaixo
+ * (mesmo padrão do Cabecalho do Foco no Debate). Medido com a Montserrat: os 4 links,
+ * os idiomas e o botão só cabem numa linha a partir de ~906px (es).
+ */
+@media (max-width: 960px) {
+  .sl-header__grade {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "logo acoes"
+      "nav nav";
+    gap: 6px 12px;
+    padding-bottom: 0;
+  }
+
+  .sl-header__nav {
+    /* encosta nas bordas da tela para a rolagem não cortar no respiro */
+    margin-inline: calc(-1 * clamp(16px, 4vw, 48px));
+  }
+
+  .sl-header__links {
+    justify-content: flex-start;
+    gap: 22px;
+    overflow-x: auto;
+    padding-inline: clamp(16px, 4vw, 48px);
+    scrollbar-width: none;
+  }
+
+  .sl-header__links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sl-header__link {
+    padding: 12px 0 14px;
+  }
+}
+
+/*
+ * Celular estreito: bandeiras e botão menores. Abaixo de ~353px o texto do botão
+ * quebra entre as palavras ("QUERO / PARTICIPAR") em vez de vazar.
+ */
+@media (max-width: 480px) {
+  .sl-header__acoes {
+    gap: 10px;
+  }
+
+  .sl-header__idiomas {
+    gap: 6px;
+  }
+
+  .sl-header__idiomas button img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .sl-header__botao {
+    padding: 9px 12px;
+    font-size: 12px;
+    line-height: 1.15;
+    white-space: normal;
+    text-align: center;
+    overflow-wrap: normal;
+  }
+}
