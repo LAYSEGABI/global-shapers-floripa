@@ -1,13 +1,17 @@
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/languageexchange",
-      "destination": "https://language-exchange-five.vercel.app/"
+      "destination": "https://languageexchange.globalshapersflorianopolis.com.br/",
+      "permanent": true
     },
     {
       "source": "/languageexchange/:match*",
-      "destination": "https://language-exchange-five.vercel.app/:match*"
-    },
+      "destination": "https://languageexchange.globalshapersflorianopolis.com.br/:match*",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
     {
       "source": "/(.*)",
       "destination": "/index.html"
