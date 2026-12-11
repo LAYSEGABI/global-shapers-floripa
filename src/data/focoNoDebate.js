@@ -81,15 +81,13 @@ const EQUIPE = [
   { nome: "Luis F. Martins", funcoes: ["gravacao"] },
   { nome: "Luis F. Serigheli", funcoes: ["gravacao"] },
   { nome: "Leonardo", funcoes: ["gravacao"] },
-  // "Dani" não tem registro com esse nome (há uma "Daniela"): sem foto até confirmar.
-  { nome: "Dani", funcoes: ["postagem"], noHub: false },
+  { nome: "Daniela", funcoes: ["postagem"] },
+  { nome: "Milla", funcoes: ["gravacao"] },
+  { nome: "Sophia", funcoes: ["gravacao"] },
   { nome: "Ana Julia", funcoes: ["edicao", "postagem"], noHub: false },
   { nome: "Ana Leonetti", funcoes: ["gravacao", "edicao"], noHub: false },
   { nome: "Alícia", funcoes: ["gravacao"], noHub: false },
   { nome: "Kenia", funcoes: ["gravacao"], noHub: false },
-  // Há registros "Milla" e "Sophia" em members.js, mas não foi confirmado que são as mesmas pessoas.
-  { nome: "Milla", funcoes: ["gravacao"], noHub: false },
-  { nome: "Sophia", funcoes: ["gravacao"], noHub: false },
 ];
 
 const CARGO_COORDENACAO = "Co-liderança • Foco no Debate";
