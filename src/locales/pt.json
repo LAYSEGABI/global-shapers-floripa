@@ -294,25 +294,23 @@
     },
     "episodios": {
       "selo": "A série de episódios",
-      "tituloParte1": "26 episódios,",
+      "tituloParte1": "{{total}} episódios,",
       "tituloParte2": "3 trilhas",
-      "descricao": "Desde julho de 2026, mais ou menos um por semana. Cada episódio é uma pergunta: toque na capa para assistir no Instagram.",
+      "descricao": "Cada episódio é uma pergunta: toque na capa para assistir no Instagram.",
       "anterior": "Voltar: {{trilha}}",
       "proximo": "Avançar: {{trilha}}",
       "rotuloEp": "Ep. {{n}}",
       "capaAria": "Episódio {{n}}: {{pergunta}}",
+      "intervaloEps": "Eps. {{de}} a {{ate}}",
       "trilhas": {
         "fundamentos": {
-          "nome": "Fundamentos da política",
-          "eps": "Eps. 1 a 5"
+          "nome": "Fundamentos da política"
         },
         "eleicoes": {
-          "nome": "Eleições 2026",
-          "eps": "Eps. 6 a 18"
+          "nome": "Eleições 2026"
         },
         "depois-das-urnas": {
-          "nome": "Depois das urnas",
-          "eps": "Eps. 19 a 26"
+          "nome": "Depois das urnas"
         }
       },
       "perguntas": {
@@ -340,13 +338,13 @@
         "23": "Como funciona a Câmara de Vereadores?",
         "24": "Para que servem os impostos municipais?",
         "25": "Quem decide sobre transporte público?",
-        "26": "Quem decide sobre saneamento?"
+        "26": "Quem decide sobre saneamento?",
+        "27": "Quem decide sobre educação?"
       }
     },
     "pontoEmComum": {
       "selo": "Nasceu dentro do Foco no Debate",
       "titulo": "Ponto em Comum",
-      "subtitulo": "Diferentes ideias. Um espaço para dialogar.",
       "descricao": "Dentro do Foco no Debate nasceu o Ponto em Comum, um concurso de debates sobre política e políticas públicas. É um espaço para ouvir outras perspectivas e aprender a dialogar mesmo quando as opiniões divergem.",
       "citacao": "“Aqui, discordar não significa atacar. E ouvir não significa concordar.”",
       "discordar": "discordar",
@@ -369,16 +367,18 @@
           "texto": "Um ambiente estruturado para desenvolver habilidades práticas, pensamento crítico e escuta ativa."
         }
       },
-      "edicaoTitulo": "Como funcionou a 1ª edição",
+      "edicaoTitulo": "Como funciona",
       "edicaoItens": {
-        "times": "Times de 3 pessoas (1 capitão e 2 oradores), com vagas para 8 equipes e inscrições abertas a maiores de 16 anos.",
+        "inscricoes": "Inscrições abertas a maiores de 16 anos.",
         "capacitacao": "Capacitação online obrigatória sobre estrutura de argumentos, como antecipar a oposição, a diferença entre fato, interpretação e opinião, controle emocional e comunicação não violenta.",
-        "temas": "10 temas divulgados com antecedência. A posição de cada equipe, a favor ou contra, foi sorteada pouco antes do debate.",
-        "debates": "7 debates eliminatórios de 20 minutos, com 10 minutos para cada equipe."
+        "temas": "Temas divulgados com antecedência. A posição de cada lado, a favor ou contra, é sorteada pouco antes do debate.",
+        "tempo": "Tempo de fala igual para cada lado."
       },
       "finalRotulo": "A final",
       "finalData": "26 de setembro de 2026",
       "finalLocal": "Centro Socioeconômico (CSE) da UFSC",
+      "vencedor": "Vencedor: Heitor",
+      "segundaEdicao": "<strong>2ª edição:</strong> prevista para o segundo semestre de 2027. Em breve, mais informações.",
       "lema": "“Nem sempre concordar. Sempre dialogar.”"
     },
     "quemFaz": {
@@ -386,28 +386,35 @@
       "texto": "O Foco no Debate é um projeto do <strong>Global Shapers Florianópolis</strong>. Os episódios são feitos em parceria com a <strong>JCI Florianópolis</strong> e o <strong>Política em Fatos</strong>. O Ponto em Comum foi realizado pelas três organizações junto com a <strong>Sociedade de Debates da UFSC</strong>, e a UFSC cedeu o espaço do evento.",
       "parceirosAria": "Organizações envolvidas",
       "equipeTitulo": "Equipe",
-      "foto": "Foto"
+      "linkedinAria": "LinkedIn de {{nome}}",
+      "parceiros": {
+        "jci": "Desenvolveu as ações em conjunto, levou a experiência da equipe às capacitações e ao dia do debate e trouxe juízes para o Ponto em Comum.",
+        "politicaEmFatos": "Coautor dos episódios, parceiro na produção e na divulgação.",
+        "sociedadeDeDebates": "Apoiou as ações e as capacitações, trouxe juízes e organizou as chaves e o formato do debate.",
+        "ufsc": "Cedeu o espaço da final do Ponto em Comum."
+      },
+      "funcoes": {
+        "coordenacao": "Coordenação",
+        "roteiro": "Roteiro",
+        "identidadeVisual": "Identidade visual",
+        "artes": "Artes",
+        "gravacao": "Gravação",
+        "edicao": "Edição",
+        "postagem": "Postagem"
+      }
     },
     "acompanhe": {
       "selo": "Acompanhe",
       "lema": "Democracia se faz todo dia.",
       "texto": "Siga o Foco no Debate e ative as notificações para não perder nenhum episódio.",
       "instagram": "@globalshapersfloripa",
-      "instagramAria": "Instagram do Global Shapers Florianópolis (@globalshapersfloripa)"
+      "instagramAria": "Instagram do Global Shapers Florianópolis (@globalshapersfloripa)",
+      "tiktok": "@global.shapers.fln",
+      "tiktokAria": "TikTok do Global Shapers Florianópolis (@global.shapers.fln)",
+      "emailAria": "Enviar e-mail para o Global Shapers Florianópolis"
     },
     "pendente": {
-      "rotulo": "A confirmar",
-      "modulos": "nomes oficiais dos “módulos” citados no lançamento",
-      "ep11": "o episódio existe? qual o tema?",
-      "resultados": "quantas equipes e pessoas participaram, quais foram os temas e quem venceu",
-      "segundaEdicaoRotulo": "2ª edição em 2027",
-      "segundaEdicao": "A confirmar: datas e forma de inscrição",
-      "parceiros": "o papel de cada parceiro, em uma linha",
-      "equipe": "nomes e funções de quem coordena, roteiriza, edita e apresenta",
-      "tiktokRotulo": "TikTok",
-      "tiktok": "A confirmar: perfil",
-      "contatoRotulo": "Contato",
-      "contato": "A confirmar: e-mail ou canal oficial do projeto"
+      "rotulo": "A confirmar"
     }
   },
 

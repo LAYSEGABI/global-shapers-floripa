@@ -62,7 +62,7 @@
   gap: 10px;
 }
 
-.fnd-acompanhe__instagram {
+.fnd-acompanhe__canal {
   display: flex;
   align-items: center;
   gap: 14px;
@@ -74,13 +74,6 @@
   overflow-wrap: anywhere;
 }
 
-.fnd-acompanhe__instagram svg {
+.fnd-acompanhe__canal svg {
   flex-shrink: 0;
-}
-
-.fnd-pendente.fnd-acompanhe__pendente {
-  gap: 12px;
-  padding: 14px 20px;
-  border-radius: 30px;
-  font-size: 15px;
 }

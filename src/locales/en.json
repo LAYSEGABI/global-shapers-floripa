@@ -294,25 +294,23 @@
     },
     "episodios": {
       "selo": "The episode series",
-      "tituloParte1": "26 episodes,",
+      "tituloParte1": "{{total}} episodes,",
       "tituloParte2": "3 tracks",
-      "descricao": "Since July 2026, roughly one a week. Each episode is a question: tap a cover to watch it on Instagram.",
+      "descricao": "Each episode is a question: tap a cover to watch it on Instagram.",
       "anterior": "Previous: {{trilha}}",
       "proximo": "Next: {{trilha}}",
       "rotuloEp": "Ep. {{n}}",
       "capaAria": "Episode {{n}}: {{pergunta}}",
+      "intervaloEps": "Eps. {{de}} to {{ate}}",
       "trilhas": {
         "fundamentos": {
-          "nome": "Politics 101",
-          "eps": "Eps. 1 to 5"
+          "nome": "Politics 101"
         },
         "eleicoes": {
-          "nome": "2026 Elections",
-          "eps": "Eps. 6 to 18"
+          "nome": "2026 Elections"
         },
         "depois-das-urnas": {
-          "nome": "After the vote",
-          "eps": "Eps. 19 to 26"
+          "nome": "After the vote"
         }
       },
       "perguntas": {
@@ -340,13 +338,13 @@
         "23": "How does the City Council work?",
         "24": "What are municipal taxes for?",
         "25": "Who decides on public transportation?",
-        "26": "Who decides on sanitation?"
+        "26": "Who decides on sanitation?",
+        "27": "Who decides on education?"
       }
     },
     "pontoEmComum": {
       "selo": "Born inside Foco no Debate",
       "titulo": "Ponto em Comum",
-      "subtitulo": "Different ideas. One space to talk it out.",
       "descricao": "Ponto em Comum was born inside Foco no Debate: a debate competition about politics and public policy. It's a space to hear other perspectives and learn to have a real conversation, even when opinions clash.",
       "citacao": "“Here, disagreeing doesn't mean attacking. And listening doesn't mean agreeing.”",
       "discordar": "disagree",
@@ -369,16 +367,18 @@
           "texto": "A structured environment to build practical skills, critical thinking and active listening."
         }
       },
-      "edicaoTitulo": "How the 1st edition worked",
+      "edicaoTitulo": "How it works",
       "edicaoItens": {
-        "times": "Teams of 3 (1 captain and 2 speakers), with room for 8 teams and registration open to anyone over 16.",
+        "inscricoes": "Registration open to anyone over 16.",
         "capacitacao": "Mandatory online training on how to structure an argument, anticipate the other side, tell fact from interpretation and opinion, keep emotions in check and communicate nonviolently.",
-        "temas": "10 topics announced in advance. Each team's side, for or against, was drawn shortly before the debate.",
-        "debates": "7 knockout debates of 20 minutes each, with 10 minutes per team."
+        "temas": "Topics announced in advance. Each side, for or against, is drawn shortly before the debate.",
+        "tempo": "Equal speaking time for each side."
       },
       "finalRotulo": "The final",
       "finalData": "September 26, 2026",
       "finalLocal": "UFSC's Socioeconomic Center (CSE)",
+      "vencedor": "Winner: Heitor",
+      "segundaEdicao": "<strong>2nd edition:</strong> planned for the second half of 2027. More details soon.",
       "lema": "“We won't always agree. We'll always talk.”"
     },
     "quemFaz": {
@@ -386,28 +386,35 @@
       "texto": "Foco no Debate is a <strong>Global Shapers Florianópolis</strong> project. The episodes are made in partnership with <strong>JCI Florianópolis</strong> and <strong>Política em Fatos</strong>. Ponto em Comum was organized by those three organizations together with the <strong>Sociedade de Debates da UFSC</strong>, and UFSC provided the venue.",
       "parceirosAria": "Organizations involved",
       "equipeTitulo": "Team",
-      "foto": "Photo"
+      "linkedinAria": "{{nome}} on LinkedIn",
+      "parceiros": {
+        "jci": "Co-developed the actions, brought its team's know-how to the training sessions and debate day, and brought judges to Ponto em Comum.",
+        "politicaEmFatos": "Co-author of the episodes, partnering on production and outreach.",
+        "sociedadeDeDebates": "Supported the actions and training, brought judges and set up the brackets and debate format.",
+        "ufsc": "Provided the venue for the Ponto em Comum final."
+      },
+      "funcoes": {
+        "coordenacao": "Coordination",
+        "roteiro": "Script",
+        "identidadeVisual": "Visual identity",
+        "artes": "Artwork",
+        "gravacao": "Filming",
+        "edicao": "Editing",
+        "postagem": "Posting"
+      }
     },
     "acompanhe": {
       "selo": "Follow along",
       "lema": "Democracy happens every day.",
       "texto": "Follow Foco no Debate and turn on notifications so you never miss an episode.",
       "instagram": "@globalshapersfloripa",
-      "instagramAria": "Global Shapers Florianópolis on Instagram (@globalshapersfloripa)"
+      "instagramAria": "Global Shapers Florianópolis on Instagram (@globalshapersfloripa)",
+      "tiktok": "@global.shapers.fln",
+      "tiktokAria": "Global Shapers Florianópolis on TikTok (@global.shapers.fln)",
+      "emailAria": "Email Global Shapers Florianópolis"
     },
     "pendente": {
-      "rotulo": "To be confirmed",
-      "modulos": "official names of the “modules” mentioned at launch",
-      "ep11": "does this episode exist? what's the topic?",
-      "resultados": "how many teams and people took part, what the topics were and who won",
-      "segundaEdicaoRotulo": "2nd edition in 2027",
-      "segundaEdicao": "To be confirmed: dates and how to register",
-      "parceiros": "each partner's role, in one line",
-      "equipe": "names and roles of who coordinates, writes, edits and hosts",
-      "tiktokRotulo": "TikTok",
-      "tiktok": "To be confirmed: profile",
-      "contatoRotulo": "Contact",
-      "contato": "To be confirmed: the project's email or official channel"
+      "rotulo": "To be confirmed"
     }
   },
 

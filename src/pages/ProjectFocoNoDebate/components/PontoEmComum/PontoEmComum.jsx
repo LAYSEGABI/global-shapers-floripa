@@ -1,10 +1,9 @@
-import { useTranslation } from "react-i18next";
+import { Trans, useTranslation } from "react-i18next";
 import { Check, MessageCircle } from "lucide-react";
-import Pendente from "../Pendente/Pendente";
 import "./PontoEmComum.css";
 
 const PRINCIPIOS = ["argumento", "dialogo", "neutro"];
-const ITENS_EDICAO = ["times", "capacitacao", "temas", "debates"];
+const ITENS_EDICAO = ["inscricoes", "capacitacao", "temas", "tempo"];
 
 // Linhas "X ≠ Y". O "≠" é decorativo; leitores de tela ouvem "não é".
 const CONTRASTES = [
@@ -45,7 +44,6 @@ export default function PontoEmComum() {
                 ))}
               </span>
             </h2>
-            <p className="fnd-pec__subtitulo">{k("subtitulo")}</p>
             <p className="fnd-pec__descricao">{k("descricao")}</p>
           </div>
 
@@ -96,13 +94,11 @@ export default function PontoEmComum() {
               <span className="fnd-pec__final-rotulo">{k("finalRotulo")}</span>
               <span className="fnd-pec__final-data">{k("finalData")}</span>
               <span>{k("finalLocal")}</span>
+              <span className="fnd-pec__final-vencedor">{k("vencedor")}</span>
             </div>
-            <Pendente tom="petroleo" rotulo={t("focoNoDebate.pendente.rotulo")}>
-              {t("focoNoDebate.pendente.resultados")}
-            </Pendente>
-            <Pendente tom="petroleo" rotulo={t("focoNoDebate.pendente.segundaEdicaoRotulo")}>
-              {t("focoNoDebate.pendente.segundaEdicao")}
-            </Pendente>
+            <p className="fnd-pec__segunda-edicao">
+              <Trans i18nKey="focoNoDebate.pontoEmComum.segundaEdicao" components={{ strong: <strong /> }} />
+            </p>
           </div>
         </div>
 

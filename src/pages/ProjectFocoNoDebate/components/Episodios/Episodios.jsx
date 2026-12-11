@@ -1,7 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { Tv } from "lucide-react";
 import { FND_EPISODIOS, FND_TRILHAS } from "../../../../data/focoNoDebate";
-import Pendente from "../Pendente/Pendente";
 import Trilha from "./Trilha";
 import "./Episodios.css";
 
@@ -20,16 +19,13 @@ export default function Episodios() {
           </span>
           <h2 id="fnd-episodios-titulo" className="fnd-episodios__titulo">
             <span className="fnd-episodios__titulo-parte fnd-episodios__titulo-parte--branca">
-              {t("focoNoDebate.episodios.tituloParte1")}
+              {t("focoNoDebate.episodios.tituloParte1", { total: FND_EPISODIOS.length })}
             </span>{" "}
             <span className="fnd-episodios__titulo-parte fnd-episodios__titulo-parte--laranja">
               {t("focoNoDebate.episodios.tituloParte2")}
             </span>
           </h2>
           <p className="fnd-episodios__descricao">{t("focoNoDebate.episodios.descricao")}</p>
-          <Pendente tom="escuro" rotulo={t("focoNoDebate.pendente.rotulo")} className="fnd-episodios__pendente">
-            {t("focoNoDebate.pendente.modulos")}
-          </Pendente>
         </header>
 
         {FND_TRILHAS.map((id) => (

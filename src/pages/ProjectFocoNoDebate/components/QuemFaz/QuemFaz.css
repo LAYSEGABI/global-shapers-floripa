@@ -13,48 +13,55 @@
   gap: 18px;
 }
 
-/* Sem a coluna "Equipe" (produção), o texto não estica além de uma linha confortável */
+/* O texto não estica além de uma linha confortável */
 .fnd-quemfaz__descricao {
   max-width: 72ch;
 }
 
-.fnd-quemfaz__chips {
+/* Parceiros: nome em destaque + papel de cada um */
+.fnd-quemfaz__parceiros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 14px 28px;
+}
+
+.fnd-quemfaz__parceiro {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  flex-direction: column;
+  gap: 4px;
+  padding-left: 14px;
+  border-left: 4px solid;
+  font-size: 15px;
+  line-height: 1.5;
 }
 
-.fnd-quemfaz__chip {
-  font: 700 14px / 1 var(--fnd-fonte-titulo);
-  padding: 11px 16px;
-  border-radius: 30px;
-  border: 1.5px solid;
-  background: var(--fnd-branco);
-}
-
-.fnd-quemfaz__chip--cheio {
+.fnd-quemfaz__parceiro--marinho {
   border-color: var(--fnd-marinho);
-  background: var(--fnd-marinho);
-  color: var(--fnd-branco);
 }
 
-.fnd-quemfaz__chip--marinho {
-  border-color: var(--fnd-marinho);
+.fnd-quemfaz__parceiro--petroleo {
+  border-color: var(--fnd-petroleo);
+}
+
+.fnd-quemfaz__parceiro-nome {
+  font: 800 16px / 1.25 var(--fnd-fonte-titulo);
+}
+
+.fnd-quemfaz__parceiro--marinho .fnd-quemfaz__parceiro-nome {
   color: var(--fnd-marinho);
 }
 
-.fnd-quemfaz__chip--petroleo {
-  border-color: var(--fnd-petroleo);
+.fnd-quemfaz__parceiro--petroleo .fnd-quemfaz__parceiro-nome {
   color: var(--fnd-petroleo);
 }
 
-/* Coluna "Equipe" (só em dev enquanto não houver nomes e fotos) */
+/* Equipe: linha inteira abaixo do texto, em grade responsiva */
 .fnd-quemfaz__equipe {
-  flex: 1 1 320px;
+  flex: 1 1 100%;
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 18px;
 }
 
 .fnd-quemfaz__equipe-titulo {
@@ -62,23 +69,57 @@
   color: var(--fnd-marinho);
 }
 
-.fnd-quemfaz__fotos {
+.fnd-quemfaz__pessoas {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  max-width: 420px;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 24px 16px;
 }
 
-.fnd-pendente.fnd-quemfaz__foto {
-  aspect-ratio: 1 / 1;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  padding: 0;
-  font-size: 13px;
+.fnd-quemfaz__pessoa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
   text-align: center;
 }
 
-.fnd-pendente.fnd-quemfaz__equipe-pendente {
-  display: block;
+.fnd-quemfaz__identidade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--fnd-marinho);
+}
+
+.fnd-quemfaz__avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--fnd-branco);
+  box-shadow: 0 0 0 2px var(--fnd-petroleo);
+}
+
+.fnd-quemfaz__avatar--iniciais {
+  display: grid;
+  place-items: center;
+  background: var(--fnd-petroleo);
+  color: var(--fnd-branco);
+  font: 800 28px / 1 var(--fnd-fonte-titulo);
+}
+
+.fnd-quemfaz__nome {
+  font: 800 15px / 1.25 var(--fnd-fonte-titulo);
+}
+
+.fnd-quemfaz__identidade--link:hover .fnd-quemfaz__nome,
+.fnd-quemfaz__identidade--link:focus-visible .fnd-quemfaz__nome {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.fnd-quemfaz__funcoes {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--fnd-petroleo);
 }

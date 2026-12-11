@@ -1,4 +1,4 @@
-// Placeholders "A confirmar" (caixas tracejadas, card do ep. 11, círculos de foto da Equipe).
-// true: aparecem também no site publicado. Para esconder em todo lugar, troque para false;
-// para mostrar só em desenvolvimento, use import.meta.env.DEV.
-export const MOSTRAR_PENDENTES = true;
+// Placeholders "A confirmar" (caixas tracejadas, ex.: vencedor do Ponto em Comum).
+// false: não aparecem em lugar nenhum (o componente Pendente devolve null).
+// Para mostrar só em desenvolvimento, use import.meta.env.DEV; para mostrar sempre, true.
+export const MOSTRAR_PENDENTES = false;

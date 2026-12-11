@@ -295,25 +295,23 @@
     },
     "episodios": {
       "selo": "La serie de episodios",
-      "tituloParte1": "26 episodios,",
+      "tituloParte1": "{{total}} episodios,",
       "tituloParte2": "3 recorridos",
-      "descricao": "Desde julio de 2026, más o menos uno por semana. Cada episodio es una pregunta: toca la portada para verlo en Instagram.",
+      "descricao": "Cada episodio es una pregunta: toca la portada para verlo en Instagram.",
       "anterior": "Anterior: {{trilha}}",
       "proximo": "Siguiente: {{trilha}}",
       "rotuloEp": "Ep. {{n}}",
       "capaAria": "Episodio {{n}}: {{pergunta}}",
+      "intervaloEps": "Eps. {{de}} a {{ate}}",
       "trilhas": {
         "fundamentos": {
-          "nome": "Fundamentos de la política",
-          "eps": "Eps. 1 a 5"
+          "nome": "Fundamentos de la política"
         },
         "eleicoes": {
-          "nome": "Elecciones 2026",
-          "eps": "Eps. 6 a 18"
+          "nome": "Elecciones 2026"
         },
         "depois-das-urnas": {
-          "nome": "Después de las urnas",
-          "eps": "Eps. 19 a 26"
+          "nome": "Después de las urnas"
         }
       },
       "perguntas": {
@@ -341,13 +339,13 @@
         "23": "¿Cómo funciona el Concejo Municipal?",
         "24": "¿Para qué sirven los impuestos municipales?",
         "25": "¿Quién decide sobre el transporte público?",
-        "26": "¿Quién decide sobre el saneamiento?"
+        "26": "¿Quién decide sobre el saneamiento?",
+        "27": "¿Quién decide sobre la educación?"
       }
     },
     "pontoEmComum": {
       "selo": "Nació dentro de Foco no Debate",
       "titulo": "Ponto em Comum",
-      "subtitulo": "Ideas distintas. Un espacio para dialogar.",
       "descricao": "Dentro de Foco no Debate nació Ponto em Comum, un torneo de debate sobre política y políticas públicas. Es un espacio para escuchar otras miradas y aprender a dialogar, incluso cuando las opiniones no coinciden.",
       "citacao": "“Aquí, disentir no significa atacar. Y escuchar no significa estar de acuerdo.”",
       "discordar": "disentir",
@@ -370,16 +368,18 @@
           "texto": "Un ambiente estructurado para desarrollar habilidades prácticas, pensamiento crítico y escucha activa."
         }
       },
-      "edicaoTitulo": "Cómo fue la 1.ª edición",
+      "edicaoTitulo": "Cómo funciona",
       "edicaoItens": {
-        "times": "Equipos de 3 personas (1 capitán y 2 oradores), con cupo para 8 equipos e inscripción abierta a mayores de 16 años.",
+        "inscricoes": "Inscripción abierta a mayores de 16 años.",
         "capacitacao": "Capacitación online obligatoria sobre cómo estructurar argumentos, anticipar a la otra parte, distinguir hechos, interpretaciones y opiniones, manejar las emociones y comunicarse sin violencia.",
-        "temas": "10 temas anunciados con anticipación. La postura de cada equipo, a favor o en contra, se sorteó poco antes del debate.",
-        "debates": "7 debates eliminatorios de 20 minutos, con 10 minutos para cada equipo."
+        "temas": "Temas anunciados con anticipación. La postura de cada lado, a favor o en contra, se sortea poco antes del debate.",
+        "tempo": "Mismo tiempo de palabra para cada lado."
       },
       "finalRotulo": "La final",
       "finalData": "26 de septiembre de 2026",
       "finalLocal": "Centro Socioeconómico (CSE) de la UFSC",
+      "vencedor": "Ganador: Heitor",
+      "segundaEdicao": "<strong>2.ª edición:</strong> prevista para el segundo semestre de 2027. Pronto, más información.",
       "lema": "“No siempre coincidir. Siempre dialogar.”"
     },
     "quemFaz": {
@@ -387,28 +387,35 @@
       "texto": "Foco no Debate es un proyecto de <strong>Global Shapers Florianópolis</strong>. Los episodios se hacen junto con <strong>JCI Florianópolis</strong> y <strong>Política em Fatos</strong>. Ponto em Comum lo organizaron esas tres organizaciones junto con la <strong>Sociedade de Debates da UFSC</strong>, y la UFSC cedió el espacio del evento.",
       "parceirosAria": "Organizaciones involucradas",
       "equipeTitulo": "Equipo",
-      "foto": "Foto"
+      "linkedinAria": "LinkedIn de {{nome}}",
+      "parceiros": {
+        "jci": "Desarrolló las acciones en conjunto, aportó la experiencia de su equipo en las capacitaciones y el día del debate, y trajo jueces para Ponto em Comum.",
+        "politicaEmFatos": "Coautor de los episodios, aliado en la producción y la difusión.",
+        "sociedadeDeDebates": "Apoyó las acciones y las capacitaciones, trajo jueces y organizó las llaves y el formato del debate.",
+        "ufsc": "Cedió el espacio para la final de Ponto em Comum."
+      },
+      "funcoes": {
+        "coordenacao": "Coordinación",
+        "roteiro": "Guion",
+        "identidadeVisual": "Identidad visual",
+        "artes": "Artes",
+        "gravacao": "Grabación",
+        "edicao": "Edición",
+        "postagem": "Publicación"
+      }
     },
     "acompanhe": {
       "selo": "Síguenos",
       "lema": "La democracia se hace todos los días.",
       "texto": "Sigue a Foco no Debate y activa las notificaciones para no perderte ningún episodio.",
       "instagram": "@globalshapersfloripa",
-      "instagramAria": "Instagram de Global Shapers Florianópolis (@globalshapersfloripa)"
+      "instagramAria": "Instagram de Global Shapers Florianópolis (@globalshapersfloripa)",
+      "tiktok": "@global.shapers.fln",
+      "tiktokAria": "TikTok de Global Shapers Florianópolis (@global.shapers.fln)",
+      "emailAria": "Enviar un e-mail a Global Shapers Florianópolis"
     },
     "pendente": {
-      "rotulo": "A confirmar",
-      "modulos": "nombres oficiales de los “módulos” mencionados en el lanzamiento",
-      "ep11": "¿el episodio existe? ¿cuál es el tema?",
-      "resultados": "cuántos equipos y personas participaron, cuáles fueron los temas y quién ganó",
-      "segundaEdicaoRotulo": "2.ª edición en 2027",
-      "segundaEdicao": "A confirmar: fechas y forma de inscripción",
-      "parceiros": "el rol de cada organización, en una línea",
-      "equipe": "nombres y funciones de quienes coordinan, escriben, editan y presentan",
-      "tiktokRotulo": "TikTok",
-      "tiktok": "A confirmar: perfil",
-      "contatoRotulo": "Contacto",
-      "contato": "A confirmar: e-mail o canal oficial del proyecto"
+      "rotulo": "A confirmar"
     }
   },
 

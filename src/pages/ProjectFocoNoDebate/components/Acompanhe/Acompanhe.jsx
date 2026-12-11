@@ -1,8 +1,7 @@
 import { useTranslation } from "react-i18next";
-import { Bell } from "lucide-react";
+import { Bell, Mail } from "lucide-react";
 import logo from "../../../../assets/Logos/logo-foco-no-debate-branco.png";
 import { FND_LINKS } from "../../../../data/focoNoDebate";
-import Pendente from "../Pendente/Pendente";
 import "./Acompanhe.css";
 
 // O lucide-react 1.x não tem mais ícones de marca: este é o mesmo desenho do protótipo.
@@ -22,6 +21,15 @@ function InstagramIcone() {
       <rect width="20" height="20" x="2" y="2" rx="5" />
       <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
       <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  );
+}
+
+// Ícone do TikTok, local pelo mesmo motivo do Instagram (sem ícones de marca no lucide).
+function TikTokIcone() {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.4-.45-6.38 2.19-6.38 5.64 0 3.36 2.78 5.75 5.73 5.75 3.16 0 5.73-2.57 5.73-5.75V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z" />
     </svg>
   );
 }
@@ -53,7 +61,7 @@ export default function Acompanhe() {
 
         <div className="fnd-acompanhe__canais">
           <a
-            className="fnd-acompanhe__instagram"
+            className="fnd-acompanhe__canal"
             href={FND_LINKS.instagram}
             target="_blank"
             rel="noopener noreferrer"
@@ -62,12 +70,24 @@ export default function Acompanhe() {
             <InstagramIcone />
             {t("focoNoDebate.acompanhe.instagram")}
           </a>
-          <Pendente tom="escuro" rotulo={t("focoNoDebate.pendente.tiktokRotulo")} className="fnd-acompanhe__pendente">
-            {t("focoNoDebate.pendente.tiktok")}
-          </Pendente>
-          <Pendente tom="escuro" rotulo={t("focoNoDebate.pendente.contatoRotulo")} className="fnd-acompanhe__pendente">
-            {t("focoNoDebate.pendente.contato")}
-          </Pendente>
+          <a
+            className="fnd-acompanhe__canal"
+            href={FND_LINKS.tiktok}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t("focoNoDebate.acompanhe.tiktokAria")}
+          >
+            <TikTokIcone />
+            {t("focoNoDebate.acompanhe.tiktok")}
+          </a>
+          <a
+            className="fnd-acompanhe__canal"
+            href={`mailto:${FND_LINKS.email}`}
+            aria-label={t("focoNoDebate.acompanhe.emailAria")}
+          >
+            <Mail size={22} aria-hidden="true" />
+            {FND_LINKS.email}
+          </a>
         </div>
       </div>
     </section>
