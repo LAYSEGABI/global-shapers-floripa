@@ -1,0 +1,98 @@
+/* Header próprio da página: não é fixo nem sticky (rola junto com a página). */
+.fnd-cabecalho {
+  background: var(--fnd-bege);
+  border-bottom: 1px solid rgba(30, 43, 75, 0.12);
+}
+
+.fnd-cabecalho__grade {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "logo nav idiomas";
+  align-items: center;
+  gap: 12px 32px;
+  padding-block: 10px;
+}
+
+.fnd-cabecalho__logo {
+  grid-area: logo;
+  display: block;
+}
+
+.fnd-cabecalho__logo img {
+  height: 60px;
+  width: auto;
+}
+
+.fnd-cabecalho__nav {
+  grid-area: nav;
+  min-width: 0;
+}
+
+.fnd-cabecalho__links {
+  display: flex;
+  justify-content: center;
+  gap: 4px 28px;
+}
+
+.fnd-cabecalho__link {
+  display: block;
+  padding: 10px 0;
+  white-space: nowrap;
+  font: 600 15px / 1.2 var(--fnd-fonte-titulo);
+  color: var(--fnd-marinho);
+}
+
+.fnd-cabecalho__link:hover {
+  color: var(--fnd-laranja);
+}
+
+.fnd-cabecalho__idiomas {
+  grid-area: idiomas;
+}
+
+/* Celular/tablet: logo e bandeiras em cima; links numa linha com rolagem horizontal embaixo.
+   1000px: abaixo disso os 5 links não cabem ao lado do logo e das bandeiras. */
+@media (max-width: 1000px) {
+  .fnd-cabecalho__grade {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "logo idiomas"
+      "nav nav";
+    padding-block: 10px 0;
+  }
+
+  .fnd-cabecalho__logo {
+    justify-self: start;
+  }
+
+  .fnd-cabecalho__logo img {
+    height: 52px;
+  }
+
+  .fnd-cabecalho__nav {
+    /* encosta nas bordas da tela para a rolagem não cortar no respiro */
+    margin-inline: calc(-1 * var(--fnd-respiro));
+  }
+
+  .fnd-cabecalho__links {
+    justify-content: flex-start;
+    gap: 22px;
+    overflow-x: auto;
+    padding-inline: var(--fnd-respiro);
+    scrollbar-width: none;
+  }
+
+  .fnd-cabecalho__links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .fnd-cabecalho__link {
+    padding: 12px 0 14px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fnd-cabecalho__link {
+    transition: color 0.2s ease;
+  }
+}

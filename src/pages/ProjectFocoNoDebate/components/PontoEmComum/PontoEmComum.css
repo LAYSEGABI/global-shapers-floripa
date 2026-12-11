@@ -1,0 +1,273 @@
+.fnd-pec {
+  position: relative;
+  overflow: hidden;
+  background: var(--fnd-petroleo);
+  color: var(--fnd-branco);
+}
+
+.fnd-pec__pontos {
+  left: 0;
+  bottom: 0;
+  width: 200px;
+  height: 200px;
+  background-image: radial-gradient(var(--fnd-branco) 2px, transparent 2.5px);
+  background-size: 16px 16px;
+  opacity: 0.25;
+}
+
+.fnd-pec__conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(32px, 4vw, 52px);
+  padding-block: clamp(48px, 6vw, 96px);
+}
+
+/* Topo: título e texto à esquerda, "≠" à direita; empilha abaixo de 1000px */
+.fnd-pec__topo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 32px 48px;
+}
+
+.fnd-pec__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* ~75% do protótipo (clamp(42px, 7vw, 88px)) */
+.fnd-pec__titulo {
+  transform: rotate(-2deg);
+  font: 900 clamp(32px, 5.25vw, 66px) / 1 var(--fnd-fonte-titulo);
+}
+
+/* inline-block + linhas fixas: a etiqueta termina na palavra mais longa */
+.fnd-pec__titulo-faixa {
+  display: inline-block;
+  background: var(--fnd-branco);
+  color: var(--fnd-petroleo);
+  padding: 6px 22px 12px;
+  clip-path: polygon(0 4%, 100% 0, 99% 96%, 1% 100%);
+}
+
+.fnd-pec__titulo-linha {
+  display: block;
+  white-space: nowrap;
+}
+
+.fnd-pec__subtitulo {
+  font: 800 clamp(20px, 2.2vw, 26px) / 1.3 var(--fnd-fonte-titulo);
+  color: var(--fnd-laranja-claro);
+}
+
+.fnd-pec__descricao {
+  color: var(--fnd-texto-sobre-petroleo);
+}
+
+/* "discordar ≠ atacar / ouvir ≠ concordar" direto sobre o verde */
+.fnd-pec__lemas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  text-align: center;
+}
+
+.fnd-pec__citacao {
+  font: italic 600 15px / 1.4 var(--fnd-fonte-titulo);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ~1,6× o subtítulo; reduz no desktop estreito para "escuchar ≠ coincidir" (es) caber numa linha.
+   flex-wrap só entra em telas muito estreitas, para nada ser cortado. */
+.fnd-pec__contraste {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 12px;
+  font: 900 clamp(24px, 2.9vw, 42px) / 1.1 var(--fnd-fonte-titulo);
+}
+
+.fnd-pec__palavra {
+  padding: 3px 13px 6px;
+}
+
+/* marinho nas duas: o verde de "ouvir" sumiria no fundo verde da seção */
+.fnd-pec__palavra--cheia {
+  background: var(--fnd-marinho);
+  color: var(--fnd-branco);
+}
+
+.fnd-pec__palavra--contorno {
+  border: 2px solid var(--fnd-branco);
+  color: var(--fnd-branco);
+}
+
+.fnd-pec__contraste:nth-of-type(2) .fnd-pec__palavra--cheia {
+  transform: rotate(-2deg);
+}
+
+.fnd-pec__contraste:nth-of-type(2) .fnd-pec__palavra--contorno {
+  transform: rotate(1.5deg);
+}
+
+.fnd-pec__contraste:nth-of-type(3) .fnd-pec__palavra--cheia {
+  transform: rotate(1.5deg);
+}
+
+.fnd-pec__contraste:nth-of-type(3) .fnd-pec__palavra--contorno {
+  transform: rotate(-2deg);
+}
+
+.fnd-pec__diferente {
+  width: 1.3em;
+  height: 1.3em;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+}
+
+@media (max-width: 1000px) {
+  .fnd-pec__topo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* uma coluna só: as linhas podem crescer com a largura da tela */
+  .fnd-pec__contraste {
+    font-size: clamp(18px, 5vw, 42px);
+  }
+}
+
+/* Princípios */
+.fnd-pec__bloco {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fnd-pec__subtitulo-bloco {
+  font: 800 22px / 1.2 var(--fnd-fonte-titulo);
+}
+
+.fnd-pec__principios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.fnd-pec__principio {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  border-radius: 20px;
+  background: var(--fnd-branco);
+  color: var(--fnd-tinta);
+}
+
+.fnd-pec__principio:nth-child(1) {
+  transform: rotate(-1deg);
+}
+
+.fnd-pec__principio:nth-child(2) {
+  transform: rotate(0.8deg);
+}
+
+.fnd-pec__principio:nth-child(3) {
+  transform: rotate(-0.6deg);
+}
+
+.fnd-pec__principio-titulo {
+  align-self: flex-start;
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+  font: 900 18px / 1.2 var(--fnd-fonte-titulo);
+  padding: 4px 12px;
+}
+
+/* 1ª edição */
+.fnd-pec__edicao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 48px;
+}
+
+.fnd-pec__edicao-como {
+  flex: 1 1 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fnd-pec__itens {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fnd-pec__item {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  color: var(--fnd-texto-sobre-petroleo-forte);
+}
+
+.fnd-pec__check {
+  width: 26px;
+  height: 26px;
+  margin: 1px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+}
+
+.fnd-pec__edicao-final {
+  flex: 1 1 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fnd-pec__final {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 22px;
+  border-radius: 20px;
+  background: var(--fnd-marinho);
+}
+
+.fnd-pec__final-rotulo {
+  font: 600 14px / 1.3 var(--fnd-fonte-titulo);
+  color: var(--fnd-laranja-claro);
+}
+
+.fnd-pec__final-data {
+  font: 900 clamp(28px, 3.2vw, 38px) / 1.1 var(--fnd-fonte-titulo);
+}
+
+/* Lema final */
+.fnd-pec__lema {
+  text-align: center;
+  transform: rotate(-1.5deg);
+  font: 900 clamp(22px, 3vw, 34px) / 1.5 var(--fnd-fonte-titulo);
+}
+
+.fnd-pec__lema-faixa {
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+  padding: 4px 16px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}

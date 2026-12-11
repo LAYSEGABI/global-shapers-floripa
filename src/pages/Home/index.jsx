@@ -1,4 +1,3 @@
-import Navbar from "../../components/Navbar/Navbar";
 import Hero from "../../components/Hero/Hero";
 import LanguageExchange from "../../components/LanguageExchange/LanguageExchange";
 import AboutGlobal from "../../components/AboutGlobal/AboutGlobal";
@@ -9,13 +8,12 @@ import Events from "../../components/Events/Events";
 import Support from "../../components/Support/Support";
 import CommunityActions from "../../components/CommunityActions/CommunityActions";
 import JoinUs from "../../components/JoinUs/JoinUs";
-import Footer from "../../components/Footer/Footer";
 
+// Navbar e Footer vêm do Layout (src/components/Layout).
+// Sem <title> aqui: a Home usa o título do index.html.
 function Home() {
   return (
-    <main>
-      <Navbar />
-
+    <>
       <Hero />
       <AboutGlobal />
       <AboutFloripa />
@@ -26,9 +24,7 @@ function Home() {
       <JoinUs />
       <Support />
       <CommunityActions />
-      
-      <Footer />
-    </main>
+    </>
   );
 }
 

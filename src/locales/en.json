@@ -239,5 +239,175 @@
       "breshapers": "Breshapers"
     },
     "copyright": "All rights reserved to Global Shapers Florianópolis @2026"
+  },
+
+  "pages": {
+    "siteName": "Global Shapers Florianópolis",
+    "projects": {
+      "title": "Projects"
+    },
+    "ecotrilhas": {
+      "title": "EcoTrilhas"
+    },
+    "focoNoDebate": {
+      "title": "Foco no Debate"
+    },
+    "shapersLab": {
+      "title": "Shapers Lab"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for doesn't exist or has been moved.",
+      "backHome": "Back to Home"
+    }
+  },
+
+  "focoNoDebate": {
+    "logoAlt": "Foco no Debate",
+    "header": {
+      "navAria": "Page sections",
+      "homeAria": "Global Shapers Florianópolis: go to the home page",
+      "oQueE": "What it is",
+      "episodios": "Episode series",
+      "pontoEmComum": "Ponto em Comum",
+      "quemFaz": "Who's behind it",
+      "acompanhe": "Follow along"
+    },
+    "hero": {
+      "tituloLinha1": "Making sense",
+      "tituloLinha2": "of politics",
+      "descricao": "A Global Shapers Florianópolis project created <strong>“to bring people closer to politics in a simple, accessible and nonpartisan way”</strong>.",
+      "assistir": "Watch the episodes",
+      "conhecerPontoEmComum": "Check out Ponto em Comum",
+      "perguntasAria": "Some questions from the series"
+    },
+    "oQueE": {
+      "titulo": "What it is",
+      "destaque": "Foco no Debate makes politics easy to understand through videos, educational content, down-to-earth conversations and informative materials.",
+      "texto": "Each episode answers a question lots of people have and few people explain, like what a city councilor actually does or where your tax money goes. The project doesn't talk about candidates or parties. It talks about how politics works and how you can take part. <strong>“Because quality information is the first step toward more informed participation.”</strong>",
+      "paraQuem": "Who it's for",
+      "paraQuemTexto": "Voters in general.",
+      "desafioTitulo": "Why it exists: the challenge",
+      "desafioTexto": "A growing disconnect between people and the spaces for civic participation, combined with low civic engagement and how hard it is to find reliable, accessible information.",
+      "objetivoTitulo": "The goal",
+      "objetivoTexto": "To strengthen civic participation through accessible political education, reliable content and nonpartisan spaces for dialogue, helping build a more informed, critical and engaged society."
+    },
+    "episodios": {
+      "selo": "The episode series",
+      "tituloParte1": "26 episodes,",
+      "tituloParte2": "3 tracks",
+      "descricao": "Since July 2026, roughly one a week. Each episode is a question: tap a cover to watch it on Instagram.",
+      "anterior": "Previous: {{trilha}}",
+      "proximo": "Next: {{trilha}}",
+      "rotuloEp": "Ep. {{n}}",
+      "capaAria": "Episode {{n}}: {{pergunta}}",
+      "trilhas": {
+        "fundamentos": {
+          "nome": "Politics 101",
+          "eps": "Eps. 1 to 5"
+        },
+        "eleicoes": {
+          "nome": "2026 Elections",
+          "eps": "Eps. 6 to 18"
+        },
+        "depois-das-urnas": {
+          "nome": "After the vote",
+          "eps": "Eps. 19 to 26"
+        }
+      },
+      "perguntas": {
+        "1": "What is politics, and why does it affect my life?",
+        "2": "What is democracy?",
+        "3": "What's the difference between the State, the government and politics?",
+        "4": "What is a Constitution?",
+        "5": "What are the three branches of government?",
+        "6": "What does a governor do? What about a president?",
+        "7": "What does a senator do? What about state and federal deputies?",
+        "8": "How does Brazil's electoral system work?",
+        "9": "So who am I voting for this election?",
+        "10": "Electronic voting machines: how do they work?",
+        "12": "What happens if I don't vote?",
+        "13": "Has voting always been a right?",
+        "14": "Blank vs. spoiled ballots: what's the difference?",
+        "15": "How can you spot fake news?",
+        "16": "What are election polls, and how do you read them?",
+        "17": "Why do political parties exist?",
+        "18": "What role does social media play in politics?",
+        "19": "Is voting enough?",
+        "20": "How do you keep track of what elected officials are doing?",
+        "21": "How do you get in touch with city councilors and deputies?",
+        "22": "What are public hearings?",
+        "23": "How does the City Council work?",
+        "24": "What are municipal taxes for?",
+        "25": "Who decides on public transportation?",
+        "26": "Who decides on sanitation?"
+      }
+    },
+    "pontoEmComum": {
+      "selo": "Born inside Foco no Debate",
+      "titulo": "Ponto em Comum",
+      "subtitulo": "Different ideas. One space to talk it out.",
+      "descricao": "Ponto em Comum was born inside Foco no Debate: a debate competition about politics and public policy. It's a space to hear other perspectives and learn to have a real conversation, even when opinions clash.",
+      "citacao": "“Here, disagreeing doesn't mean attacking. And listening doesn't mean agreeing.”",
+      "discordar": "disagree",
+      "atacar": "attack",
+      "ouvir": "listen",
+      "concordar": "agree",
+      "diferenteDe": "is not",
+      "principiosTitulo": "Our principles",
+      "principios": {
+        "argumento": {
+          "titulo": "Focus on the argument",
+          "texto": "We don't reward political camps. We value the quality of the argument, its logic and the ability to compare ideas."
+        },
+        "dialogo": {
+          "titulo": "Respectful dialogue",
+          "texto": "A space to disagree without putting anyone down, focused on proposals and consequences, not personal attacks."
+        },
+        "neutro": {
+          "titulo": "Neutral and educational",
+          "texto": "A structured environment to build practical skills, critical thinking and active listening."
+        }
+      },
+      "edicaoTitulo": "How the 1st edition worked",
+      "edicaoItens": {
+        "times": "Teams of 3 (1 captain and 2 speakers), with room for 8 teams and registration open to anyone over 16.",
+        "capacitacao": "Mandatory online training on how to structure an argument, anticipate the other side, tell fact from interpretation and opinion, keep emotions in check and communicate nonviolently.",
+        "temas": "10 topics announced in advance. Each team's side, for or against, was drawn shortly before the debate.",
+        "debates": "7 knockout debates of 20 minutes each, with 10 minutes per team."
+      },
+      "finalRotulo": "The final",
+      "finalData": "September 26, 2026",
+      "finalLocal": "UFSC's Socioeconomic Center (CSE)",
+      "lema": "“We won't always agree. We'll always talk.”"
+    },
+    "quemFaz": {
+      "titulo": "Who's behind it",
+      "texto": "Foco no Debate is a <strong>Global Shapers Florianópolis</strong> project. The episodes are made in partnership with <strong>JCI Florianópolis</strong> and <strong>Política em Fatos</strong>. Ponto em Comum was organized by those three organizations together with the <strong>Sociedade de Debates da UFSC</strong>, and UFSC provided the venue.",
+      "parceirosAria": "Organizations involved",
+      "equipeTitulo": "Team",
+      "foto": "Photo"
+    },
+    "acompanhe": {
+      "selo": "Follow along",
+      "lema": "Democracy happens every day.",
+      "texto": "Follow Foco no Debate and turn on notifications so you never miss an episode.",
+      "instagram": "@globalshapersfloripa",
+      "instagramAria": "Global Shapers Florianópolis on Instagram (@globalshapersfloripa)"
+    },
+    "pendente": {
+      "rotulo": "To be confirmed",
+      "modulos": "official names of the “modules” mentioned at launch",
+      "ep11": "does this episode exist? what's the topic?",
+      "resultados": "how many teams and people took part, what the topics were and who won",
+      "segundaEdicaoRotulo": "2nd edition in 2027",
+      "segundaEdicao": "To be confirmed: dates and how to register",
+      "parceiros": "each partner's role, in one line",
+      "equipe": "names and roles of who coordinates, writes, edits and hosts",
+      "tiktokRotulo": "TikTok",
+      "tiktok": "To be confirmed: profile",
+      "contatoRotulo": "Contact",
+      "contato": "To be confirmed: the project's email or official channel"
+    }
   }
 }

@@ -1,0 +1,246 @@
+.fnd-episodios {
+  position: relative;
+  overflow: hidden;
+  background: var(--fnd-marinho);
+  color: var(--fnd-branco);
+}
+
+.fnd-episodios__pontos {
+  right: 0;
+  top: 0;
+  width: 220px;
+  height: 160px;
+  background-image: radial-gradient(var(--fnd-laranja) 2.5px, transparent 3px);
+  background-size: 18px 18px;
+  opacity: 0.8;
+}
+
+.fnd-episodios__conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding-block: clamp(48px, 6vw, 88px);
+}
+
+.fnd-episodios__cabecalho {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.fnd-episodios__titulo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  transform: rotate(-1.5deg);
+  font: 900 clamp(32px, 5vw, 60px) / 1.05 var(--fnd-fonte-titulo);
+  color: var(--fnd-marinho);
+}
+
+.fnd-episodios__titulo-parte {
+  padding: 4px 18px 8px;
+}
+
+.fnd-episodios__titulo-parte--branca {
+  background: var(--fnd-branco);
+}
+
+.fnd-episodios__titulo-parte--laranja {
+  background: var(--fnd-laranja);
+}
+
+.fnd-episodios__descricao {
+  max-width: 680px;
+  color: var(--fnd-texto-sobre-marinho);
+}
+
+.fnd-pendente.fnd-episodios__pendente {
+  padding: 8px 12px;
+}
+
+/* Trilha: título + botões + carrossel */
+.fnd-trilha {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fnd-trilha__topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+}
+
+.fnd-trilha__titulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  font: 800 clamp(20px, 2.2vw, 26px) / 1.2 var(--fnd-fonte-titulo);
+}
+
+.fnd-trilha__eps {
+  font: 600 14px / 1 var(--fnd-fonte-titulo);
+  color: var(--fnd-laranja);
+}
+
+.fnd-trilha__controles {
+  display: flex;
+  gap: 8px;
+}
+
+.fnd-trilha__botao {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.fnd-trilha__botao--anterior {
+  border: 1.5px solid var(--fnd-branco);
+  background: transparent;
+  color: var(--fnd-branco);
+}
+
+.fnd-trilha__botao--proximo {
+  border: 0;
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+}
+
+.fnd-trilha__botao:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+/* Faixa rolável com scroll-snap (arrastável no celular) */
+.fnd-trilha__faixa {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 188px;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  /* alinha o snap ao padding lateral, para o 1º card ficar em scrollLeft = 0 */
+  scroll-padding-inline: 2px;
+  padding: 4px 2px 14px;
+  /* Barra de rolagem escondida em todos os navegadores (a rolagem continua) */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.fnd-trilha__faixa::-webkit-scrollbar {
+  display: none;
+}
+
+/* Arrastar com o mouse (ver useArrastarComMouse.js). Só em dispositivos com mouse. */
+@media (hover: hover) and (pointer: fine) {
+  .fnd-trilha__faixa,
+  .fnd-trilha__faixa a {
+    cursor: grab;
+  }
+}
+
+.fnd-trilha__faixa--arrastando {
+  scroll-snap-type: none;
+  user-select: none;
+}
+
+.fnd-trilha__faixa--arrastando,
+.fnd-trilha__faixa--arrastando a {
+  cursor: grabbing;
+}
+
+/* Capa de reel */
+.fnd-capa,
+.fnd-capa-pendente {
+  scroll-snap-align: start;
+  height: 270px;
+  border-radius: 12px;
+  padding: 14px 12px;
+}
+
+.fnd-capa {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  color: var(--fnd-marinho);
+}
+
+/* Pontinhos ancorados embaixo, como no protótipo */
+.fnd-capa--fundamentos {
+  background: radial-gradient(rgba(30, 43, 75, 0.22) 1.6px, transparent 2px) 0 100% / 12px 12px,
+    var(--fnd-bege);
+}
+
+.fnd-capa--eleicoes {
+  background: radial-gradient(rgba(30, 43, 75, 0.25) 1.6px, transparent 2px) 0 100% / 12px 12px,
+    var(--fnd-laranja);
+}
+
+.fnd-capa--depois-das-urnas {
+  background: radial-gradient(rgba(255, 255, 255, 0.22) 1.6px, transparent 2px) 0 100% / 12px 12px,
+    var(--fnd-petroleo);
+}
+
+.fnd-capa__topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fnd-capa__ep {
+  align-self: flex-start;
+  background: var(--fnd-laranja);
+  color: var(--fnd-marinho);
+  font: 800 13px / 1 var(--fnd-fonte-titulo);
+  padding: 6px 10px;
+  border-radius: 30px;
+}
+
+.fnd-capa__play {
+  width: 20px;
+  height: 20px;
+  margin: 1px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  background: var(--fnd-branco);
+  color: var(--fnd-marinho);
+}
+
+.fnd-capa__pergunta {
+  transform: rotate(-2deg);
+  font: 900 17px / 1.55 var(--fnd-fonte-titulo);
+}
+
+.fnd-capa__faixa {
+  background: var(--fnd-branco);
+  padding: 2px 6px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Card do episódio a confirmar (só em dev). Seletor composto para vencer .fnd-pendente. */
+.fnd-pendente.fnd-capa-pendente {
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 12px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fnd-capa {
+    transition: transform 0.2s ease;
+  }
+
+  .fnd-capa:hover {
+    transform: translateY(-3px);
+  }
+}
