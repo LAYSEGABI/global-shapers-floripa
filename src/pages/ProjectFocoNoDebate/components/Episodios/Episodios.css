@@ -55,10 +55,6 @@
   color: var(--fnd-texto-sobre-marinho);
 }
 
-.fnd-pendente.fnd-episodios__pendente {
-  padding: 8px 12px;
-}
-
 /* Trilha: título + botões + carrossel */
 .fnd-trilha {
   display: flex;
@@ -157,8 +153,7 @@
 }
 
 /* Capa de reel */
-.fnd-capa,
-.fnd-capa-pendente {
+.fnd-capa {
   scroll-snap-align: start;
   height: 270px;
   border-radius: 12px;
@@ -226,13 +221,6 @@
   padding: 2px 6px;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
-}
-
-/* Card do episódio a confirmar (só em dev). Seletor composto para vencer .fnd-pendente. */
-.fnd-pendente.fnd-capa-pendente {
-  flex-direction: column;
-  gap: 10px;
-  padding: 14px 12px;
 }
 
 @media (prefers-reduced-motion: no-preference) {

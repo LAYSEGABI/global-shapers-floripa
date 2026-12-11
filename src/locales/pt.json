@@ -294,25 +294,23 @@
     },
     "episodios": {
       "selo": "A série de episódios",
-      "tituloParte1": "26 episódios,",
+      "tituloParte1": "{{total}} episódios,",
       "tituloParte2": "3 trilhas",
-      "descricao": "Desde julho de 2026, mais ou menos um por semana. Cada episódio é uma pergunta: toque na capa para assistir no Instagram.",
+      "descricao": "Cada episódio é uma pergunta: toque na capa para assistir no Instagram.",
       "anterior": "Voltar: {{trilha}}",
       "proximo": "Avançar: {{trilha}}",
       "rotuloEp": "Ep. {{n}}",
       "capaAria": "Episódio {{n}}: {{pergunta}}",
+      "intervaloEps": "Eps. {{de}} a {{ate}}",
       "trilhas": {
         "fundamentos": {
-          "nome": "Fundamentos da política",
-          "eps": "Eps. 1 a 5"
+          "nome": "Fundamentos da política"
         },
         "eleicoes": {
-          "nome": "Eleições 2026",
-          "eps": "Eps. 6 a 18"
+          "nome": "Eleições 2026"
         },
         "depois-das-urnas": {
-          "nome": "Depois das urnas",
-          "eps": "Eps. 19 a 26"
+          "nome": "Depois das urnas"
         }
       },
       "perguntas": {
@@ -326,21 +324,21 @@
         "8": "Como funciona o sistema eleitoral brasileiro?",
         "9": "Nessas eleições, em quem eu vou votar?",
         "10": "Urna eletrônica: como ela funciona?",
-        "12": "O que acontece se eu não votar?",
-        "13": "Votar sempre foi um direito?",
-        "14": "Voto branco e nulo: qual a diferença?",
-        "15": "Como identificar fake news?",
-        "16": "O que são pesquisas eleitorais e como interpretá-las?",
-        "17": "Por que partidos políticos existem?",
-        "18": "Como funcionam as redes sociais na política?",
-        "19": "Votar é suficiente?",
-        "20": "Como acompanhar o trabalho dos políticos eleitos?",
-        "21": "Como entrar em contato com vereadores e deputados?",
-        "22": "O que são audiências públicas?",
-        "23": "Como funciona a Câmara de Vereadores?",
-        "24": "Para que servem os impostos municipais?",
-        "25": "Quem decide sobre transporte público?",
-        "26": "Quem decide sobre saneamento?"
+        "11": "O que acontece se eu não votar?",
+        "12": "Votar sempre foi um direito?",
+        "13": "Voto branco e nulo: qual a diferença?",
+        "14": "Como identificar fake news?",
+        "15": "O que são pesquisas eleitorais e como interpretá-las?",
+        "16": "Por que partidos políticos existem?",
+        "17": "Como funcionam as redes sociais na política?",
+        "18": "Votar é suficiente?",
+        "19": "Como acompanhar o trabalho dos políticos eleitos?",
+        "20": "Como entrar em contato com vereadores e deputados?",
+        "21": "O que são audiências públicas?",
+        "22": "Como funciona a Câmara de Vereadores?",
+        "23": "Para que servem os impostos municipais?",
+        "24": "Quem decide sobre transporte público?",
+        "25": "Quem decide sobre saneamento?"
       }
     },
     "pontoEmComum": {
@@ -369,16 +367,17 @@
           "texto": "Um ambiente estruturado para desenvolver habilidades práticas, pensamento crítico e escuta ativa."
         }
       },
-      "edicaoTitulo": "Como funcionou a 1ª edição",
+      "edicaoTitulo": "Como funciona",
       "edicaoItens": {
-        "times": "Times de 3 pessoas (1 capitão e 2 oradores), com vagas para 8 equipes e inscrições abertas a maiores de 16 anos.",
+        "inscricoes": "Inscrições abertas a maiores de 16 anos.",
         "capacitacao": "Capacitação online obrigatória sobre estrutura de argumentos, como antecipar a oposição, a diferença entre fato, interpretação e opinião, controle emocional e comunicação não violenta.",
-        "temas": "10 temas divulgados com antecedência. A posição de cada equipe, a favor ou contra, foi sorteada pouco antes do debate.",
-        "debates": "7 debates eliminatórios de 20 minutos, com 10 minutos para cada equipe."
+        "temas": "Temas divulgados com antecedência. A posição de cada lado, a favor ou contra, é sorteada pouco antes do debate.",
+        "tempo": "Tempo de fala igual para cada lado."
       },
       "finalRotulo": "A final",
       "finalData": "26 de setembro de 2026",
       "finalLocal": "Centro Socioeconômico (CSE) da UFSC",
+      "segundaEdicao": "<strong>2ª edição:</strong> prevista para o segundo semestre de 2027. Em breve, mais informações.",
       "lema": "“Nem sempre concordar. Sempre dialogar.”"
     },
     "quemFaz": {
@@ -393,21 +392,16 @@
       "lema": "Democracia se faz todo dia.",
       "texto": "Siga o Foco no Debate e ative as notificações para não perder nenhum episódio.",
       "instagram": "@globalshapersfloripa",
-      "instagramAria": "Instagram do Global Shapers Florianópolis (@globalshapersfloripa)"
+      "instagramAria": "Instagram do Global Shapers Florianópolis (@globalshapersfloripa)",
+      "tiktok": "@global.shapers.fln",
+      "tiktokAria": "TikTok do Global Shapers Florianópolis (@global.shapers.fln)",
+      "emailAria": "Enviar e-mail para o Global Shapers Florianópolis"
     },
     "pendente": {
       "rotulo": "A confirmar",
-      "modulos": "nomes oficiais dos “módulos” citados no lançamento",
-      "ep11": "o episódio existe? qual o tema?",
-      "resultados": "quantas equipes e pessoas participaram, quais foram os temas e quem venceu",
-      "segundaEdicaoRotulo": "2ª edição em 2027",
-      "segundaEdicao": "A confirmar: datas e forma de inscrição",
+      "vencedor": "Vencedor(a): a confirmar",
       "parceiros": "o papel de cada parceiro, em uma linha",
-      "equipe": "nomes e funções de quem coordena, roteiriza, edita e apresenta",
-      "tiktokRotulo": "TikTok",
-      "tiktok": "A confirmar: perfil",
-      "contatoRotulo": "Contato",
-      "contato": "A confirmar: e-mail ou canal oficial do projeto"
+      "equipe": "nomes e funções de quem coordena, roteiriza, edita e apresenta"
     }
   }
 }

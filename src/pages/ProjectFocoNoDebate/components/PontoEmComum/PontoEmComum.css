@@ -257,6 +257,11 @@
   font: 900 clamp(28px, 3.2vw, 38px) / 1.1 var(--fnd-fonte-titulo);
 }
 
+.fnd-pec__segunda-edicao {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
 /* Lema final */
 .fnd-pec__lema {
   text-align: center;

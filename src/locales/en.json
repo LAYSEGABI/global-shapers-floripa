@@ -294,25 +294,23 @@
     },
     "episodios": {
       "selo": "The episode series",
-      "tituloParte1": "26 episodes,",
+      "tituloParte1": "{{total}} episodes,",
       "tituloParte2": "3 tracks",
-      "descricao": "Since July 2026, roughly one a week. Each episode is a question: tap a cover to watch it on Instagram.",
+      "descricao": "Each episode is a question: tap a cover to watch it on Instagram.",
       "anterior": "Previous: {{trilha}}",
       "proximo": "Next: {{trilha}}",
       "rotuloEp": "Ep. {{n}}",
       "capaAria": "Episode {{n}}: {{pergunta}}",
+      "intervaloEps": "Eps. {{de}} to {{ate}}",
       "trilhas": {
         "fundamentos": {
-          "nome": "Politics 101",
-          "eps": "Eps. 1 to 5"
+          "nome": "Politics 101"
         },
         "eleicoes": {
-          "nome": "2026 Elections",
-          "eps": "Eps. 6 to 18"
+          "nome": "2026 Elections"
         },
         "depois-das-urnas": {
-          "nome": "After the vote",
-          "eps": "Eps. 19 to 26"
+          "nome": "After the vote"
         }
       },
       "perguntas": {
@@ -326,21 +324,21 @@
         "8": "How does Brazil's electoral system work?",
         "9": "So who am I voting for this election?",
         "10": "Electronic voting machines: how do they work?",
-        "12": "What happens if I don't vote?",
-        "13": "Has voting always been a right?",
-        "14": "Blank vs. spoiled ballots: what's the difference?",
-        "15": "How can you spot fake news?",
-        "16": "What are election polls, and how do you read them?",
-        "17": "Why do political parties exist?",
-        "18": "What role does social media play in politics?",
-        "19": "Is voting enough?",
-        "20": "How do you keep track of what elected officials are doing?",
-        "21": "How do you get in touch with city councilors and deputies?",
-        "22": "What are public hearings?",
-        "23": "How does the City Council work?",
-        "24": "What are municipal taxes for?",
-        "25": "Who decides on public transportation?",
-        "26": "Who decides on sanitation?"
+        "11": "What happens if I don't vote?",
+        "12": "Has voting always been a right?",
+        "13": "Blank vs. spoiled ballots: what's the difference?",
+        "14": "How can you spot fake news?",
+        "15": "What are election polls, and how do you read them?",
+        "16": "Why do political parties exist?",
+        "17": "What role does social media play in politics?",
+        "18": "Is voting enough?",
+        "19": "How do you keep track of what elected officials are doing?",
+        "20": "How do you get in touch with city councilors and deputies?",
+        "21": "What are public hearings?",
+        "22": "How does the City Council work?",
+        "23": "What are municipal taxes for?",
+        "24": "Who decides on public transportation?",
+        "25": "Who decides on sanitation?"
       }
     },
     "pontoEmComum": {
@@ -369,16 +367,17 @@
           "texto": "A structured environment to build practical skills, critical thinking and active listening."
         }
       },
-      "edicaoTitulo": "How the 1st edition worked",
+      "edicaoTitulo": "How it works",
       "edicaoItens": {
-        "times": "Teams of 3 (1 captain and 2 speakers), with room for 8 teams and registration open to anyone over 16.",
+        "inscricoes": "Registration open to anyone over 16.",
         "capacitacao": "Mandatory online training on how to structure an argument, anticipate the other side, tell fact from interpretation and opinion, keep emotions in check and communicate nonviolently.",
-        "temas": "10 topics announced in advance. Each team's side, for or against, was drawn shortly before the debate.",
-        "debates": "7 knockout debates of 20 minutes each, with 10 minutes per team."
+        "temas": "Topics announced in advance. Each side, for or against, is drawn shortly before the debate.",
+        "tempo": "Equal speaking time for each side."
       },
       "finalRotulo": "The final",
       "finalData": "September 26, 2026",
       "finalLocal": "UFSC's Socioeconomic Center (CSE)",
+      "segundaEdicao": "<strong>2nd edition:</strong> planned for the second half of 2027. More details soon.",
       "lema": "“We won't always agree. We'll always talk.”"
     },
     "quemFaz": {
@@ -393,21 +392,16 @@
       "lema": "Democracy happens every day.",
       "texto": "Follow Foco no Debate and turn on notifications so you never miss an episode.",
       "instagram": "@globalshapersfloripa",
-      "instagramAria": "Global Shapers Florianópolis on Instagram (@globalshapersfloripa)"
+      "instagramAria": "Global Shapers Florianópolis on Instagram (@globalshapersfloripa)",
+      "tiktok": "@global.shapers.fln",
+      "tiktokAria": "Global Shapers Florianópolis on TikTok (@global.shapers.fln)",
+      "emailAria": "Email Global Shapers Florianópolis"
     },
     "pendente": {
       "rotulo": "To be confirmed",
-      "modulos": "official names of the “modules” mentioned at launch",
-      "ep11": "does this episode exist? what's the topic?",
-      "resultados": "how many teams and people took part, what the topics were and who won",
-      "segundaEdicaoRotulo": "2nd edition in 2027",
-      "segundaEdicao": "To be confirmed: dates and how to register",
+      "vencedor": "Winner: to be confirmed",
       "parceiros": "each partner's role, in one line",
-      "equipe": "names and roles of who coordinates, writes, edits and hosts",
-      "tiktokRotulo": "TikTok",
-      "tiktok": "To be confirmed: profile",
-      "contatoRotulo": "Contact",
-      "contato": "To be confirmed: the project's email or official channel"
+      "equipe": "names and roles of who coordinates, writes, edits and hosts"
     }
   }
 }

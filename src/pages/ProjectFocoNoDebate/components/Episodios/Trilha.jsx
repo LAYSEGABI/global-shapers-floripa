@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ChevronLeft, ChevronRight, Play } from "lucide-react";
-import Pendente from "../Pendente/Pendente";
 import useArrastarComMouse from "./useArrastarComMouse";
 
 // Distância de uma "página" do carrossel: quantos cards inteiros cabem na área visível.
@@ -27,6 +26,9 @@ export default function Trilha({ id, episodios }) {
 
   const nome = t(`focoNoDebate.episodios.trilhas.${id}.nome`);
   const tituloId = `fnd-trilha-${id}`;
+  // "Eps. X a Y" calculado a partir dos dados.
+  const numeros = episodios.map((ep) => ep.n);
+  const intervalo = { de: Math.min(...numeros), ate: Math.max(...numeros) };
 
   // Atualiza quais botões ficam habilitados conforme a posição da rolagem.
   const atualizarLimites = useCallback(() => {
@@ -70,7 +72,7 @@ export default function Trilha({ id, episodios }) {
       <div className="fnd-trilha__topo">
         <h3 id={tituloId} className="fnd-trilha__titulo">
           <span>{nome}</span>
-          <span className="fnd-trilha__eps">{t(`focoNoDebate.episodios.trilhas.${id}.eps`)}</span>
+          <span className="fnd-trilha__eps">{t("focoNoDebate.episodios.intervaloEps", intervalo)}</span>
         </h3>
 
         <div className="fnd-trilha__controles">
@@ -103,19 +105,6 @@ export default function Trilha({ id, episodios }) {
       >
         {episodios.map(({ n, url }) => {
           const rotuloEp = t("focoNoDebate.episodios.rotuloEp", { n });
-
-          // Episódio ainda sem link/tema: card "A confirmar" só em dev; em produção some da lista.
-          if (!url) {
-            return (
-              <Pendente key={n} as="li" tom="escuro" className="fnd-capa-pendente">
-                <span className="fnd-capa__ep">{rotuloEp}</span>
-                <span>
-                  <strong>{t("focoNoDebate.pendente.rotulo")}:</strong> {t("focoNoDebate.pendente.ep11")}
-                </span>
-              </Pendente>
-            );
-          }
-
           const pergunta = t(`focoNoDebate.episodios.perguntas.${n}`);
 
           return (
