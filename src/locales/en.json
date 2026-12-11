@@ -89,8 +89,8 @@
       "description": "The Foco no Debate project is an initiative aimed at bringing people closer to real politics, promoting understanding of how institutions work, the paths to civic participation, and mechanisms of social accountability."
     },
     "shaper": {
-      "title": "Shaper Lab",
-      "description": "ShaperLab is an initiative focused on the continuous development of its members, promoting learning experiences aligned with the most relevant skills for the future of work and for generating social impact."
+      "title": "Shapers Lab",
+      "description": "Shapers Lab is an initiative focused on the continuous development of its members, promoting learning experiences aligned with the most relevant skills for the future of work and for generating social impact."
     }
   },
   "languageExchange": {
@@ -211,7 +211,7 @@
       "title": "Initiatives",
       "ecotrails": "Ecotrilhas",
       "debateFocus": "Debate Focus",
-      "shaperLab": "Shaper Lab",
+      "shaperLab": "Shapers Lab",
       "languageExchange": "Language Exchange"
     },
     "logo": {
@@ -415,6 +415,226 @@
     "pendente": {
       "rotulo": "To be confirmed",
       "vencedor": "Winner: to be confirmed"
+    }
+  },
+
+  "shapersLab": {
+    "hero": {
+      "selo": "A Global Shapers Florianópolis project",
+      "tituloLinha1": "Shapers",
+      "tituloLinha2": "Lab",
+      "fraseDestaque": "The future you want",
+      "fraseResto": "takes movement.",
+      "descricao": "One-hour sessions where Shapers and guests teach what they know about the skills the future of work demands. Made by the hub, for the hub.",
+      "botaoJornada": "See the 2026 journey",
+      "botaoParticipar": "I want to join"
+    },
+    "faixa": {
+      "p1": "Organize",
+      "p2": "Plan",
+      "p3": "Communicate",
+      "p4": "Empower",
+      "p5": "Lead"
+    },
+    "sobre": {
+      "tituloDestaque": "Learning today",
+      "tituloMeio": "the skills that",
+      "tituloFundo": "build tomorrow.",
+      "p1": "Shapers Lab was born in the People Management team of Global Shapers Florianópolis to support the continuous growth of hub members, through learning experiences connected to the challenges of the future.",
+      "p2": "More than a learning track, it became a space for peer exchange: it strengthens the community and prepares young leaders to act in a more conscious, collaborative and transformative way.",
+      "dado": {
+        "numero": "39%",
+        "texto": "of today's skills are expected to become outdated within 5 years.",
+        "fonte": "Future of Jobs Report, World Economic Forum. It is the reference for Shapers Lab topics."
+      },
+      "numeros": {
+        "n1": {
+          "valor": "5",
+          "rotulo": "sessions",
+          "descricao": "One a month, all online."
+        },
+        "n2": {
+          "valor": "100%",
+          "rotulo": "hub-chosen topics",
+          "descricao": "Chosen by the members themselves."
+        },
+        "n3": {
+          "valor": "1h",
+          "rotulo": "per session",
+          "descricao": "With at least 5 minutes for Q&A."
+        },
+        "n4": {
+          "valor": "7pm",
+          "rotulo": "online",
+          "descricao": "Join from wherever you are."
+        },
+        "n5": {
+          "valor": "1+",
+          "rotulo": "hands-on activity",
+          "descricao": "Every session has a hands-on moment."
+        },
+        "n6": {
+          "valor": "PDF",
+          "rotulo": "e-book",
+          "descricao": "Support material made by the facilitator."
+        }
+      }
+    },
+    "jornada": {
+      "selo": "2026 edition · completed",
+      "tituloLinha1": "5 sessions,",
+      "tituloLinha2": "1 journey",
+      "descricao": "We started by organizing our own routines, then moved on to getting projects off the ground, communicating ideas with impact, putting AI to work for us, and finished with taking ownership of our own future.",
+      "horario": "7–8pm",
+      "online": "online",
+      "itens": {
+        "organizar": {
+          "verbo": "Organize",
+          "tema": "Productivity and Time Management"
+        },
+        "planejar": {
+          "verbo": "Plan",
+          "tema": "Project Management"
+        },
+        "comunicar": {
+          "verbo": "Communicate",
+          "tema": "Storytelling in Presentations"
+        },
+        "potencializar": {
+          "verbo": "Empower",
+          "tema": "AI and Digital Tools"
+        },
+        "protagonizar": {
+          "verbo": "Lead",
+          "tema": "Youth Leadership"
+        }
+      }
+    },
+    "aprendizados": {
+      "tituloLinha1": "What we",
+      "tituloLinha2": "learned",
+      "linkInstagram": "See the carousels on Instagram",
+      "itens": {
+        "networking": {
+          "frase": "Networking isn't collecting contacts. It's building relationships.",
+          "encontro": "Youth Leadership",
+          "edicao": "2026"
+        },
+        "humano": {
+          "frase": "The edge is still human.",
+          "encontro": "AI and Digital Tools",
+          "edicao": "2026"
+        },
+        "dados": {
+          "frase": "“There's only one place where the world's trends live: data.”",
+          "encontro": "Miguel da Hora",
+          "edicao": "Future of Work, 1st edition"
+        },
+        "ia": {
+          "frase": "AI can be your productivity partner.",
+          "encontro": "AI and Digital Tools",
+          "edicao": "2026"
+        },
+        "comunicar": {
+          "frase": "Communicating well is an ongoing practice of presence and intention.",
+          "encontro": "Assertive Communication",
+          "edicao": "1st edition"
+        },
+        "liderar": {
+          "frase": "Leading is an act of shared courage.",
+          "encontro": "Regenerative Leadership",
+          "edicao": "1st edition"
+        }
+      },
+      "fechamento": {
+        "parte1": "Whoever takes responsibility for their own path",
+        "parte2": "creates the conditions to take up the spaces they want.",
+        "legenda": "Youth Leadership session · 2026"
+      }
+    },
+    "primeiraEdicao": {
+      "selo": "1st edition · 2025",
+      "tituloLinha1": "Where it all",
+      "tituloLinha2": "began",
+      "descricao": "Four monthly sessions with experts from outside the hub, from the future of work to an ecological work day at Lagoa do Peri.",
+      "itens": {
+        "futuroTrabalho": {
+          "titulo": "Future of Work and Trends",
+          "quem": "with Miguel da Hora",
+          "descricao": "“There's only one place where the world's trends live: data.” A conversation about the AI race as an ethical and social challenge.",
+          "alt": "Screenshot of the online session Future of Work and Trends, with Miguel da Hora presenting and participants on video"
+        },
+        "comunicacao": {
+          "titulo": "Assertive Communication",
+          "quem": "with Talita Ferreira",
+          "descricao": "A deep dive into communicating with clarity, empathy and purpose: active listening, adapting to context, and the idea that being assertive means being honest with care.",
+          "alt": "Screenshot of the online session Assertive Communication, with Talita Ferreira and participants on video"
+        },
+        "lideranca": {
+          "titulo": "Regenerative Leadership",
+          "quem": "with Fernanda Martins",
+          "descricao": "Leadership that welcomes, listens and builds together: the value of acting without having every answer, vulnerability as strength, and collective knowledge as the way forward.",
+          "alt": "Screenshot of the online session Regenerative Leadership, with Fernanda Martins and participants on video"
+        },
+        "criatividade": {
+          "titulo": "Creativity for Local Solutions",
+          "quem": "with Lab Terra Orgânica, in person",
+          "descricao": "An ecological work day at the Lagoa do Peri Community School: listening, working and co-creating with the community to strengthen belonging and care for the land.",
+          "alt": "Shapers and community members gathered at the Lagoa do Peri work day"
+        }
+      }
+    },
+    "pesquisa": {
+      "temas": {
+        "tituloLinha1": "The 2026 topics",
+        "tituloLinha2": "were chosen by the hub",
+        "descricao": "Instead of deciding everything from the top down, we ran an internal survey. 14 Shapers told us which topics they wanted to learn and which they could teach.",
+        "votos_one": "{{count}} vote",
+        "votos_other": "{{count}} votes",
+        "nota": "Votes per topic, 14 responses. Each person picked up to 3 topics."
+      },
+      "horarios": {
+        "tituloLinha1": "When the hub",
+        "tituloLinha2": "can make it",
+        "descricao": "The same survey asked about free time. Each number is how many people are available on that day and time.",
+        "legenda": "Member availability by day and time",
+        "formatoHora": "{{h12}}pm",
+        "dias": {
+          "seg": "Mon",
+          "ter": "Tue",
+          "qua": "Wed",
+          "qui": "Thu",
+          "sex": "Fri"
+        },
+        "nota": "Most availability: Mondays and Thursdays, from 7pm. That's why sessions start at 7pm."
+      },
+      "ficou": {
+        "tituloLinha1": "What stayed",
+        "tituloLinha2": "with the hub",
+        "i1": "Skills aligned with future-of-work trends.",
+        "i2": "More connection and sense of belonging among members.",
+        "i3": "Outside experts and references closer to the community.",
+        "i4": "Continuous learning, collaborative leadership and local impact.",
+        "i5": "A structured culture of growth within the hub."
+      }
+    },
+    "participar": {
+      "tituloLinha1": "Shall we build",
+      "tituloDestaque": "this future",
+      "tituloResto": "together?",
+      "descricao": "What will take us into the future isn't knowing every answer. It's building the ability to keep learning.",
+      "botaoShaper": "I want to be a Shaper",
+      "botaoFacilitar": "I want to host a session"
+    },
+    "header": {
+      "links": {
+        "jornada": "Journey",
+        "aprendemos": "What we learned",
+        "primeira": "1st edition",
+        "temas": "Topics"
+      },
+      "botao": "I want to join",
+      "navLabel": "Page sections"
     }
   }
 }

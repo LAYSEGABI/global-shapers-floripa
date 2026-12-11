@@ -20,7 +20,6 @@ function App() {
           <Route path="projetos">
             <Route index element={<Projects />} />
             <Route path="ecotrilhas" element={<ProjectEcoTrilhas />} />
-            <Route path="shapers-lab" element={<ProjectShapersLab />} />
           </Route>
 
           <Route path="*" element={<NotFound />} />
@@ -29,6 +28,7 @@ function App() {
         {/* Páginas com header próprio: usam o Footer do site, mas não a Navbar */}
         <Route element={<Layout showNavbar={false} />}>
           <Route path="projetos/foco-no-debate" element={<ProjectFocoNoDebate />} />
+          <Route path="projetos/shapers-lab" element={<ProjectShapersLab />} />
         </Route>
       </Routes>
     </BrowserRouter>

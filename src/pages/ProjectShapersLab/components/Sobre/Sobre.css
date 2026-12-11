@@ -1,0 +1,146 @@
+/* Seção "Aprender hoje": fundo preto, sem decoração. */
+.sl-sobre {
+  background: var(--sl-preto);
+}
+
+/* O padding fica aqui (e não na <section>), como no Hero e na Faixa. */
+.sl-sobre__conteudo {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(40px, 5vw, 72px) clamp(16px, 4vw, 48px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ---------- Linha de cima: título + texto ---------- */
+
+.sl-sobre__topo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 32px;
+}
+
+.sl-sobre__titulo {
+  flex: 1 1 420px;
+  font-weight: 900;
+  font-size: clamp(28px, 3.6vw, 46px);
+  line-height: 1;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.sl-sobre__titulo-destaque {
+  color: var(--sl-lilas);
+}
+
+/* O fundo azul acompanha a quebra de linha (cada linha ganha o próprio padding). */
+.sl-sobre__titulo-fundo {
+  background: var(--sl-azul);
+  padding: 0 10px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.sl-sobre__texto {
+  flex: 1 1 440px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sl-sobre__paragrafo {
+  color: var(--sl-texto-suave);
+}
+
+/* ---------- Bloco do dado (39%) ---------- */
+
+.sl-sobre__dado {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 18px;
+  border: 2px solid var(--sl-lilas);
+}
+
+.sl-sobre__dado-numero {
+  flex-shrink: 0;
+  white-space: nowrap;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: clamp(40px, 4vw, 56px);
+  line-height: 1;
+  color: #fff;
+}
+
+.sl-sobre__dado-texto {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sl-sobre__dado-frase {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.sl-sobre__dado-fonte {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #c9d2e8;
+}
+
+/* ---------- Grade de números ---------- */
+
+/* Linhas azuis de 2px: o fundo azul da grade aparece nos gaps e na borda. */
+.sl-sobre__numeros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(160px, calc(33.33% - 2px)), 1fr));
+  gap: 2px;
+  background: var(--sl-azul);
+  border: 2px solid var(--sl-azul);
+}
+
+.sl-sobre__numero {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: clamp(14px, 1.6vw, 20px);
+  background: var(--sl-preto);
+}
+
+/* Valor e rótulo em linhas separadas, mas dentro do mesmo <dt>. */
+.sl-sobre__numero-termo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sl-sobre__numero-valor {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 900;
+  font-size: clamp(30px, 3.2vw, 46px);
+  line-height: 1;
+  color: var(--sl-lilas);
+}
+
+.sl-sobre__numero-rotulo {
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.sl-sobre__numero-descricao {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #c9d2e8;
+}
