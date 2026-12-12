@@ -1,13 +1,13 @@
 import { useTranslation } from "react-i18next";
 import { jornada2026, ANO_JORNADA } from "../../../../data/shapersLab";
-import useRevelar from "../../useRevelar";
+import useRevelar from "../../../../hooks/useRevelar";
 import "./Jornada.css";
 
 const doisDigitos = (n) => String(n).padStart(2, "0");
 
 export default function Jornada() {
   const { t, i18n } = useTranslation();
-  const revelar = useRevelar();
+  const revelar = useRevelar({ prefixo: "sl" });
 
   // Ex.: "10 de set." (pt), "Sep 10" (en), "10 sept" (es).
   const formatoData = new Intl.DateTimeFormat(i18n.language, { day: "numeric", month: "short" });

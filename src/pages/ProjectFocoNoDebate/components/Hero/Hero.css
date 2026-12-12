@@ -226,3 +226,12 @@
     transform: rotate(var(--fnd-rotacao, 0deg)) translateY(-2px);
   }
 }
+
+/* Entrada (FocoNoDebate.css, "Entradas"): faixas do título (ordem 0 e 1), texto (3) e
+   botões (4); as perguntas começam em seguida, uma por vez, com passo um pouco maior. */
+@media (prefers-reduced-motion: no-preference) {
+  .fnd-hero__perguntas {
+    --fnd-entra-atraso: 360ms;
+    --fnd-entra-passo: 90ms;
+  }
+}

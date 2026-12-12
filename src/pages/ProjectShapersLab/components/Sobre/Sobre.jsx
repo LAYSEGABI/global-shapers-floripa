@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import useRevelar from "../../useRevelar";
+import useRevelar from "../../../../hooks/useRevelar";
 import "./Sobre.css";
 
 // Chaves numeradas em shapersLab.sobre.numeros (n1 … n6), na ordem da grade.
@@ -7,7 +7,7 @@ const NUMEROS = ["n1", "n2", "n3", "n4", "n5", "n6"];
 
 export default function Sobre() {
   const { t } = useTranslation();
-  const revelar = useRevelar();
+  const revelar = useRevelar({ prefixo: "sl" });
 
   return (
     <section className="sl-sobre" aria-labelledby="sl-sobre-titulo">

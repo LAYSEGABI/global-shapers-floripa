@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ChevronLeft, ChevronRight, Play } from "lucide-react";
 import useArrastarComMouse from "./useArrastarComMouse";
+import { useEntrada, ordem } from "../../entrada";
 
 // Capas reais dos episódios, por número: capas/ep-NN.webp. Um episódio novo com
 // capa aparece sozinho; capa sem episódio nos dados não é usada.
@@ -36,6 +37,9 @@ export default function Trilha({ id, episodios }) {
   const faixaRef = useRef(null);
   const [limites, setLimites] = useState({ inicio: true, fim: true });
   const { arrastando, handlers: arrastoHandlers } = useArrastarComMouse(faixaRef);
+  // As capas entram em sequência na primeira vez que a trilha aparece (só opacity e scale:
+  // não muda a largura da faixa nem atrapalha o arraste).
+  const entrada = useEntrada();
 
   const nome = t(`focoNoDebate.episodios.trilhas.${id}.nome`);
   const tituloId = `fnd-trilha-${id}`;
@@ -81,7 +85,7 @@ export default function Trilha({ id, episodios }) {
   };
 
   return (
-    <div className="fnd-trilha">
+    <div className="fnd-trilha" ref={entrada}>
       <div className="fnd-trilha__topo">
         <h3 id={tituloId} className="fnd-trilha__titulo">
           <span>{nome}</span>
@@ -116,12 +120,12 @@ export default function Trilha({ id, episodios }) {
         aria-labelledby={tituloId}
         {...arrastoHandlers}
       >
-        {episodios.map(({ n, url }) => {
+        {episodios.map(({ n, url }, i) => {
           const pergunta = t(`focoNoDebate.episodios.perguntas.${n}`);
           const capa = capaDoEpisodio(n);
 
           return (
-            <li key={n} className="fnd-trilha__item">
+            <li key={n} className="fnd-trilha__item fnd-entra fnd-entra--zoom" style={ordem(i)}>
               <a
                 className="fnd-capa"
                 href={url}

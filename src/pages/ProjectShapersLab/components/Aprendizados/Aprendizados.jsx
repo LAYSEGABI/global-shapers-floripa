@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { aprendizados } from "../../../../data/shapersLab";
 import boca from "../../../../assets/Images/ShapersLab/sl-boca.webp";
-import useRevelar from "../../useRevelar";
+import useRevelar from "../../../../hooks/useRevelar";
 import "./Aprendizados.css";
 
 // Mesmo Instagram usado no Footer do site.
@@ -9,7 +9,7 @@ const INSTAGRAM_GSF = "https://www.instagram.com/globalshapersfloripa/";
 
 export default function Aprendizados() {
   const { t } = useTranslation();
-  const revelar = useRevelar();
+  const revelar = useRevelar({ prefixo: "sl" });
 
   return (
     <section id="sl-aprendizados" className="sl-aprendizados" aria-labelledby="sl-aprendizados-titulo">
