@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import logoShapersLab from "../../../../assets/Logos/logo-shapers-lab.jpg";
 import LanguageSwitcher from "../../../../components/shared/LanguageSwitcher";
+import VoltarSite from "../../../../components/shared/VoltarSite";
 import "./Header.css";
 
 // Links para as seções da página (o id de cada seção e a chave do texto no i18n).
@@ -20,9 +20,14 @@ export default function Header() {
   return (
     <header className="sl-header">
       <div className="sl-header__grade">
-        <Link to="/projetos/shapers-lab" className="sl-header__logo">
-          <img src={logoShapersLab} alt="Shapers Lab" width="145" height="109" />
-        </Link>
+        {/* Seta de volta ao site | nome do projeto (leva ao topo desta página). */}
+        <div className="sl-header__marca">
+          <VoltarSite tema="escuro" />
+          <span className="sl-header__divisor" aria-hidden="true" />
+          <Link to="/projetos/shapers-lab" className="sl-header__logo">
+            Shapers Lab
+          </Link>
+        </div>
 
         <nav className="sl-header__nav" aria-label={t("shapersLab.header.navLabel")}>
           <ul className="sl-header__links">

@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { linkQueroSerShaper, linkQueroFacilitar } from "../../../../data/shapersLab";
 import cerebro from "../../../../assets/Images/ShapersLab/sl-cerebro.webp";
-import useRevelar from "../../useRevelar";
+import useRevelar from "../../../../hooks/useRevelar";
 import "./Participar.css";
 
 // Link interno → <Link>; externo (http) → nova aba; mailto/tel → <a> normal.
@@ -30,7 +30,7 @@ function BotaoLink({ href, className, children }) {
 
 export default function Participar() {
   const { t } = useTranslation();
-  const revelar = useRevelar();
+  const revelar = useRevelar({ prefixo: "sl" });
 
   return (
     <section id="sl-participar" className="sl-participar" aria-labelledby="sl-participar-titulo">

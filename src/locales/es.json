@@ -242,6 +242,10 @@
     "copyright": "Todos los derechos reservados a Global Shapers Florianópolis @2026"
   },
 
+  "shared": {
+    "voltarSite": "Volver al sitio de Global Shapers Florianópolis"
+  },
+
   "pages": {
     "siteName": "Global Shapers Florianópolis",
     "projects": {
@@ -267,7 +271,6 @@
     "logoAlt": "Foco no Debate",
     "header": {
       "navAria": "Secciones de la página",
-      "homeAria": "Global Shapers Florianópolis: ir a la página de inicio",
       "oQueE": "Qué es",
       "episodios": "Serie de episodios",
       "pontoEmComum": "Ponto em Comum",

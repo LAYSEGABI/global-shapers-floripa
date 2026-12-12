@@ -53,6 +53,8 @@
 }
 
 .fnd-hero__conteudo {
+  /* Container query do "Hero em uma coluna" (fim do arquivo). */
+  container: fnd-hero / inline-size;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -70,10 +72,9 @@
   gap: 22px;
 }
 
+/* Largura no wrapper do LogoFoco (a imagem e o olho ocupam 100% dele). */
 .fnd-hero__logo {
   width: clamp(170px, 19vw, 240px);
-  height: auto;
-  object-fit: contain;
 }
 
 .fnd-hero__titulo {
@@ -213,6 +214,36 @@
   color: var(--fnd-branco);
 }
 
+/*
+ * Hero em uma coluna (celular e tablet): o texto e as perguntas têm flex-basis de 440px e
+ * 56px de gap, então quebram em duas linhas quando a largura interna do conteúdo fica
+ * abaixo de 440 + 56 + 440 = 936px (~1017px de tela). A container query mede essa mesma
+ * largura, então centraliza exatamente quando o flex quebra (sem depender da barra de rolagem).
+ * Só a coluna da esquerda muda; as perguntas continuam como estão.
+ */
+@container fnd-hero (width < 936px) {
+  .fnd-hero__texto {
+    align-items: center;
+  }
+
+  .fnd-hero__titulo {
+    align-items: center;
+  }
+
+  /* Sem o "degrau" do desktop: centralizada como a de cima (a rotação do título continua). */
+  .fnd-hero__titulo-linha--2 {
+    margin-left: 0;
+  }
+
+  .fnd-hero__descricao {
+    text-align: center;
+  }
+
+  .fnd-hero__acoes {
+    justify-content: center;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .fnd-botao,
   .fnd-hero__pergunta-link {
@@ -225,5 +256,14 @@
 
   .fnd-hero__pergunta-link:hover {
     transform: rotate(var(--fnd-rotacao, 0deg)) translateY(-2px);
+  }
+}
+
+/* Entrada (FocoNoDebate.css, "Entradas"): faixas do título (ordem 0 e 1), texto (3) e
+   botões (4); as perguntas começam em seguida, uma por vez, com passo um pouco maior. */
+@media (prefers-reduced-motion: no-preference) {
+  .fnd-hero__perguntas {
+    --fnd-entra-atraso: 360ms;
+    --fnd-entra-passo: 90ms;
   }
 }

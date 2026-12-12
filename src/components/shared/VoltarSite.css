@@ -1,0 +1,45 @@
+/* Setinha de volta ao site (VoltarSite.jsx). Cores fixas: o componente é usado fora
+   do escopo das variáveis de cada página (--fnd-*, --sl-*). */
+.voltar-site {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid;
+  border-radius: 50%;
+}
+
+/* Header de fundo claro: marinho do Foco no Debate (#1e2b4b). */
+.voltar-site--claro {
+  color: rgba(30, 43, 75, 0.85);
+  border-color: rgba(30, 43, 75, 0.35);
+}
+
+.voltar-site--claro:hover {
+  background: #1e2b4b;
+  border-color: #1e2b4b;
+  color: #ffffff;
+}
+
+/* Header de fundo escuro. */
+.voltar-site--escuro {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.voltar-site--escuro:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #0a0a0d;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .voltar-site {
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease;
+  }
+}

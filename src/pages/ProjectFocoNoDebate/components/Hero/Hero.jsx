@@ -1,15 +1,18 @@
 import { Link } from "react-router-dom";
 import { Trans, useTranslation } from "react-i18next";
 import { Play } from "lucide-react";
-import logo from "../../../../assets/Logos/logo-foco-no-debate.png";
 import { FND_HERO_PERGUNTAS, FND_LINKS, urlDoEpisodio } from "../../../../data/focoNoDebate";
+import LogoFoco from "../LogoFoco/LogoFoco";
+import { useEntrada, ordem } from "../../entrada";
 import "./Hero.css";
 
 export default function Hero() {
   const { t } = useTranslation();
+  // No topo da página: anima ao carregar, sem esperar a rolagem.
+  const entrada = useEntrada({ aoCarregar: true });
 
   return (
-    <section className="fnd-hero" aria-labelledby="fnd-hero-titulo">
+    <section className="fnd-hero" aria-labelledby="fnd-hero-titulo" ref={entrada}>
       <div className="fnd-hero__palco">
         <div className="fnd-hero__circulos" aria-hidden="true">
           <span className="fnd-hero__circulo fnd-hero__circulo--laranja" />
@@ -20,28 +23,22 @@ export default function Hero() {
 
         <div className="fnd-container fnd-hero__conteudo">
           <div className="fnd-hero__texto">
-            <img
-              className="fnd-hero__logo"
-              src={logo}
-              alt={t("focoNoDebate.logoAlt")}
-              width="900"
-              height="442"
-            />
+            <LogoFoco className="fnd-hero__logo" alt={t("focoNoDebate.logoAlt")} />
 
             <h1 id="fnd-hero-titulo" className="fnd-hero__titulo">
-              <span className="fnd-hero__titulo-linha fnd-hero__titulo-linha--1">
+              <span className="fnd-hero__titulo-linha fnd-hero__titulo-linha--1 fnd-entra fnd-entra--faixa" style={ordem(0)}>
                 {t("focoNoDebate.hero.tituloLinha1")}
               </span>{" "}
-              <span className="fnd-hero__titulo-linha fnd-hero__titulo-linha--2">
+              <span className="fnd-hero__titulo-linha fnd-hero__titulo-linha--2 fnd-entra fnd-entra--faixa" style={ordem(1)}>
                 {t("focoNoDebate.hero.tituloLinha2")}
               </span>
             </h1>
 
-            <p className="fnd-hero__descricao">
+            <p className="fnd-hero__descricao fnd-entra" style={ordem(3)}>
               <Trans i18nKey="focoNoDebate.hero.descricao" components={{ strong: <strong /> }} />
             </p>
 
-            <div className="fnd-hero__acoes">
+            <div className="fnd-hero__acoes fnd-entra" style={ordem(4)}>
               <a
                 className="fnd-botao fnd-botao--cheio"
                 href={FND_LINKS.instagram}
@@ -58,12 +55,20 @@ export default function Hero() {
           </div>
 
           <div className="fnd-hero__perguntas-area">
+            {/* As perguntas começam depois do título e do texto e entram uma por vez,
+                cada uma vindo do lado em que está alinhada. */}
             <ul className="fnd-hero__perguntas" aria-label={t("focoNoDebate.hero.perguntasAria")}>
-              {FND_HERO_PERGUNTAS.map(({ n, lado, rotacao, tom }) => {
+              {FND_HERO_PERGUNTAS.map(({ n, lado, rotacao, tom }, i) => {
                 const pergunta = t(`focoNoDebate.episodios.perguntas.${n}`);
 
                 return (
-                  <li key={n} className={`fnd-hero__pergunta fnd-hero__pergunta--${lado}`}>
+                  <li
+                    key={n}
+                    className={`fnd-hero__pergunta fnd-hero__pergunta--${lado} fnd-entra fnd-entra--${
+                      lado === "fim" ? "direita" : "esquerda"
+                    }`}
+                    style={ordem(i)}
+                  >
                     <a
                       className={`fnd-hero__pergunta-link fnd-hero__pergunta-link--${tom}`}
                       href={urlDoEpisodio(n)}

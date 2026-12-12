@@ -1,0 +1,60 @@
+/* Logo do Foco no Debate com o olhinho animado (LogoFoco.jsx).
+   A largura é definida por quem usa, na classe extra do wrapper (ex.: .fnd-hero__logo). */
+.fnd-logo {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+.fnd-logo__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* O SVG tem o mesmo viewBox do PNG: o olho desenhado cai exatamente sobre o olho da imagem. */
+.fnd-logo__olho {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  pointer-events: none;
+}
+
+.fnd-logo__pupila {
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Pisca achatando a íris na vertical em volta do centro do olho.
+   A duração vem do JSX (sorteada por logo, entre 5 e 7 s). */
+.fnd-logo__piscar {
+  transform-box: view-box;
+  transform-origin: 708.5px 190.5px;
+  animation: fnd-logo-piscar 6s infinite;
+}
+
+@keyframes fnd-logo-piscar {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  94.5% {
+    transform: scaleY(0.06);
+  }
+  97% {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fnd-logo__pupila {
+    transition: none;
+  }
+
+  .fnd-logo__piscar {
+    animation: none;
+  }
+}

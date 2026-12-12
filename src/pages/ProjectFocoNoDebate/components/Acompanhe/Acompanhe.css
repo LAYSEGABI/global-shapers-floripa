@@ -30,10 +30,9 @@
   gap: 18px;
 }
 
+/* Largura no wrapper do LogoFoco (a imagem e o olho ocupam 100% dele). */
 .fnd-acompanhe__logo {
   width: 200px;
-  height: auto;
-  object-fit: contain;
 }
 
 .fnd-acompanhe__lema {

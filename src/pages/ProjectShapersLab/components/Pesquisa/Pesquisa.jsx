@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { pesquisaTemas, TOTAL_RESPOSTAS, disponibilidade } from "../../../../data/shapersLab";
-import useRevelar from "../../useRevelar";
+import useRevelar from "../../../../hooks/useRevelar";
 import "./Pesquisa.css";
 
 const ITENS_FICOU = ["i1", "i2", "i3", "i4", "i5"];
@@ -18,7 +18,7 @@ function faixaDaCelula(valor) {
 
 export default function Pesquisa() {
   const { t } = useTranslation();
-  const revelar = useRevelar();
+  const revelar = useRevelar({ prefixo: "sl" });
 
   return (
     // Sem aria-label: a seção tem três blocos, cada um com o próprio h2.

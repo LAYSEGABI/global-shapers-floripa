@@ -193,3 +193,12 @@
     transform: translateY(-3px);
   }
 }
+
+/* Número que conta no título (ContadorEpisodios.jsx). A largura mínima (em ch, pelo
+   número de algarismos do total) é reservada no JSX: com algarismos de mesma largura,
+   o título não muda de tamanho enquanto conta. */
+.fnd-episodios__contador {
+  display: inline-block;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

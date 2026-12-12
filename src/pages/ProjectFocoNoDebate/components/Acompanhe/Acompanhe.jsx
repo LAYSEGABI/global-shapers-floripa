@@ -1,7 +1,8 @@
 import { useTranslation } from "react-i18next";
 import { Bell, Mail } from "lucide-react";
-import logo from "../../../../assets/Logos/logo-foco-no-debate-branco.png";
 import { FND_LINKS } from "../../../../data/focoNoDebate";
+import LogoFoco from "../LogoFoco/LogoFoco";
+import { useEntrada, ordem } from "../../entrada";
 import "./Acompanhe.css";
 
 // O lucide-react 1.x não tem mais ícones de marca: este é o mesmo desenho do protótipo.
@@ -36,32 +37,34 @@ function TikTokIcone() {
 
 export default function Acompanhe() {
   const { t } = useTranslation();
+  const entrada = useEntrada();
 
   return (
     <section id="acompanhe" className="fnd-acompanhe" aria-labelledby="fnd-acompanhe-titulo">
-      <div className="fnd-container fnd-acompanhe__grade">
+      <div className="fnd-container fnd-acompanhe__grade" ref={entrada}>
         <div className="fnd-acompanhe__texto">
-          <img
-            className="fnd-acompanhe__logo"
-            src={logo}
+          {/* A pupila (um furo no PNG branco) fica da cor do fundo da seção: o marinho. */}
+          <LogoFoco
+            variante="branco"
+            className="fnd-acompanhe__logo fnd-entra"
             alt={t("focoNoDebate.logoAlt")}
-            width="900"
-            height="442"
             loading="lazy"
+            corPupila="#1e2b4b"
           />
-          <h2 id="fnd-acompanhe-titulo" className="fnd-selo fnd-selo--laranja">
+          <h2 id="fnd-acompanhe-titulo" className="fnd-selo fnd-selo--laranja fnd-entra" style={ordem(1)}>
             <Bell size={18} aria-hidden="true" />
             {t("focoNoDebate.acompanhe.selo")}
           </h2>
-          <p className="fnd-acompanhe__lema">
+          <p className="fnd-acompanhe__lema fnd-entra" style={ordem(2)}>
             <span className="fnd-acompanhe__lema-faixa">{t("focoNoDebate.acompanhe.lema")}</span>
           </p>
-          <p className="fnd-acompanhe__chamada">{t("focoNoDebate.acompanhe.texto")}</p>
+          <p className="fnd-acompanhe__chamada fnd-entra" style={ordem(3)}>{t("focoNoDebate.acompanhe.texto")}</p>
         </div>
 
         <div className="fnd-acompanhe__canais">
           <a
-            className="fnd-acompanhe__canal"
+            className="fnd-acompanhe__canal fnd-entra"
+            style={ordem(4)}
             href={FND_LINKS.instagram}
             target="_blank"
             rel="noopener noreferrer"
@@ -71,7 +74,8 @@ export default function Acompanhe() {
             {t("focoNoDebate.acompanhe.instagram")}
           </a>
           <a
-            className="fnd-acompanhe__canal"
+            className="fnd-acompanhe__canal fnd-entra"
+            style={ordem(5)}
             href={FND_LINKS.tiktok}
             target="_blank"
             rel="noopener noreferrer"
@@ -81,7 +85,8 @@ export default function Acompanhe() {
             {t("focoNoDebate.acompanhe.tiktok")}
           </a>
           <a
-            className="fnd-acompanhe__canal"
+            className="fnd-acompanhe__canal fnd-entra"
+            style={ordem(6)}
             href={`mailto:${FND_LINKS.email}`}
             aria-label={t("focoNoDebate.acompanhe.emailAria")}
           >

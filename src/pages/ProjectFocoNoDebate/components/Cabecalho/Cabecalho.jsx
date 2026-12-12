@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import logoGsf from "../../../../assets/Logos/GSF-azul.svg";
 import LanguageSwitcher from "../../../../components/shared/LanguageSwitcher";
+import VoltarSite from "../../../../components/shared/VoltarSite";
+import LogoFoco from "../LogoFoco/LogoFoco";
 import "./Cabecalho.css";
 
 // Links para as seções da página (o id de cada seção e a chave do texto no i18n).
@@ -21,9 +22,15 @@ export default function Cabecalho() {
   return (
     <header className="fnd-cabecalho">
       <div className="fnd-container fnd-cabecalho__grade">
-        <Link to="/" className="fnd-cabecalho__logo" aria-label={t("focoNoDebate.header.homeAria")}>
-          <img src={logoGsf} alt="" width="140" height="70" />
-        </Link>
+        {/* Seta de volta ao site | logo do Foco (leva ao topo desta página, como o do Shapers Lab).
+            Clicar no logo estando aqui gera uma navegação nova e o ScrollManager sobe a página. */}
+        <div className="fnd-cabecalho__marca">
+          <VoltarSite tema="claro" />
+          <span className="fnd-cabecalho__divisor" aria-hidden="true" />
+          <Link to="/projetos/foco-no-debate" className="fnd-cabecalho__logo">
+            <LogoFoco alt={t("focoNoDebate.logoAlt")} />
+          </Link>
+        </div>
 
         <nav className="fnd-cabecalho__nav" aria-label={t("focoNoDebate.header.navAria")}>
           <ul className="fnd-cabecalho__links">

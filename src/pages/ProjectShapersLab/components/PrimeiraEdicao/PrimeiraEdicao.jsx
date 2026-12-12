@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { primeiraEdicao } from "../../../../data/shapersLab";
-import useRevelar from "../../useRevelar";
+import useRevelar from "../../../../hooks/useRevelar";
 import "./PrimeiraEdicao.css";
 
 // Dois cards por linha: [futuroTrabalho, comunicacao] e [lideranca, criatividade].
@@ -8,7 +8,7 @@ const LINHAS = [primeiraEdicao.slice(0, 2), primeiraEdicao.slice(2, 4)];
 
 export default function PrimeiraEdicao() {
   const { t } = useTranslation();
-  const revelar = useRevelar();
+  const revelar = useRevelar({ prefixo: "sl" });
 
   return (
     <section id="sl-primeira" className="sl-primeira" aria-labelledby="sl-primeira-titulo">

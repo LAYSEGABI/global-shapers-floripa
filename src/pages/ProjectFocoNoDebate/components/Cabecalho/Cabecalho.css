@@ -13,14 +13,27 @@
   padding-block: 10px;
 }
 
-.fnd-cabecalho__logo {
+/* Seta de volta ao site + divisor + logo do Foco, em linha. */
+.fnd-cabecalho__marca {
   grid-area: logo;
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
-.fnd-cabecalho__logo img {
-  height: 60px;
-  width: auto;
+.fnd-cabecalho__divisor {
+  width: 1px;
+  height: 32px;
+  background: rgba(30, 43, 75, 0.18);
+}
+
+.fnd-cabecalho__logo {
+  display: block;
+  width: 100px;
+}
+
+.fnd-cabecalho__logo .fnd-logo {
+  width: 100%;
 }
 
 .fnd-cabecalho__nav {
@@ -51,8 +64,10 @@
 }
 
 /* Celular/tablet: logo e bandeiras em cima; links numa linha com rolagem horizontal embaixo.
-   1000px: abaixo disso os 5 links não cabem ao lado do logo e das bandeiras. */
-@media (max-width: 1000px) {
+   1060px: abaixo disso os 5 links não cabem ao lado do grupo da esquerda (seta + logo,
+   ~173px, 53px a mais que o logo do GSF que ficava aqui) e das bandeiras.
+   Estimado pelas métricas da Montserrat; era 1000px com o logo antigo. */
+@media (max-width: 1060px) {
   .fnd-cabecalho__grade {
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-areas:
@@ -61,12 +76,8 @@
     padding-block: 10px 0;
   }
 
-  .fnd-cabecalho__logo {
+  .fnd-cabecalho__marca {
     justify-self: start;
-  }
-
-  .fnd-cabecalho__logo img {
-    height: 52px;
   }
 
   .fnd-cabecalho__nav {
@@ -88,6 +99,18 @@
 
   .fnd-cabecalho__link {
     padding: 12px 0 14px;
+  }
+}
+
+/* Celular estreito: o grupo da esquerda encolhe um pouco para caber ao lado das bandeiras
+   (em 320px: 44 + 10 + 1 + 10 + 84 = 149px, mais o espaço e as 3 bandeiras). */
+@media (max-width: 480px) {
+  .fnd-cabecalho__marca {
+    gap: 10px;
+  }
+
+  .fnd-cabecalho__logo {
+    width: 84px;
   }
 }
 

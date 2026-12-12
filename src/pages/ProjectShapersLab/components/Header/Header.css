@@ -5,7 +5,7 @@
 }
 
 /*
- * Desktop: 14px + linha de 40px (a plaquinha do logo é o item mais alto) + 14px + borda = 70px.
+ * Desktop: 14px + linha de 44px (a setinha de volta é o item mais alto) + 14px + borda = 74px.
  * Se mudar alguma dessas medidas, atualize --sl-header-altura em ShapersLab.css.
  */
 .sl-header__grade {
@@ -20,22 +20,34 @@
   gap: 6px 32px;
 }
 
-/* Plaquinha branca: 6px + logo de 28px + 6px = 40px de altura. */
-.sl-header__logo {
+/* Seta de volta ao site + divisor + nome do projeto, em linha. */
+.sl-header__marca {
   grid-area: logo;
-  display: block;
-  padding: 6px 10px;
-  background: #fff;
-  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
-.sl-header__logo img {
-  display: block;
-  width: auto;
-  height: 28px;
-  object-fit: contain;
+.sl-header__divisor {
+  width: 1px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.2);
 }
 
+.sl-header__logo {
+  display: block;
+  white-space: nowrap;
+  font-family: var(--sl-fonte-titulo);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  /* Maiúsculas só no visual: o nome acessível continua "Shapers Lab", como o alt do logo antigo. */
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.sl-header__marca .voltar-site:focus-visible,
 .sl-header__logo:focus-visible,
 .sl-header__link:focus-visible,
 .sl-header__botao:focus-visible {
@@ -104,11 +116,12 @@
 }
 
 /*
- * Até 960px: logo, idiomas e botão em cima; links numa linha com rolagem horizontal embaixo
- * (mesmo padrão do Cabecalho do Foco no Debate). Medido com a Montserrat: os 4 links,
- * os idiomas e o botão só cabem numa linha a partir de ~906px (es).
+ * Até 1080px: seta + nome, idiomas e botão em cima; links numa linha com rolagem horizontal
+ * embaixo (mesmo padrão do Cabecalho do Foco no Debate). Com a plaquinha do logo antigo, os
+ * 4 links, os idiomas e o botão cabiam numa linha a partir de ~906px (es); o grupo seta +
+ * "SHAPERS LAB" é ~165px mais largo, então o corte subiu (estimado pelas métricas da Montserrat).
  */
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .sl-header__grade {
     grid-template-columns: auto minmax(0, 1fr);
     grid-template-areas:
@@ -137,6 +150,17 @@
 
   .sl-header__link {
     padding: 12px 0 14px;
+  }
+}
+
+/*
+ * Até 640px o nome "SHAPERS LAB" não cabe na linha de cima junto com as bandeiras e o botão:
+ * fica só a setinha de volta (o nome do projeto continua logo abaixo, no Hero).
+ */
+@media (max-width: 640px) {
+  .sl-header__divisor,
+  .sl-header__logo {
+    display: none;
   }
 }
 
