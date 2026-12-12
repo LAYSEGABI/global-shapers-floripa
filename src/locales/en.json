@@ -418,6 +418,17 @@
     },
     "pendente": {
       "rotulo": "To be confirmed"
+    },
+    "rodape": {
+      "rotuloProjeto": "A project by",
+      "logoAria": "Go to the Global Shapers Florianópolis website",
+      "sobreHub": "Florianópolis hub of the Global Shapers Community, an initiative of the World Economic Forum.",
+      "voltarSite": "Back to the main website",
+      "nestaPagina": "On this page",
+      "parceria": "In partnership with",
+      "outrosProjetos": "Other hub projects",
+      "voltarTopo": "Back to top",
+      "copyright": "© {{ano}} Global Shapers Florianópolis. All rights reserved."
     }
   },
 

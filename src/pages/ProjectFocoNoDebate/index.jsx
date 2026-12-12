@@ -10,10 +10,12 @@ import Episodios from "./components/Episodios/Episodios";
 import PontoEmComum from "./components/PontoEmComum/PontoEmComum";
 import QuemFaz from "./components/QuemFaz/QuemFaz";
 import Acompanhe from "./components/Acompanhe/Acompanhe";
+import Rodape from "./components/Rodape/Rodape";
 
 // Landing page do Foco no Debate (/projetos/foco-no-debate).
 // Todas as classes desta página usam o prefixo "fnd-" para não colidir com o CSS global.
-// Esta rota não usa a Navbar do site (ver App.jsx): o header é o <Cabecalho />.
+// Esta rota não usa a Navbar nem o Footer do site (ver App.jsx): o header é o <Cabecalho />
+// e o rodapé é o <Rodape />.
 function ProjectFocoNoDebate() {
   const { t } = useTranslation();
 
@@ -35,6 +37,7 @@ function ProjectFocoNoDebate() {
       <PontoEmComum />
       <QuemFaz />
       <Acompanhe />
+      <Rodape />
     </div>
   );
 }

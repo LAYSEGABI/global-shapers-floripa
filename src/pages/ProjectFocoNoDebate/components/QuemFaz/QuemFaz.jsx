@@ -1,17 +1,8 @@
 import { Trans, useTranslation } from "react-i18next";
 import { Users } from "lucide-react";
-import { FND_EQUIPE } from "../../../../data/focoNoDebate";
+import { FND_EQUIPE, FND_PARCEIROS } from "../../../../data/focoNoDebate";
 import { useEntrada, ordem } from "../../entrada";
 import "./QuemFaz.css";
-
-// Nomes próprios (não traduzidos). id: chave do papel em focoNoDebate.quemFaz.parceiros.
-// tom: cor do destaque do nome.
-const PARCEIROS = [
-  { id: "jci", nome: "JCI Florianópolis", tom: "marinho" },
-  { id: "politicaEmFatos", nome: "Política em Fatos", tom: "marinho" },
-  { id: "sociedadeDeDebates", nome: "Sociedade de Debates da UFSC", tom: "petroleo" },
-  { id: "ufsc", nome: "UFSC", tom: "petroleo" },
-];
 
 function iniciais(nome) {
   const partes = nome.split(" ").filter(Boolean);
@@ -75,7 +66,7 @@ export default function QuemFaz() {
             <Trans i18nKey="focoNoDebate.quemFaz.texto" components={{ strong: <strong /> }} />
           </p>
           <ul className="fnd-quemfaz__parceiros" aria-label={t("focoNoDebate.quemFaz.parceirosAria")}>
-            {PARCEIROS.map(({ id, nome, tom }, i) => (
+            {FND_PARCEIROS.map(({ id, nome, tom }, i) => (
               <li
                 key={id}
                 className={`fnd-quemfaz__parceiro fnd-quemfaz__parceiro--${tom} fnd-entra`}

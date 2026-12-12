@@ -27,14 +27,6 @@
   --fnd-largura: 1200px;
   --fnd-respiro: clamp(16px, 4vw, 48px);
 
-  /* O .footer do site tem margin-top: 100px (Footer.css) para o logo circular vazar
-     para cima; essa margem é transparente e mostrava o fundo branco do body.
-     A margem negativa anula esse espaço só aqui (as margens se somam: 100 - 100 = 0):
-     o Footer encosta no Acompanhe e o logo circular fica por cima do marinho.
-     O respiro até o logo é o padding-bottom do Acompanhe (Acompanhe.css). */
-  --fnd-respiro-footer: 100px;
-  margin-bottom: calc(-1 * var(--fnd-respiro-footer));
-
   background: var(--fnd-bege);
   color: var(--fnd-tinta);
   font-family: var(--fnd-fonte-texto);
