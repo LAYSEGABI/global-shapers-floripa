@@ -70,10 +70,9 @@
   gap: 22px;
 }
 
+/* Largura no wrapper do LogoFoco (a imagem e o olho ocupam 100% dele). */
 .fnd-hero__logo {
   width: clamp(170px, 19vw, 240px);
-  height: auto;
-  object-fit: contain;
 }
 
 .fnd-hero__titulo {

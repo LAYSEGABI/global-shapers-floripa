@@ -13,10 +13,10 @@
 
   /*
    * Altura do header próprio (Header.css), usada pelo Hero para caber na primeira tela.
-   * Desktop: 14px + plaquinha de 40px + 14px + borda de 2px = 70px.
-   * Até 960px o header tem duas linhas (links embaixo): 14 + 40 + 6 + ~43 + 2 ≈ 105px.
+   * Desktop: 14px + setinha de volta de 44px + 14px + borda de 2px = 74px.
+   * Até 1080px o header tem duas linhas (links embaixo): 14 + 44 + 6 + ~43 + 2 ≈ 109px.
    */
-  --sl-header-altura: 70px;
+  --sl-header-altura: 74px;
 
   /* O .footer do site tem margin-top: 100px (Footer.css) para o logo circular vazar
      para cima; essa margem é transparente e mostrava o fundo branco do body.
@@ -32,9 +32,9 @@
   font-family: var(--sl-fonte-texto);
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1080px) {
   .sl-page {
-    --sl-header-altura: 105px;
+    --sl-header-altura: 109px;
   }
 }
 

@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Bell, Mail } from "lucide-react";
-import logo from "../../../../assets/Logos/logo-foco-no-debate-branco.png";
 import { FND_LINKS } from "../../../../data/focoNoDebate";
+import LogoFoco from "../LogoFoco/LogoFoco";
 import "./Acompanhe.css";
 
 // O lucide-react 1.x não tem mais ícones de marca: este é o mesmo desenho do protótipo.
@@ -41,13 +41,13 @@ export default function Acompanhe() {
     <section id="acompanhe" className="fnd-acompanhe" aria-labelledby="fnd-acompanhe-titulo">
       <div className="fnd-container fnd-acompanhe__grade">
         <div className="fnd-acompanhe__texto">
-          <img
+          {/* A pupila (um furo no PNG branco) fica da cor do fundo da seção: o marinho. */}
+          <LogoFoco
+            variante="branco"
             className="fnd-acompanhe__logo"
-            src={logo}
             alt={t("focoNoDebate.logoAlt")}
-            width="900"
-            height="442"
             loading="lazy"
+            corPupila="#1e2b4b"
           />
           <h2 id="fnd-acompanhe-titulo" className="fnd-selo fnd-selo--laranja">
             <Bell size={18} aria-hidden="true" />

@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 import { Trans, useTranslation } from "react-i18next";
 import { Play } from "lucide-react";
-import logo from "../../../../assets/Logos/logo-foco-no-debate.png";
 import { FND_HERO_PERGUNTAS, FND_LINKS, urlDoEpisodio } from "../../../../data/focoNoDebate";
+import LogoFoco from "../LogoFoco/LogoFoco";
 import "./Hero.css";
 
 export default function Hero() {
@@ -20,13 +20,7 @@ export default function Hero() {
 
         <div className="fnd-container fnd-hero__conteudo">
           <div className="fnd-hero__texto">
-            <img
-              className="fnd-hero__logo"
-              src={logo}
-              alt={t("focoNoDebate.logoAlt")}
-              width="900"
-              height="442"
-            />
+            <LogoFoco className="fnd-hero__logo" alt={t("focoNoDebate.logoAlt")} />
 
             <h1 id="fnd-hero-titulo" className="fnd-hero__titulo">
               <span className="fnd-hero__titulo-linha fnd-hero__titulo-linha--1">
