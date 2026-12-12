@@ -14,6 +14,15 @@ export const FND_LINKS = {
   pontoEmComumApresentacao: "https://www.instagram.com/globalshapersfloripa/p/DcoGkC2gAa6/",
 };
 
+// Parceiros (usados no Quem faz e no Rodape). Nomes próprios, não traduzidos.
+// id: chave do papel em focoNoDebate.quemFaz.parceiros. tom: cor do destaque do nome no Quem faz.
+export const FND_PARCEIROS = [
+  { id: "jci", nome: "JCI Florianópolis", tom: "marinho" },
+  { id: "politicaEmFatos", nome: "Política em Fatos", tom: "marinho" },
+  { id: "sociedadeDeDebates", nome: "Sociedade de Debates da UFSC", tom: "petroleo" },
+  { id: "ufsc", nome: "UFSC", tom: "petroleo" },
+];
+
 // Ordem de exibição das trilhas. O nome de cada uma vem de
 // focoNoDebate.episodios.trilhas.<id>.nome no i18n.
 export const FND_TRILHAS = ["fundamentos", "eleicoes", "depois-das-urnas"];

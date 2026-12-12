@@ -8,17 +8,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 32px 56px;
-  /* Embaixo: o logo circular do Footer sobe 60px sobre esta seção (70px até 768px,
-     Footer.css). Valores calibrados para ~56px (desktop) / ~40px (celular) entre o
-     último texto daqui e o topo do desenho do logo. */
-  padding-top: clamp(44px, 5vw, 80px);
-  padding-bottom: 105px;
-}
-
-@media (max-width: 768px) {
-  .fnd-acompanhe__grade {
-    padding-bottom: 91px;
-  }
+  padding-block: clamp(44px, 5vw, 80px);
 }
 
 .fnd-acompanhe__texto {

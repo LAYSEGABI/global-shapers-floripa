@@ -419,6 +419,17 @@
     },
     "pendente": {
       "rotulo": "A confirmar"
+    },
+    "rodape": {
+      "rotuloProjeto": "Un proyecto de",
+      "logoAria": "Ir al sitio de Global Shapers Florianópolis",
+      "sobreHub": "Hub de Florianópolis de la Global Shapers Community, iniciativa del Foro Económico Mundial.",
+      "voltarSite": "Volver al sitio principal",
+      "nestaPagina": "En esta página",
+      "parceria": "En alianza con",
+      "outrosProjetos": "Otros proyectos del hub",
+      "voltarTopo": "Volver arriba",
+      "copyright": "© {{ano}} Global Shapers Florianópolis. Todos los derechos reservados."
     }
   },
 

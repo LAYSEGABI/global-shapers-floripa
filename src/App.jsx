@@ -27,8 +27,12 @@ function App() {
 
         {/* Páginas com header próprio: usam o Footer do site, mas não a Navbar */}
         <Route element={<Layout showNavbar={false} />}>
-          <Route path="projetos/foco-no-debate" element={<ProjectFocoNoDebate />} />
           <Route path="projetos/shapers-lab" element={<ProjectShapersLab />} />
+        </Route>
+
+        {/* Header e rodapé próprios: sem a Navbar e sem o Footer do site */}
+        <Route element={<Layout showNavbar={false} showFooter={false} />}>
+          <Route path="projetos/foco-no-debate" element={<ProjectFocoNoDebate />} />
         </Route>
       </Routes>
     </BrowserRouter>
